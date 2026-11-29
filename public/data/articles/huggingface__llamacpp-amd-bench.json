@@ -48,8 +48,8 @@
     {
       "type": "li",
       "text": {
-        "en": "+34",
-        "th": "+34"
+        "en": "+36",
+        "th": "+36"
       }
     },
     {
@@ -299,6 +299,32 @@
       }
     },
     {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/6799b019972eeb4dfbfd617f/6hEuLeFQuG5len7cXSd2O.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Request: please consider adding the Radeon RX 7900 XTX (gfx1100, RDNA 3, 24 GiB) to the dashboard's hardware set. It is still the affordable 24 GB card a large share of local inference users actually own, and it is currently the gap in public llama.cpp data: the dashboard covers gfx1151 and gfx1201, while gfx1100 has no continuous public baseline at all.",
+        "th": "Request: please consider adding the Radeon RX 7900 XTX (gfx1100, RDNA 3, 24 GiB) to the dashboard's hardware set. It is still the affordable 24 GB card a large share of local inference users actually own, and it is currently the gap in public llama.cpp data: the dashboard covers gfx1151 and gfx1201, while gfx1100 has no continuous public baseline at all."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "I benchmark this card myself and publish the numbers with full method (exact GGUF files and hashes, server timings, warmup plus repeated runs, flash attention state): a recent set covering a 27B and a 30B MoE on stock and patched builds is in the llama-cpp-rdna-boosts discussion here: https://github.com/stew675/llama-cpp-rdna-boosts/discussions/393",
+        "th": "I benchmark this card myself and publish the numbers with full method (exact GGUF files and hashes, server timings, warmup plus repeated runs, flash attention state): a recent set covering a 27B and a 30B MoE on stock and patched builds is in the llama-cpp-rdna-boosts discussion here: https://github.com/stew675/llama-cpp-rdna-boosts/discussions/393"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Happy to share raw llama-bench outputs or test specific builds if that helps get gfx1100 into the rotation.",
+        "th": "Happy to share raw llama-bench outputs or test specific builds if that helps get gfx1100 into the rotation."
+      }
+    },
+    {
       "type": "p",
       "text": {
         "en": "· Sign up or log in to comment",
@@ -368,8 +394,8 @@
     {
       "type": "li",
       "text": {
-        "en": "+28",
-        "th": "+28"
+        "en": "+30",
+        "th": "+30"
       }
     }
   ]

@@ -1,0 +1,153 @@
+{
+  "id": "openai__people-must-remain-in-control-of-the-future",
+  "slug": "people-must-remain-in-control-of-the-future",
+  "source": "openai",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "category": "Company",
+  "date": "2026-11-30T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "People must remain in control of the future",
+    "th": "People must remain in control of the future"
+  },
+  "summary": {
+    "en": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "th": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "November 30, 2026",
+        "th": "November 30, 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By Sam Altman, Greg Brockman, and OpenAI",
+        "th": "By Sam Altman, Greg Brockman, and OpenAI"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.",
+        "th": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI. But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build. We must preserve individual agency, freedom, and humanity’s control over its own future.",
+        "th": "AI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI. But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build. We must preserve individual agency, freedom, and humanity’s control over its own future."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power. From a national perspective, countries have a growing stake in developing the most capable systems as vital to their security and competitiveness. And as we approach superintelligence, we have a shared interest in ensuring its responsible development. AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. We believe in a competitive AI ecosystem in which many companies can succeed, rather than a race in which one company should emerge as the sole winner.",
+        "th": "We look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power. From a national perspective, countries have a growing stake in developing the most capable systems as vital to their security and competitiveness. And as we approach superintelligence, we have a shared interest in ensuring its responsible development. AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. We believe in a competitive AI ecosystem in which many companies can succeed, rather than a race in which one company should emerge as the sole winner."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We propose two principles for shaping such standards:",
+        "th": "We propose two principles for shaping such standards:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow.",
+        "th": "First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. These standards must be designed to accommodate different technical approaches, minimize opportunities for misuse by third parties, and promote consistent application, while recognizing that their interpretation will inevitably require some degree of judgment.",
+        "th": "Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. These standards must be designed to accommodate different technical approaches, minimize opportunities for misuse by third parties, and promote consistent application, while recognizing that their interpretation will inevitably require some degree of judgment."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We currently believe that perplexity—our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds. Because models have become increasingly difficult to monitor as they have grown more capable, we believe the criteria for proceeding beyond the first threshold should focus on monitorability. Ultimately, determining how far superintelligence should exceed human intelligence is one of the most consequential questions of our time, and one that society must answer.",
+        "th": "We currently believe that perplexity—our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds. Because models have become increasingly difficult to monitor as they have grown more capable, we believe the criteria for proceeding beyond the first threshold should focus on monitorability. Ultimately, determining how far superintelligence should exceed human intelligence is one of the most consequential questions of our time, and one that society must answer."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.",
+        "th": "Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make.",
+        "th": "We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Author",
+        "th": "Author"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/4SnfEKjmVoRPgSgiCy8IzI/1f454e874489f6c318c078766456ac70/le-groupe-figaro-and-openai-announce-partnership-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Le Groupe Figaro and OpenAI announce partnership — cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyNov 18, 2026",
+        "th": "CompanyNov 18, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1Hxi3uH1AJ6fUnzQ0erHqG/11f533e3fa6e55246949941ca27888c9/astra-law-legal-intelligence-card-smooth.png?w=3840&q=90&fm=webp",
+      "alt": "Astra for Law leads in legal intelligence: card (smooth background)"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyNov 17, 2026",
+        "th": "CompanyNov 17, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2LOjySDM8G0bdrIW0XNMq3/5b50996dca0e8f5ddde8f8e43c6d5492/lvmh-s-media-division-announces-partnership-with-openai-cover.png?w=3840&q=90&fm=webp",
+      "alt": "LVMH Media Division partnership with OpenAI — cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyNov 16, 2026",
+        "th": "CompanyNov 16, 2026"
+      }
+    }
+  ]
+}

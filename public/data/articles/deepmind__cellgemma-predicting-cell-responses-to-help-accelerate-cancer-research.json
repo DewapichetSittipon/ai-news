@@ -1,0 +1,395 @@
+{
+  "id": "deepmind__cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+  "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+  "source": "deepmind",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "category": "News",
+  "date": "2026-12-01T17:01:46.000Z",
+  "image": null,
+  "title": {
+    "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "th": "CellGemma: Predicting cell responses to help accelerate cancer research"
+  },
+  "summary": {
+    "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "th": "CellGemma: Predicting cell responses to help accelerate cancer research"
+  },
+  "body": [
+    {
+      "type": "li",
+      "text": {
+        "en": "Home",
+        "th": "บ้าน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Innovation & AI",
+        "th": "นวัตกรรมและเอไอ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Models & research",
+        "th": "แบบจำลองและการวิจัย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Google DeepMind",
+        "th": "Google Deep Mind"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Dec 01, 2026",
+        "th": "Dec 01, 2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "x.com",
+        "th": "x.com"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Facebook",
+        "th": "เฟสบุ๊ค"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "LinkedIn",
+        "th": "ลิงค์อิน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mail",
+        "th": "จดหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Copy link",
+        "th": "คัดลอกลิงก์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our new open model predicts how human cells respond to candidate treatments. In collaboration with our academic partners, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy — a finding verified in the lab.",
+        "th": "Our new open model predicts how human cells respond to candidate treatments. In collaboration with our academic partners, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy — a finding verified in the lab."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Shekoofeh Azizi",
+        "th": "Shekoofeh Azizi"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Senior Staff Research Scientist and Research Lead, Google DeepMind",
+        "th": "Senior Staff Research Scientist and Research Lead, Google DeepMind"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Joelle Barral",
+        "th": "Joelle Barral"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Senior Director of Research & Engineering, Google DeepMind",
+        "th": "Senior Director of Research & Engineering, Google DeepMind"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "x.com",
+        "th": "x.com"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Facebook",
+        "th": "เฟสบุ๊ค"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "LinkedIn",
+        "th": "ลิงค์อิน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mail",
+        "th": "จดหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Copy link",
+        "th": "คัดลอกลิงก์"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-200.format-webp.webp",
+      "alt": "CellGemma"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Your browser does not support the audio element.",
+        "th": "เบราว์เซอร์ของคุณไม่รองรับองค์ประกอบเสียง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies.",
+        "th": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments. By modeling how human cells react to medicines, CellGemma helps researchers screen thousands of drugs and gene targets virtually and prioritize the most promising treatment strategies."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In collaboration with our academic partners, we’ve already put CellGemma's predictions to the test in the lab. This work identified candidate drugs that sensitize previously resistant tumor cells to human CAR T immunotherapy.",
+        "th": "In collaboration with our academic partners, we’ve already put CellGemma's predictions to the test in the lab. This work identified candidate drugs that sensitize previously resistant tumor cells to human CAR T immunotherapy."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "The challenge: Predicting how cells adapt",
+        "th": "The challenge: Predicting how cells adapt"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A drug rarely does just one thing inside a cell. Hitting a single target can set off a chain reaction across many connected pathways, and the response also depends on context, such as the specific cell type.",
+        "th": "A drug rarely does just one thing inside a cell. Hitting a single target can set off a chain reaction across many connected pathways, and the response also depends on context, such as the specific cell type."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Because of this complexity, there is often no reliable way to choose which drugs to try or which gene targets to prioritize. Researchers frequently have to rely on intuition, testing directly at the lab bench drugs that act on a gene they already know well. This physical trial-and-error process is slow and expensive, meaning only a tiny fraction of possible treatment strategies ever gets tested.",
+        "th": "Because of this complexity, there is often no reliable way to choose which drugs to try or which gene targets to prioritize. Researchers frequently have to rely on intuition, testing directly at the lab bench drugs that act on a gene they already know well. This physical trial-and-error process is slow and expensive, meaning only a tiny fraction of possible treatment strategies ever gets tested."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Our approach: A single, lightweight model for all lab environments",
+        "th": "Our approach: A single, lightweight model for all lab environments"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CellGemma was designed to change the odds. Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads. Instead, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly, privately and affordably, directly on a single modern workstation GPU.",
+        "th": "CellGemma was designed to change the odds. Built on the Gemma 4 E4B architecture, it doesn't require expensive cloud computing clusters for heavy workloads. Instead, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly, privately and affordably, directly on a single modern workstation GPU."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Trained on more than 564 million cell states, CellGemma predicts how cells react across four major types of biological interventions:",
+        "th": "Trained on more than 564 million cell states, CellGemma predicts how cells react across four major types of biological interventions:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Chemical medicines (small-molecule drugs)",
+        "th": "Chemical medicines (small-molecule drugs)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Immune signaling proteins (cytokines)",
+        "th": "Immune signaling proteins (cytokines)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "CRISPR genetic perturbations",
+        "th": "CRISPR genetic perturbations"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Real-world treatments (from patient tumor datasets)",
+        "th": "Real-world treatments (from patient tumor datasets)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It can even model combinations of genetic changes simultaneously to predict how they interact, helping researchers explore how multiple genes work together and how cancer finds backup pathways to survive treatment.",
+        "th": "It can even model combinations of genetic changes simultaneously to predict how they interact, helping researchers explore how multiple genes work together and how cancer finds backup pathways to survive treatment."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "How CellGemma predicts cellular responses across contexts and treatments.",
+        "th": "How CellGemma predicts cellular responses across contexts and treatments."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Starting from a cell's baseline state (whether from a patient tumor, immune cell, or lab cell line) and a given drug, immune signal, or genetic change, CellGemma predicts how that specific cell reacts differently from the typical average response. This isolates the true, treatment-driven shifts in gene activity.",
+        "th": "Starting from a cell's baseline state (whether from a patient tumor, immune cell, or lab cell line) and a given drug, immune signal, or genetic change, CellGemma predicts how that specific cell reacts differently from the typical average response. This isolates the true, treatment-driven shifts in gene activity."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Under the hood: How CellGemma captures biological signal",
+        "th": "Under the hood: How CellGemma captures biological signal"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average — a bar existing models have struggled to beat. To achieve this, we made three key design choices in how the model processes cells and treatments:",
+        "th": "At one-sixth the size of our 27B model from last year, CellGemma captures nearly 50% more true biological signal than a simple statistical average — a bar existing models have struggled to beat. To achieve this, we made three key design choices in how the model processes cells and treatments:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A built-in vocabulary of whole genes: Standard language models split unfamiliar gene names into smaller pieces called tokens. Instead, we gave CellGemma nearly 20,000 dedicated tokens so each human gene is treated as a single whole unit. This preserves each gene's identity and compresses data, allowing CellGemma to hold much richer biological sequences in its memory and represent any cell as a \"cell sentence\" — an ordered sequence of its active genes.",
+        "th": "A built-in vocabulary of whole genes: Standard language models split unfamiliar gene names into smaller pieces called tokens. Instead, we gave CellGemma nearly 20,000 dedicated tokens so each human gene is treated as a single whole unit. This preserves each gene's identity and compresses data, allowing CellGemma to hold much richer biological sequences in its memory and represent any cell as a \"cell sentence\" — an ordered sequence of its active genes."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Built-in biological context: To predict reactions to brand-new drugs, CellGemma pairs each \"cell sentence\" with deep biological context, reading the molecular structure for chemical drugs and local protein networks for gene and cytokine targets.",
+        "th": "Built-in biological context: To predict reactions to brand-new drugs, CellGemma pairs each \"cell sentence\" with deep biological context, reading the molecular structure for chemical drugs and local protein networks for gene and cytokine targets."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Focusing on true treatment-specific changes: Standard models waste capacity predicting thousands of unchanged background genes or generic cellular stress responses that look the same across drugs. Instead, CellGemma generates a compact list of only the genes that shift upward or downward relative to the expected average response, capturing how specific cells resist treatment or activate backup survival pathways. This makes CellGemma the only model in our study to beat the population average across all 32 benchmark evaluations measuring how accurately a model predicts changes in gene activity.",
+        "th": "Focusing on true treatment-specific changes: Standard models waste capacity predicting thousands of unchanged background genes or generic cellular stress responses that look the same across drugs. Instead, CellGemma generates a compact list of only the genes that shift upward or downward relative to the expected average response, capturing how specific cells resist treatment or activate backup survival pathways. This makes CellGemma the only model in our study to beat the population average across all 32 benchmark evaluations measuring how accurately a model predicts changes in gene activity."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "From prediction to the lab: What CellGemma achieved",
+        "th": "From prediction to the lab: What CellGemma achieved"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A prediction is only valuable if it works in real cells. Together with our academic partners, we gave CellGemma an oncology challenge and tested its predictions in the lab: could we sensitize antigen-low or negative tumor cells to CAR T cells targeting the same antigen?",
+        "th": "A prediction is only valuable if it works in real cells. Together with our academic partners, we gave CellGemma an oncology challenge and tested its predictions in the lab: could we sensitize antigen-low or negative tumor cells to CAR T cells targeting the same antigen?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CAR T cell therapy — an immunotherapy that engineers immune cells to recognize and attack cancer cells displaying a specific surface target (antigen) — has transformed blood cancer treatment, but has faced significant challenges in other malignancies. One challenge is that cancer cells may not be responsive if they don’t express enough antigen on their surfaces. Recently, there has been growing interest in targeting multiple cancers by directing CAR T cells against an antigen called GPNMB. We used CellGemma to run over a million virtual simulations across a genome-wide screen of nearly 20,000 human genes and a chemical screen of 15,000 drugs to find a way to increase expression of GPNMB on tumor cells.",
+        "th": "CAR T cell therapy — an immunotherapy that engineers immune cells to recognize and attack cancer cells displaying a specific surface target (antigen) — has transformed blood cancer treatment, but has faced significant challenges in other malignancies. One challenge is that cancer cells may not be responsive if they don’t express enough antigen on their surfaces. Recently, there has been growing interest in targeting multiple cancers by directing CAR T cells against an antigen called GPNMB. We used CellGemma to run over a million virtual simulations across a genome-wide screen of nearly 20,000 human genes and a chemical screen of 15,000 drugs to find a way to increase expression of GPNMB on tumor cells."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By combining the genetic and chemical screens, CellGemma prioritized candidate drugs predicted to boost GPNMB expression. Guided by these predictions, researchers tested the drugs in thyroid cancer cell lines with low or undetectable GPNMB. Several of the prioritized drugs successfully increased GPNMB protein expression on the tumor cells. Notably, pretreating the tumor cells with these drugs before co-culturing them with human GPNMB CAR T cells eliminated the tumor cells, while CAR T cells alone could not. This laboratory proof-of-concept shows how CellGemma could help support disease modeling research and identify new treatment pathways.",
+        "th": "By combining the genetic and chemical screens, CellGemma prioritized candidate drugs predicted to boost GPNMB expression. Guided by these predictions, researchers tested the drugs in thyroid cancer cell lines with low or undetectable GPNMB. Several of the prioritized drugs successfully increased GPNMB protein expression on the tumor cells. Notably, pretreating the tumor cells with these drugs before co-culturing them with human GPNMB CAR T cells eliminated the tumor cells, while CAR T cells alone could not. This laboratory proof-of-concept shows how CellGemma could help support disease modeling research and identify new treatment pathways."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Sensitizing resistant cancer cells to CAR T therapy. Live-cell fluorescence microscopy over 48 hours showing thyroid cancer cells (green) co-cultured with human GPNMB CAR T cells. (Left) Without drug pretreatment, CAR T cells alone cannot clear the tumor cells. (Right) Pretreating the tumor cells with a small-molecule drug prioritized by CellGemma boosts surface GPNMB levels, enabling the CAR T cells to eliminate the cancer cells.",
+        "th": "Sensitizing resistant cancer cells to CAR T therapy. Live-cell fluorescence microscopy over 48 hours showing thyroid cancer cells (green) co-cultured with human GPNMB CAR T cells. (Left) Without drug pretreatment, CAR T cells alone cannot clear the tumor cells. (Right) Pretreating the tumor cells with a small-molecule drug prioritized by CellGemma boosts surface GPNMB levels, enabling the CAR T cells to eliminate the cancer cells."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Getting started with CellGemma",
+        "th": "Getting started with CellGemma"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By releasing CellGemma under an open Apache 2.0 license, we want to put these tools directly into the hands of the scientific community. Whether you are an academic researcher or a computational biologist at a pharmaceutical company, you can run virtual screens locally to help uncover candidate combinations to tackle treatment resistance, explore known compounds in new cell contexts, and prioritize the most promising targets for the lab bench, in oncology and beyond:",
+        "th": "By releasing CellGemma under an open Apache 2.0 license, we want to put these tools directly into the hands of the scientific community. Whether you are an academic researcher or a computational biologist at a pharmaceutical company, you can run virtual screens locally to help uncover candidate combinations to tackle treatment resistance, explore known compounds in new cell contexts, and prioritize the most promising targets for the lab bench, in oncology and beyond:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Read the full scientific preprint: \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma\"",
+        "th": "Read the full scientific preprint: \"Predicting Transcriptional Responses to Diverse Perturbations with CellGemma\""
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Try CellGemma: Available on Hugging Face, Google Colab, and Google AI Studio.",
+        "th": "Try CellGemma: Available on Hugging Face, Google Colab, and Google AI Studio."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Download the model: Get the CellGemma model weights on Hugging Face.",
+        "th": "Download the model: Get the CellGemma model weights on Hugging Face."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Express interest in collaboration: We are looking to partner with a select number of research teams — you can share your proposed use case via this form.",
+        "th": "Express interest in collaboration: We are looking to partner with a select number of research teams — you can share your proposed use case via this form."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Google DeepMind",
+        "th": "Google Deep Mind"
+      }
+    }
+  ]
+}

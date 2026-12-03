@@ -1,0 +1,195 @@
+{
+  "id": "openai__godaddy",
+  "slug": "godaddy",
+  "source": "openai",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "category": "News",
+  "date": "2026-12-02T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "th": "How GoDaddy brings OpenAI Daybreak into everyday security work"
+  },
+  "summary": {
+    "en": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "th": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 2, 2026",
+        "th": "December 2, 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+        "th": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Pairing product development with security testing",
+        "th": "Pairing product development with security testing"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Expanding cyber defense to legacy systems",
+        "th": "Expanding cyber defense to legacy systems"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Pairing product development with security testing",
+        "th": "Pairing product development with security testing"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Expanding cyber defense to legacy systems",
+        "th": "Expanding cyber defense to legacy systems"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments. To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery.",
+        "th": "GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments. To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention. Daybreak Red enables security teams to test for weaknesses from an attacker’s perspective. Together, they give GoDaddy a fuller view of security risks, from weaknesses in its code to the ways attackers could exploit them.",
+        "th": "GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention. Daybreak Red enables security teams to test for weaknesses from an attacker’s perspective. Together, they give GoDaddy a fuller view of security risks, from weaknesses in its code to the ways attackers could exploit them."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Pairing product development with security testing",
+        "th": "Pairing product development with security testing"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it.",
+        "th": "GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review.",
+        "th": "GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers.",
+        "th": "GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Expanding cyber defense to legacy systems",
+        "th": "Expanding cyber defense to legacy systems"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on.",
+        "th": "GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For GoDaddy, this also means extending the work beyond code to the networks, systems, and products that make up the business. These systems depend on one another, so a compromise in one can affect others connected to it. Understanding those dependencies gives GoDaddy’s security teams a clearer view of how an attack could spread and which systems and customers could be affected.",
+        "th": "For GoDaddy, this also means extending the work beyond code to the networks, systems, and products that make up the business. These systems depend on one another, so a compromise in one can affect others connected to it. Understanding those dependencies gives GoDaddy’s security teams a clearer view of how an attack could spread and which systems and customers could be affected."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Join the new era of work",
+        "th": "Join the new era of work"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Get OpenAI for Business updates",
+        "th": "Get OpenAI for Business updates"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Product updates, practical guides, upcoming events, and more.",
+        "th": "Product updates, practical guides, upcoming events, and more."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy⁠.",
+        "th": "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy⁠."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1P20n8fwC9VPtZMwIo7LvQ/ac2c0e5498ae97ff69542779cf204e7d/sophos-cover-hero.png?w=3840&q=90&fm=webp",
+      "alt": "Sophos — Cover and hero"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Oct 9, 2026",
+        "th": "Oct 9, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5TJMrIH6Uo5jnQFOXAuLWq/4a6804999f5a3b8a55c0f3be39d65441/check-point-precision-cover-large.png?w=3840&q=90&fm=webp",
+      "alt": "Check Point — Precision surface cover, larger logo"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Oct 27, 2026",
+        "th": "Oct 27, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/4F9glSk1Ol9EvmYUT66hbC/2a16eb5c0091746b1c8a83264369cd92/cisco-cyber-cover.png?w=3840&q=90&fm=webp",
+      "alt": "How Cisco defends at machine speed with OpenAI — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Nov 3, 2026",
+        "th": "Nov 3, 2026"
+      }
+    }
+  ]
+}

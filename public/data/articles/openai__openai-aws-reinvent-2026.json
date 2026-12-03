@@ -81,6 +81,13 @@
     {
       "type": "p",
       "text": {
+        "en": "We’re also bringing OpenAI models to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions.",
+        "th": "We’re also bringing OpenAI models to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
         "en": "Learn more and get started here.",
         "th": "Learn more and get started here."
       }
@@ -108,6 +115,18 @@
     },
     {
       "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2bA7QPTSZaJVByYG3Mwzmx/b16c8992e16bbf69eadaf54dd3a50bc8/openai-salesforce-partnership-cover.png?w=3840&q=90&fm=webp",
+      "alt": "OpenAI and Salesforce partnership — Art card"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyDec 2, 2026",
+        "th": "CompanyDec 2, 2026"
+      }
+    },
+    {
+      "type": "img",
       "src": "https://images.ctfassets.net/kftzwdyauwt9/JkiKVKpkizUxQZyKt5CWL/4ced46638ed62d29bd9fce5ed4e6cba9/people-must-remain-in-control-of-the-future-cover.png?w=3840&q=90&fm=webp",
       "alt": "People must remain in control of the future — Cover"
     },
@@ -128,18 +147,6 @@
       "text": {
         "en": "SecurityNov 23, 2026",
         "th": "SecurityNov 23, 2026"
-      }
-    },
-    {
-      "type": "img",
-      "src": "https://images.ctfassets.net/kftzwdyauwt9/4SnfEKjmVoRPgSgiCy8IzI/1f454e874489f6c318c078766456ac70/le-groupe-figaro-and-openai-announce-partnership-cover.png?w=3840&q=90&fm=webp",
-      "alt": "Le Groupe Figaro and OpenAI announce partnership — cover"
-    },
-    {
-      "type": "p",
-      "text": {
-        "en": "CompanyNov 18, 2026",
-        "th": "CompanyNov 18, 2026"
       }
     }
   ]

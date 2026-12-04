@@ -1,166 +1,13 @@
 {
-  "generatedAt": "2026-12-03T09:43:28.838Z",
+  "generatedAt": "2026-12-04T07:05:32.281Z",
   "items": [
-    {
-      "id": "anthropic__singapore-office-opening",
-      "slug": "singapore-office-opening",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-        "th": "Anthropic opens Singapore office and signs MOU with the Government of Singapore"
-      },
-      "summary": {
-        "en": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
-        "th": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption."
-      }
-    },
-    {
-      "id": "anthropic__distillation-defenses",
-      "slug": "distillation-defenses",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/distillation-defenses",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/8c43ae859fe55c00a4b42a1c71e269ad55f95f99.jpg",
-      "title": {
-        "en": "Strengthening our defenses against distillation attacks",
-        "th": "Strengthening our defenses against distillation attacks"
-      },
-      "summary": {
-        "en": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
-        "th": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%."
-      }
-    },
-    {
-      "id": "anthropic__anthropic-cyber-mission",
-      "slug": "anthropic-cyber-mission",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg",
-      "title": {
-        "en": "Introducing the Anthropic Cyber Mission",
-        "th": "Introducing the Anthropic Cyber Mission"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__2026-usage-policy-update",
-      "slug": "2026-usage-policy-update",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "2026 Usage Policy update",
-        "th": "2026 Usage Policy update"
-      },
-      "summary": {
-        "en": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-        "th": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made."
-      }
-    },
-    {
-      "id": "anthropic__genesis-mission-commitment",
-      "slug": "genesis-mission-commitment",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Building on our commitment to American scientific discovery",
-        "th": "Building on our commitment to American scientific discovery"
-      },
-      "summary": {
-        "en": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
-        "th": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI."
-      }
-    },
-    {
-      "id": "anthropic__cyber-verification-program",
-      "slug": "cyber-verification-program",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Expanding the Cyber Verification Program",
-        "th": "Expanding the Cyber Verification Program"
-      },
-      "summary": {
-        "en": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-        "th": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals."
-      }
-    },
-    {
-      "id": "anthropic__claude-frontier-academy",
-      "slug": "claude-frontier-academy",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-        "th": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap"
-      },
-      "summary": {
-        "en": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.",
-        "th": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027."
-      }
-    },
-    {
-      "id": "anthropic__barclays-scales-claude",
-      "slug": "barclays-scales-claude",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/barclays-scales-claude",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.387Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Barclays scales Claude to upgrade operations and improve client experience",
-        "th": "Barclays scales Claude to upgrade operations and improve client experience"
-      },
-      "summary": {
-        "en": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
-        "th": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations."
-      }
-    },
-    {
-      "id": "anthropic__announcements",
-      "slug": "announcements",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/announcements",
-      "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Announcements",
-        "th": "Announcements"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
     {
       "id": "anthropic__public-benefit-fund",
       "slug": "public-benefit-fund",
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/public-benefit-fund",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
       "title": {
         "en": "Investing in the public benefit",
@@ -177,7 +24,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/s1-sec",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Anthropic files S-1 with the SEC for proposed initial public offering",
@@ -194,7 +41,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/features",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Features",
@@ -211,7 +58,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Joint statement on transition to post-quantum cryptography",
@@ -228,7 +75,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/security",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Security",
@@ -245,7 +92,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/ipo-close",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -262,7 +109,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Anthropic prices initial public offering",
@@ -279,7 +126,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/roadshow-launch",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Anthropic launches roadshow for proposed initial public offering",
@@ -296,7 +143,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
       "title": {
         "en": "AI for Science expands to foundations and research institutions",
@@ -313,7 +160,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg",
       "title": {
         "en": "Expanding our partnership with GSA to bring Claude to all levels of government",
@@ -330,7 +177,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/partnerships",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Partnerships",
@@ -347,7 +194,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Donating Agent Skills to the Agentic AI Foundation",
@@ -364,7 +211,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/product",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Product",
@@ -381,7 +228,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
       "title": {
         "en": "Open call for guest investigators in the life sciences",
@@ -398,7 +245,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
@@ -415,7 +262,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
       "title": {
         "en": "An update on independent evaluators",
@@ -432,7 +279,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/policy",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Policy",
@@ -449,7 +296,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/2026-us-midterms",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
       "title": {
         "en": "Preparing for the 2026 US midterms",
@@ -466,7 +313,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/safeguards",
       "category": "News",
-      "date": "2026-12-03T09:39:10.386Z",
+      "date": "2026-12-04T07:02:27.765Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Safeguards",
@@ -475,6 +322,295 @@
       "summary": {
         "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
         "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__singapore-office-opening",
+      "slug": "singapore-office-opening",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/singapore-office-opening",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+        "th": "Anthropic opens Singapore office and signs MOU with the Government of Singapore"
+      },
+      "summary": {
+        "en": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
+        "th": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption."
+      }
+    },
+    {
+      "id": "anthropic__distillation-defenses",
+      "slug": "distillation-defenses",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/distillation-defenses",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/8c43ae859fe55c00a4b42a1c71e269ad55f95f99.jpg",
+      "title": {
+        "en": "Strengthening our defenses against distillation attacks",
+        "th": "Strengthening our defenses against distillation attacks"
+      },
+      "summary": {
+        "en": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
+        "th": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%."
+      }
+    },
+    {
+      "id": "anthropic__anthropic-cyber-mission",
+      "slug": "anthropic-cyber-mission",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg",
+      "title": {
+        "en": "Introducing the Anthropic Cyber Mission",
+        "th": "Introducing the Anthropic Cyber Mission"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__2026-usage-policy-update",
+      "slug": "2026-usage-policy-update",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "2026 Usage Policy update",
+        "th": "2026 Usage Policy update"
+      },
+      "summary": {
+        "en": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
+        "th": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made."
+      }
+    },
+    {
+      "id": "anthropic__genesis-mission-commitment",
+      "slug": "genesis-mission-commitment",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Building on our commitment to American scientific discovery",
+        "th": "Building on our commitment to American scientific discovery"
+      },
+      "summary": {
+        "en": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+        "th": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI."
+      }
+    },
+    {
+      "id": "anthropic__cyber-verification-program",
+      "slug": "cyber-verification-program",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Expanding the Cyber Verification Program",
+        "th": "Expanding the Cyber Verification Program"
+      },
+      "summary": {
+        "en": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
+        "th": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals."
+      }
+    },
+    {
+      "id": "anthropic__claude-frontier-academy",
+      "slug": "claude-frontier-academy",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+        "th": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap"
+      },
+      "summary": {
+        "en": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.",
+        "th": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027."
+      }
+    },
+    {
+      "id": "anthropic__barclays-scales-claude",
+      "slug": "barclays-scales-claude",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/barclays-scales-claude",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.765Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Barclays scales Claude to upgrade operations and improve client experience",
+        "th": "Barclays scales Claude to upgrade operations and improve client experience"
+      },
+      "summary": {
+        "en": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
+        "th": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations."
+      }
+    },
+    {
+      "id": "anthropic__announcements",
+      "slug": "announcements",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/announcements",
+      "category": "News",
+      "date": "2026-12-04T07:02:27.764Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Announcements",
+        "th": "Announcements"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "huggingface__qwen4",
+      "slug": "qwen4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "News",
+      "date": "2026-12-04T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "th": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      },
+      "summary": {
+        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "th": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      }
+    },
+    {
+      "id": "google-ai__gemini-api-mid-conversation-updates",
+      "slug": "gemini-api-mid-conversation-updates",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "category": "Developer tools",
+      "date": "2026-12-03T18:00:00.000Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+      "title": {
+        "en": "Introducing mid-conversation instructions in the Gemini API",
+        "th": "Introducing mid-conversation instructions in the Gemini API"
+      },
+      "summary": {
+        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c",
+        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c"
+      }
+    },
+    {
+      "id": "google-ai__google-ai-updates-november-2026",
+      "slug": "google-ai-updates-november-2026",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "category": "AI",
+      "date": "2026-12-03T17:00:00.000Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+      "title": {
+        "en": "The latest AI news we announced in November 2026",
+        "th": "The latest AI news we announced in November 2026"
+      },
+      "summary": {
+        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026"
+      }
+    },
+    {
+      "id": "huggingface__molmo3",
+      "slug": "molmo3",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "News",
+      "date": "2026-12-03T15:55:32.000Z",
+      "image": null,
+      "title": {
+        "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "th": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+      },
+      "summary": {
+        "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "th": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+      }
+    },
+    {
+      "id": "openai__intuit",
+      "slug": "intuit",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "category": "News",
+      "date": "2026-12-03T14:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "th": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      },
+      "summary": {
+        "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "th": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      }
+    },
+    {
+      "id": "google-ai__holiday-trends-tips-prompts-2026",
+      "slug": "holiday-trends-tips-prompts-2026",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "category": "Gemini App",
+      "date": "2026-12-03T14:00:00.000Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+      "title": {
+        "en": "3 Gemini holiday trends — and prompts to try",
+        "th": "3 Gemini holiday trends — and prompts to try"
+      },
+      "summary": {
+        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swap",
+        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swap"
+      }
+    },
+    {
+      "id": "openai__how-we-measure-alignment",
+      "slug": "how-we-measure-alignment",
+      "source": "openai",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "category": "Safety and Alignment",
+      "date": "2026-12-03T12:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "How we measure alignment",
+        "th": "How we measure alignment"
+      },
+      "summary": {
+        "en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "th": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+      }
+    },
+    {
+      "id": "openai__pillsbury",
+      "slug": "pillsbury",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "category": "News",
+      "date": "2026-12-03T08:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Pillsbury is rethinking access to its collective legal knowledge",
+        "th": "Pillsbury is rethinking access to its collective legal knowledge"
+      },
+      "summary": {
+        "en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "th": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
       }
     },
     {
@@ -526,23 +662,6 @@
       "summary": {
         "en": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
         "th": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-      }
-    },
-    {
-      "id": "huggingface__molmoweb2",
-      "slug": "molmoweb2",
-      "source": "huggingface",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "category": "News",
-      "date": "2026-12-02T15:59:23.000Z",
-      "image": null,
-      "title": {
-        "en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-        "th": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
-      },
-      "summary": {
-        "en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-        "th": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
       }
     },
     {
@@ -886,6 +1005,23 @@
       }
     },
     {
+      "id": "huggingface__agent-evals-on-the-hub",
+      "slug": "agent-evals-on-the-hub",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "category": "News",
+      "date": "2026-11-28T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Evaluating agents entirely on the Hub",
+        "th": "Evaluating agents entirely on the Hub"
+      },
+      "summary": {
+        "en": "Evaluating agents entirely on the Hub",
+        "th": "Evaluating agents entirely on the Hub"
+      }
+    },
+    {
       "id": "huggingface__video-trainium3",
       "slug": "video-trainium3",
       "source": "huggingface",
@@ -1022,23 +1158,6 @@
       }
     },
     {
-      "id": "openai__ifood",
-      "slug": "ifood",
-      "source": "openai",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "category": "News",
-      "date": "2026-11-24T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "How iFood scales coding agents across 15,000 repositories",
-        "th": "How iFood scales coding agents across 15,000 repositories"
-      },
-      "summary": {
-        "en": "How iFood scales coding agents across 15,000 repositories",
-        "th": "How iFood scales coding agents across 15,000 repositories"
-      }
-    },
-    {
       "id": "openai__clay-plugins-openai",
       "slug": "clay-plugins-openai",
       "source": "openai",
@@ -1053,6 +1172,23 @@
       "summary": {
         "en": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
         "th": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+      }
+    },
+    {
+      "id": "openai__ifood",
+      "slug": "ifood",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "category": "News",
+      "date": "2026-11-24T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "How iFood scales coding agents across 15,000 repositories",
+        "th": "How iFood scales coding agents across 15,000 repositories"
+      },
+      "summary": {
+        "en": "How iFood scales coding agents across 15,000 repositories",
+        "th": "How iFood scales coding agents across 15,000 repositories"
       }
     },
     {
@@ -1328,40 +1464,6 @@
       }
     },
     {
-      "id": "openai__deploying-daybreak-red",
-      "slug": "deploying-daybreak-red",
-      "source": "openai",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "category": "Guides",
-      "date": "2026-11-19T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Deploying Daybreak Red",
-        "th": "Deploying Daybreak Red"
-      },
-      "summary": {
-        "en": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-        "th": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
-      }
-    },
-    {
-      "id": "openai__pr-scans-demo",
-      "slug": "pr-scans-demo",
-      "source": "openai",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "category": "Demos",
-      "date": "2026-11-19T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "See PR scans in action",
-        "th": "See PR scans in action"
-      },
-      "summary": {
-        "en": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-        "th": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
-      }
-    },
-    {
       "id": "openai__daybreak-blue-onboarding-demo",
       "slug": "daybreak-blue-onboarding-demo",
       "source": "openai",
@@ -1379,6 +1481,23 @@
       }
     },
     {
+      "id": "openai__deploying-daybreak-red",
+      "slug": "deploying-daybreak-red",
+      "source": "openai",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "category": "Guides",
+      "date": "2026-11-19T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Deploying Daybreak Red",
+        "th": "Deploying Daybreak Red"
+      },
+      "summary": {
+        "en": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+        "th": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
+      }
+    },
+    {
       "id": "openai__codex-security-plugin-demo",
       "slug": "codex-security-plugin-demo",
       "source": "openai",
@@ -1393,6 +1512,23 @@
       "summary": {
         "en": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
         "th": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
+      }
+    },
+    {
+      "id": "openai__pr-scans-demo",
+      "slug": "pr-scans-demo",
+      "source": "openai",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "category": "Demos",
+      "date": "2026-11-19T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "See PR scans in action",
+        "th": "See PR scans in action"
+      },
+      "summary": {
+        "en": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+        "th": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
       }
     },
     {
@@ -1583,23 +1719,6 @@
       }
     },
     {
-      "id": "openai__le-groupe-figaro-and-openai-announce-partnership",
-      "slug": "le-groupe-figaro-and-openai-announce-partnership",
-      "source": "openai",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "category": "Company",
-      "date": "2026-11-18T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-        "th": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT"
-      },
-      "summary": {
-        "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-        "th": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
-      }
-    },
-    {
       "id": "openai__advancing-chip-design-with-our-models",
       "slug": "advancing-chip-design-with-our-models",
       "source": "openai",
@@ -1614,6 +1733,23 @@
       "summary": {
         "en": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
         "th": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
+      }
+    },
+    {
+      "id": "openai__le-groupe-figaro-and-openai-announce-partnership",
+      "slug": "le-groupe-figaro-and-openai-announce-partnership",
+      "source": "openai",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "category": "Company",
+      "date": "2026-11-18T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+        "th": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT"
+      },
+      "summary": {
+        "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+        "th": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
       }
     },
     {
@@ -1685,23 +1821,6 @@
       }
     },
     {
-      "id": "openai__introducing-chatgpt-for-sales",
-      "slug": "introducing-chatgpt-for-sales",
-      "source": "openai",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "category": "Product",
-      "date": "2026-11-17T08:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Introducing ChatGPT for Sales",
-        "th": "Introducing ChatGPT for Sales"
-      },
-      "summary": {
-        "en": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-        "th": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward."
-      }
-    },
-    {
       "id": "openai__strengthening-nato-allied-cyber-defences-ai",
       "slug": "strengthening-nato-allied-cyber-defences-ai",
       "source": "openai",
@@ -1716,40 +1835,6 @@
       "summary": {
         "en": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
         "th": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems."
-      }
-    },
-    {
-      "id": "openai__astra-law-6-2",
-      "slug": "astra-law-6-2",
-      "source": "openai",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "category": "Company",
-      "date": "2026-11-17T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Astra for Law leads in legal intelligence",
-        "th": "Astra for Law leads in legal intelligence"
-      },
-      "summary": {
-        "en": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-        "th": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access."
-      }
-    },
-    {
-      "id": "openai__introducing-openai-for-chile",
-      "slug": "introducing-openai-for-chile",
-      "source": "openai",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "category": "Global Affairs",
-      "date": "2026-11-17T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Introducing OpenAI for Chile",
-        "th": "Introducing OpenAI for Chile"
-      },
-      "summary": {
-        "en": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-        "th": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
       }
     },
     {
@@ -2280,23 +2365,6 @@
       }
     },
     {
-      "id": "google-ai__google-ai-updates-october-2026",
-      "slug": "google-ai-updates-october-2026",
-      "source": "google-ai",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-      "category": "AI",
-      "date": "2026-11-02T17:45:00.000Z",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp",
-      "title": {
-        "en": "The latest AI news we announced in October 2026",
-        "th": "ข่าว AI ล่าสุดที่เราประกาศในเดือนตุลาคม 2026"
-      },
-      "summary": {
-        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from October 2026",
-        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp\">นี่คือการอัปเดต AI ล่าสุดของ Google ตั้งแต่เดือนตุลาคม 2026"
-      }
-    },
-    {
       "id": "deepmind__speeding-up-planning-decisions-with-ai",
       "slug": "speeding-up-planning-decisions-with-ai",
       "source": "deepmind",
@@ -2399,23 +2467,6 @@
       }
     },
     {
-      "id": "huggingface__lfm3",
-      "slug": "lfm3",
-      "source": "huggingface",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "category": "News",
-      "date": "2026-10-27T17:16:52.000Z",
-      "image": null,
-      "title": {
-        "en": "Build specialized multimodal models with LFM3",
-        "th": "Build specialized multimodal models with LFM3"
-      },
-      "summary": {
-        "en": "Build specialized multimodal models with LFM3",
-        "th": "Build specialized multimodal models with LFM3"
-      }
-    },
-    {
       "id": "deepmind__genie-4-a-new-generation-of-world-simulation",
       "slug": "genie-4-a-new-generation-of-world-simulation",
       "source": "deepmind",
@@ -2433,40 +2484,6 @@
       }
     },
     {
-      "id": "google-ai__ai-quests-polar-peaks",
-      "slug": "ai-quests-polar-peaks",
-      "source": "google-ai",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-      "category": "Learning & Education",
-      "date": "2026-10-26T16:00:00.000Z",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_sharing_updated.max-600x600.format-webp.webp",
-      "title": {
-        "en": "Our newest AI Quest: Mapping the human brain",
-        "th": "Our newest AI Quest: Mapping the human brain"
-      },
-      "summary": {
-        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_sharing_updated.max-600x600.format-webp.webp\">Learn AI literacy via Google’s latest AI Quests lesson on neuroscience, “Polar Peaks.”",
-        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_sharing_updated.max-600x600.format-webp.webp\">Learn AI literacy via Google’s latest AI Quests lesson on neuroscience, “Polar Peaks.”"
-      }
-    },
-    {
-      "id": "huggingface__torch-neuronx-model-support",
-      "slug": "torch-neuronx-model-support",
-      "source": "huggingface",
-      "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-      "category": "News",
-      "date": "2026-10-23T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Does Your Model Run on AWS Trainium? Look It Up",
-        "th": "Does Your Model Run on AWS Trainium? Look It Up"
-      },
-      "summary": {
-        "en": "Does Your Model Run on AWS Trainium? Look It Up",
-        "th": "Does Your Model Run on AWS Trainium? Look It Up"
-      }
-    },
-    {
       "id": "deepmind__beyond-tree-cover-mapping-the-worlds-forest-types",
       "slug": "beyond-tree-cover-mapping-the-worlds-forest-types",
       "source": "deepmind",
@@ -2481,23 +2498,6 @@
       "summary": {
         "en": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
         "th": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types."
-      }
-    },
-    {
-      "id": "google-ai__e-conomy-sea-report-2026",
-      "slug": "e-conomy-sea-report-2026",
-      "source": "google-ai",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
-      "category": "Google in Asia",
-      "date": "2026-10-21T04:00:00.000Z",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/e-Conomy_SEA_hero.max-600x600.format-webp.webp",
-      "title": {
-        "en": "Southeast Asia’s digital economy to hit $368 billion",
-        "th": "เศรษฐกิจดิจิทัลของเอเชียตะวันออกเฉียงใต้จะมีมูลค่าถึง 368 พันล้านดอลลาร์"
-      },
-      "summary": {
-        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/e-Conomy_SEA_hero.max-600x600.format-webp.webp\">Widespread AI adoption is propelling Southeast Asia's digital economy to a projected $368 billion ",
-        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/e-Conomy_SEA_hero.max-600x600.format-webp.webp\">การนำ AI มาใช้อย่างแพร่หลายกำลังขับเคลื่อนเศรษฐกิจดิจิทัลของเอเชียตะวันออกเฉียงใต้ให้มีมูลค่า 368 พันล้านดอลลาร์"
       }
     },
     {

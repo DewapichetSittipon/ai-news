@@ -60,8 +60,8 @@
     {
       "type": "p",
       "text": {
-        "en": "We will also connect AWS Continuum for code vulnerabilities with Daybreak to help teams decide which vulnerabilities need attention first and test fixes before they ship. A flaw in a public-facing service with access to customer records may warrant an immediate fix. That same flaw may be unreachable in an isolated test environment. AWS Continuum uses evidence from the customer’s AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them. This helps security teams decide when a risk justifies interrupting planned engineering work.",
-        "th": "We will also connect AWS Continuum for code vulnerabilities with Daybreak to help teams decide which vulnerabilities need attention first and test fixes before they ship. A flaw in a public-facing service with access to customer records may warrant an immediate fix. That same flaw may be unreachable in an isolated test environment. AWS Continuum uses evidence from the customer’s AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them. This helps security teams decide when a risk justifies interrupting planned engineering work."
+        "en": "AWS Continuum for code vulnerabilities is now generally available in Daybreak. Teams can use it to prioritize vulnerabilities and test fixes before shipping them. A flaw in a public-facing service with access to customer records may warrant an immediate fix. That same flaw may be unreachable in an isolated test environment. AWS Continuum uses evidence from the customer’s AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them. This helps security teams decide when a risk justifies interrupting planned engineering work.",
+        "th": "AWS Continuum for code vulnerabilities is now generally available in Daybreak. Teams can use it to prioritize vulnerabilities and test fixes before shipping them. A flaw in a public-facing service with access to customer records may warrant an immediate fix. That same flaw may be unreachable in an isolated test environment. AWS Continuum uses evidence from the customer’s AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them. This helps security teams decide when a risk justifies interrupting planned engineering work."
       }
     },
     {
@@ -81,8 +81,8 @@
     {
       "type": "p",
       "text": {
-        "en": "We’re also bringing OpenAI models to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions.",
-        "th": "We’re also bringing OpenAI models to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions."
+        "en": "We’re also bringing OpenAI models on-premises to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions.",
+        "th": "We’re also bringing OpenAI models on-premises to customers’ own data centers through Amazon Bedrock via AWS AI Factories. AWS deploys and operates the dedicated infrastructure, with inference—including prompts and responses—processed within the customer’s security perimeter. This gives governments and enterprises with strict security, regulatory, or data sovereignty requirements a way to use frontier AI in their own data centers through the same Bedrock APIs they use in AWS Regions."
       }
     },
     {
@@ -127,6 +127,18 @@
     },
     {
       "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5wDtbOaMHJ2NEE0g0RzKDz/e84ec68c58680cf5003d755ba417a421/cover.png?w=3840&q=90&fm=webp",
+      "alt": "Joint statement on transition to post-quantum cryptography > cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "SecurityDec 2, 2026",
+        "th": "SecurityDec 2, 2026"
+      }
+    },
+    {
+      "type": "img",
       "src": "https://images.ctfassets.net/kftzwdyauwt9/JkiKVKpkizUxQZyKt5CWL/4ced46638ed62d29bd9fce5ed4e6cba9/people-must-remain-in-control-of-the-future-cover.png?w=3840&q=90&fm=webp",
       "alt": "People must remain in control of the future — Cover"
     },
@@ -135,18 +147,6 @@
       "text": {
         "en": "CompanyNov 30, 2026",
         "th": "CompanyNov 30, 2026"
-      }
-    },
-    {
-      "type": "img",
-      "src": "https://images.ctfassets.net/kftzwdyauwt9/58krbvagr72pZbh5v5MX7d/7257d958e4c18b1c28895a7555277735/shirudo-final-square-2x.png?w=3840&q=90&fm=webp",
-      "alt": "Introducing Shirudo — square"
-    },
-    {
-      "type": "p",
-      "text": {
-        "en": "SecurityNov 23, 2026",
-        "th": "SecurityNov 23, 2026"
       }
     }
   ]

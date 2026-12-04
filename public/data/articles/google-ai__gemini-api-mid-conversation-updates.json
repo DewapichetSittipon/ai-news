@@ -1,0 +1,372 @@
+{
+  "id": "google-ai__gemini-api-mid-conversation-updates",
+  "slug": "gemini-api-mid-conversation-updates",
+  "source": "google-ai",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "category": "Developer tools",
+  "date": "2026-12-03T18:00:00.000Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+  "title": {
+    "en": "Introducing mid-conversation instructions in the Gemini API",
+    "th": "Introducing mid-conversation instructions in the Gemini API"
+  },
+  "summary": {
+    "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c",
+    "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c"
+  },
+  "body": [
+    {
+      "type": "li",
+      "text": {
+        "en": "Home",
+        "th": "บ้าน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Innovation & AI",
+        "th": "นวัตกรรมและเอไอ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Technology",
+        "th": "เทคโนโลยี"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Developer tools",
+        "th": "เครื่องมือสำหรับนักพัฒนา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Dec 03, 2026",
+        "th": "Dec 03, 2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "x.com",
+        "th": "x.com"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Facebook",
+        "th": "เฟสบุ๊ค"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "LinkedIn",
+        "th": "ลิงค์อิน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mail",
+        "th": "จดหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Copy link",
+        "th": "คัดลอกลิงก์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.",
+        "th": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Trey Nguyen",
+        "th": "Trey Nguyen"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Product Manager, Gemini API",
+        "th": "Product Manager, Gemini API"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Daniel Kyme",
+        "th": "Daniel Kyme"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Product Manager, Google Cloud",
+        "th": "Product Manager, Google Cloud"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "x.com",
+        "th": "x.com"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Facebook",
+        "th": "เฟสบุ๊ค"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "LinkedIn",
+        "th": "ลิงค์อิน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mail",
+        "th": "จดหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Copy link",
+        "th": "คัดลอกลิงก์"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-200.format-webp.webp",
+      "alt": "Mid-conversation instruction and tool changes preview"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Your browser does not support the audio element.",
+        "th": "เบราว์เซอร์ของคุณไม่รองรับองค์ประกอบเสียง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API. This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.",
+        "th": "Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API. This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.",
+        "th": "Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Developers have commonly relied on two workarounds:",
+        "th": "Developers have commonly relied on two workarounds:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Putting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them.",
+        "th": "Putting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Rewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency.",
+        "th": "Rewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.",
+        "th": "The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/inline_option_2_infra_2352x1458.width-1200.format-webp.webp",
+      "alt": "Preview of inline option 2 for min-conversation updates. Adding instructions and tools without resetting cache"
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How it works",
+        "th": "How it works"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:",
+        "th": "To send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction. Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction.",
+        "th": "Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction. Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "When you retrieve an interaction with client.interactions.get(id=turn2.id), each system_input step appears in order alongside user_input and model_output, making multi-turn agent traces straightforward to audit and debug:",
+        "th": "When you retrieve an interaction with client.interactions.get(id=turn2.id), each system_input step appears in order alongside user_input and model_output, making multi-turn agent traces straightforward to audit and debug:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one system_input step per turn directly before user_input, containing text content, tool updates, or both.",
+        "th": "Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one system_input step per turn directly before user_input, containing text content, tool updates, or both."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How mid-conversation tool updates work",
+        "th": "How mid-conversation tool updates work"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Tool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With system_input, we recommend you leave the same top-level tools list on every turn and use added_tools and removed_tools to update which functions the model can call as the session evolves. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools.",
+        "th": "Tool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With system_input, we recommend you leave the same top-level tools list on every turn and use added_tools and removed_tools to update which functions the model can call as the session evolves. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In this example, a support agent starts with get_store_hours and issue_refund. On the next turn, the app removes issue_refund and adds create_escalation_ticket while keeping the top-level tools list identical:",
+        "th": "In this example, a support agent starts with get_store_hours and issue_refund. On the next turn, the app removes issue_refund and adds create_escalation_ticket while keeping the top-level tools list identical:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools, letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable.",
+        "th": "Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools, letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Keep in mind that system_input, added_tools, and removed_tools steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of system_input.",
+        "th": "Keep in mind that system_input, added_tools, and removed_tools steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of system_input."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How you can use it",
+        "th": "How you can use it"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Session-dependent constraints: Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits.",
+        "th": "Session-dependent constraints: Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Long-horizon instruction reinforcement: Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows.",
+        "th": "Long-horizon instruction reinforcement: Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Dynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review.",
+        "th": "Dynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Live operational changes: Disable a tool and update guidance mid-session when a downstream dependency goes offline, then restore it once service recovers.",
+        "th": "Live operational changes: Disable a tool and update guidance mid-session when a downstream dependency goes offline, then restore it once service recovers."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Large tool catalogs: Start with a small set of tools and add more as the task needs them, without declaring every tool up front or breaking the cache.",
+        "th": "Large tool catalogs: Start with a small set of tools and add more as the task needs them, without declaring every tool up front or breaking the cache."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How pricing and supported models work",
+        "th": "How pricing and supported models work"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change.",
+        "th": "Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint), in the Gemini API. Support for Gemini Enterprise Agent Platform to come soon.",
+        "th": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint), in the Gemini API. Support for Gemini Enterprise Agent Platform to come soon."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Get started today by reading the documentation, comparing Gemini models to find the right Gemini 4 model for your workload, and join the discussion on the AI Developer Forum.",
+        "th": "Get started today by reading the documentation, comparing Gemini models to find the right Gemini 4 model for your workload, and join the discussion on the AI Developer Forum."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Developer tools",
+        "th": "เครื่องมือสำหรับนักพัฒนา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "AI",
+        "th": "AI"
+      }
+    }
+  ]
+}

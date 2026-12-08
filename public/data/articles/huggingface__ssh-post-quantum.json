@@ -1,0 +1,653 @@
+{
+  "id": "huggingface__ssh-post-quantum",
+  "slug": "ssh-post-quantum",
+  "source": "huggingface",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "category": "News",
+  "date": "2026-12-08T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "Post-quantum SSH on the Hub",
+    "th": "SSH หลังควอนตัมบนฮับ"
+  },
+  "summary": {
+    "en": "Post-quantum SSH on the Hub",
+    "th": "SSH หลังควอนตัมบนฮับ"
+  },
+  "body": [
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/644bf6ef778ecbfb977e8e84/x2zFOkSIhDHf0LEZ1wzbU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/5f0c746619cb630495b814fd/wRUhB9XHntLBVYKdhKDJN.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/gpJEKECArWSGxOcZXnK08.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/67289c93ff90038d9a6e5675/klana6SP95tj8-VwXnIYC.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/620b7c408f5871b8a1a168a7/49M2lucv3I24rOMJFnhVd.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/gY6UEK3sv2h1aO78Ld7RU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "+15",
+        "th": "+15"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/61a5dcedf14aa6d7c74925f7/ZbVN8MsvjWwanqOwUdIeC.png",
+      "alt": "Adrien's avatar"
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Who is affected",
+        "th": "ใครได้รับผลกระทบ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What changes",
+        "th": "มีการเปลี่ยนแปลงอะไรบ้าง"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What you need to do On your machine In CI and automation If you still use a DSA key",
+        "th": "สิ่งที่คุณต้องทำบนเครื่องของคุณใน CI และระบบอัตโนมัติ หากคุณยังคงใช้คีย์ DSA"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "On your machine",
+        "th": "บนเครื่องของคุณ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "In CI and automation",
+        "th": "ใน CI และระบบอัตโนมัติ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "If you still use a DSA key",
+        "th": "หากคุณยังคงใช้คีย์ DSA"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "New host key fingerprints known_hosts lines",
+        "th": "ลายนิ้วมือคีย์โฮสต์ใหม่บรรทัดknown_hosts"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "known_hosts lines",
+        "th": "สายknown_hosts"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Why post-quantum SSH, and why now",
+        "th": "ทำไมต้อง SSH หลังควอนตัม และทำไมต้องตอนนี้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Check your key exchange",
+        "th": "ตรวจสอบการแลกเปลี่ยนกุญแจของคุณ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Try a post-quantum key",
+        "th": "ลองใช้คีย์หลังควอนตัม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "FAQ",
+        "th": "คำถามที่พบบ่อย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "For our community",
+        "th": "เพื่อชุมชนของเรา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account.",
+        "th": "ในวันพุธที่ 9 ธันวาคม 2026 เวลา 09:00 UTC เราจะหมุนเวียนคีย์โฮสต์ SSH ของ hf.co (Git บน SSH), ssh.hf.space (Spaces) และ ssh.hf.jobs (งาน) ชุดใหม่แต่ละชุดจะมีคีย์โฮสต์หลังควอนตัม คุณสามารถเลือกใช้คีย์ SSH หลังควอนตัมในบัญชีของคุณได้"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Who is affected",
+        "th": "ใครได้รับผลกระทบ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You are affected if you connect to the Hub over SSH, on your machine or in CI:",
+        "th": "คุณจะได้รับผลกระทบหากคุณเชื่อมต่อกับฮับผ่าน SSH บนเครื่องของคุณหรือใน CI:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "with Git: run git remote -v in your repository. If the remote starts with git@hf.co:, read on. If it starts with https://huggingface.co/, nothing changes for you;",
+        "th": "ด้วย Git: รัน git remote -v ในพื้นที่เก็บข้อมูลของคุณ หากรีโมตขึ้นต้นด้วย git@hf.co: โปรดอ่านต่อ หากขึ้นต้นด้วย https://huggingface.co/ จะไม่มีอะไรเปลี่ยนแปลงสำหรับคุณ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "to a Space or a Job, with ssh or with hf spaces ssh and hf jobs ssh.",
+        "th": "ไปยัง Space หรืองาน ด้วย ssh หรือด้วยช่องว่าง hf ssh และ hf งาน ssh"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Tokens and HTTPS access are not affected.",
+        "th": "โทเค็นและการเข้าถึง HTTPS จะไม่ได้รับผลกระทบ"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What changes",
+        "th": "มีการเปลี่ยนแปลงอะไรบ้าง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On December 9, 2026 at 09:00 UTC:",
+        "th": "วันที่ 9 ธันวาคม 2026 เวลา 09:00 UTC:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "the host keys of hf.co, ssh.hf.space and ssh.hf.jobs change;",
+        "th": "คีย์โฮสต์ของ hf.co, ssh.hf.space และ ssh.hf.jobs เปลี่ยนไป"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "hf.co, ssh.hf.space and ssh.hf.jobs refuse RSA signatures with SHA-1 (ssh-rsa).",
+        "th": "hf.co, ssh.hf.space และ ssh.hf.jobs ปฏิเสธลายเซ็น RSA ด้วย SHA-1 (ssh-rsa)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected.",
+        "th": "คีย์ RSA ทุกขนาดยังคงใช้งานได้: ไคลเอนต์ OpenSSH ทุกตัวตั้งแต่เวอร์ชัน 7.2 (2016) ลงนามด้วย SHA-2 (rsa-sha2-256 หรือ rsa-sha2-512) เฉพาะไคลเอ็นต์หรือไลบรารีรุ่นเก่าที่ลงนามด้วย SHA-1 เสมอเท่านั้นที่จะได้รับผลกระทบ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On all three endpoints:",
+        "th": "บนปลายทางทั้งสาม:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The servers offer the hybrid post-quantum key exchange mlkem768x25519-sha256. This is live since December 3, 2026.",
+        "th": "เซิร์ฟเวอร์นำเสนอการแลกเปลี่ยนคีย์หลังควอนตัมแบบไฮบริด mlkem768x25519-sha256 เผยแพร่ตั้งแต่วันที่ 3 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Since December 7, 2026, you can add ssh-mldsa44-ed25519 keys in your SSH key settings.",
+        "th": "ตั้งแต่วันที่ 7 ธันวาคม 2026 คุณจะเพิ่มคีย์ ssh-mldsa44-ed25519 ในการตั้งค่าคีย์ SSH ได้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "DSA (ssh-dss) keys are no longer accepted.",
+        "th": "ระบบไม่ยอมรับคีย์ DSA (ssh-dss) อีกต่อไป"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Your Ed25519, ECDSA and RSA keys keep working.",
+        "th": "คีย์ Ed25519, ECDSA และ RSA ของคุณยังคงใช้งานได้"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What you need to do",
+        "th": "สิ่งที่คุณต้องทำ"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "On your machine",
+        "th": "บนเครื่องของคุณ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with:",
+        "th": "หลังจากการหมุนเวียน git pull หรือ git push ถัดไปของคุณบน SSH หรือการเชื่อมต่อ SSH ถัดไปของคุณกับ Space หรืองาน จะหยุดด้วย:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Install the official keys first, then connect with strict checking:",
+        "th": "ติดตั้งคีย์อย่างเป็นทางการก่อน จากนั้นเชื่อมต่อกับการตรวจสอบอย่างเข้มงวด:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you use another known_hosts file, add -f <file> to ssh-keygen -R. If you connect through an alias in ~/.ssh/config, or on a custom port, use the name that is in your known_hosts file.",
+        "th": "หากคุณใช้ไฟล์known_hostsอื่น ให้เพิ่ม -f <file> ใน ssh-keygen -R หากคุณเชื่อมต่อผ่านนามแฝงใน ~/.ssh/config หรือบนพอร์ตที่กำหนดเอง ให้ใช้ชื่อที่อยู่ในไฟล์known_hostsของคุณ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you prefer to accept the key when SSH asks, compare the key type and the full SHA256 fingerprint with the list below. If anything does not match, stop, and contact us at security@huggingface.co.",
+        "th": "หากคุณต้องการยอมรับกุญแจเมื่อ SSH ถาม ให้เปรียบเทียบประเภทกุญแจและลายนิ้วมือ SHA256 แบบเต็มกับรายการด้านล่าง หากมีสิ่งใดไม่ตรงกัน โปรดหยุดและติดต่อเราที่ security@huggingface.co"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "In CI and automation",
+        "th": "ใน CI และระบบอัตโนมัติ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you pin our host keys in CI, in a Docker image or in a deploy script:",
+        "th": "หากคุณปักหมุดคีย์โฮสต์ของเราใน CI ในอิมเมจ Docker หรือในสคริปต์ปรับใช้:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Before the rotation, add the new known_hosts lines next to the old ones. SSH accepts a key if it matches any line, so your jobs keep working through the cutover.",
+        "th": "ก่อนการหมุนเวียน ให้เพิ่มบรรทัดknown_hostsใหม่ถัดจากบรรทัดเก่า SSH ยอมรับคีย์หากตรงกับบรรทัดใดๆ ดังนั้นงานของคุณจึงทำงานต่อไปผ่านการตัดส่วน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "After the rotation, remove the old lines. Note that ssh-keygen -R <host> removes all the lines of that host, the new ones too: edit the file, or run it and add the new lines again.",
+        "th": "หลังจากหมุนแล้วให้ลบเส้นเก่าออก โปรดทราบว่า ssh-keygen -R <host> จะลบบรรทัดทั้งหมดของโฮสต์นั้น รวมถึงบรรทัดใหม่ด้วย: แก้ไขไฟล์ หรือเรียกใช้และเพิ่มบรรทัดใหม่อีกครั้ง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "During the cutover, which takes a few minutes, a connection can still reach a server with the old keys. With both sets in your file, it works either way.",
+        "th": "ในระหว่างการตัดการเชื่อมต่อซึ่งใช้เวลาไม่กี่นาที การเชื่อมต่อยังคงสามารถเข้าถึงเซิร์ฟเวอร์ด้วยคีย์เก่าได้ ด้วยทั้งสองชุดในไฟล์ของคุณ มันจะทำงานด้วยวิธีใดวิธีหนึ่ง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. Do not use ssh-keyscan to fill it: its output is not authenticated.",
+        "th": "เก็บ StrictHostKeyChecking=yes ไว้ใน CI และตรวจสอบให้แน่ใจว่าพินอยู่ในไฟล์known_hosts ที่กระบวนการ Git ของคุณอ่าน อย่าใช้ ssh-keyscan เพื่อกรอกข้อมูล เนื่องจากเอาต์พุตไม่ได้รับการรับรองความถูกต้อง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our servers do not support OpenSSH's UpdateHostKeys extension, so clients do not pick up the new keys on their own.",
+        "th": "เซิร์ฟเวอร์ของเราไม่รองรับส่วนขยาย UpdateHostKeys ของ OpenSSH ดังนั้นลูกค้าจึงไม่รับคีย์ใหม่ด้วยตนเอง"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "If you still use a DSA key",
+        "th": "หากคุณยังคงใช้คีย์ DSA"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Replace it with an Ed25519 key (ssh-keygen -t ed25519) and add it to your account.",
+        "th": "แทนที่ด้วยคีย์ Ed25519 (ssh-keygen -t ed25519) และเพิ่มลงในบัญชีของคุณ"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "New host key fingerprints",
+        "th": "ลายนิ้วมือคีย์โฮสต์ใหม่"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "From December 9, 2026 at 09:00 UTC, our servers will present these keys.",
+        "th": "ตั้งแต่วันที่ 9 ธันวาคม 2026 เวลา 09:00 UTC เซิร์ฟเวอร์ของเราจะนำเสนอคีย์เหล่านี้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "hf.co:",
+        "th": "hf.co:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ssh.hf.space:",
+        "th": "ssh.hf.space:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ssh.hf.jobs:",
+        "th": "ssh.hf.งาน:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Until then, they present the current keys:",
+        "th": "จนกระทั่งถึงตอนนั้น พวกเขานำเสนอคีย์ปัจจุบัน:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To check the fingerprints of the entries in your known_hosts file:",
+        "th": "หากต้องการตรวจสอบลายนิ้วมือของรายการในไฟล์known_hostsของคุณ:"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "known_hosts lines",
+        "th": "สายknown_hosts"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm. Clients older than OpenSSH 10.6 ignore the ssh-mldsa44-ed25519 lines.",
+        "th": "ssh-rsa ในบรรทัด hf.co เป็นประเภทของคีย์สาธารณะ ไม่ใช่อัลกอริทึมลายเซ็น SHA-1 ไคลเอนต์ที่เก่ากว่า OpenSSH 10.6 จะไม่สนใจบรรทัด ssh-mldsa44-ed25519"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Why post-quantum SSH, and why now",
+        "th": "ทำไมต้อง SSH หลังควอนตัม และทำไมต้องตอนนี้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Until recently, the case for post-quantum cryptography (also called post-AI cryptography by some) was about the future: a large enough quantum computer could one day break the elliptic curves SSH relies on, and traffic recorded today could be decrypted then (\"store now, decrypt later\"). Most estimates put such a computer in the 2030s.",
+        "th": "จนกระทั่งเมื่อไม่นานมานี้ กรณีของการเข้ารหัสหลังควอนตัม (บางคนเรียกว่าการเข้ารหัสหลัง AI) เป็นเรื่องเกี่ยวกับอนาคต: คอมพิวเตอร์ควอนตัมขนาดใหญ่เพียงพอสามารถทำลายเส้นโค้งรูปไข่ที่ SSH พึ่งพาได้สักวันหนึ่ง และการรับส่งข้อมูลที่บันทึกไว้ในปัจจุบันสามารถถอดรหัสได้ในเวลานั้น (\"จัดเก็บตอนนี้ ถอดรหัสในภายหลัง\") การประมาณการส่วนใหญ่ระบุว่าคอมพิวเตอร์ประเภทนี้อยู่ในช่วงปี 2030"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "That timeline is no longer the only reason to move. On December 5, Anthropic and OpenAI announced that their researchers had found weaknesses in some of the cryptography the internet uses today, and that NIST's post-quantum standards \"rely on different math principles that do not share the same weaknesses.\" Both companies are bringing their own migrations forward to the first half of 2027.",
+        "th": "ไทม์ไลน์นั้นไม่ใช่เหตุผลเดียวที่ต้องย้ายอีกต่อไป เมื่อวันที่ 5 ธันวาคม Anthropic และ OpenAI ประกาศว่านักวิจัยพบจุดอ่อนในการเข้ารหัสบางส่วนที่อินเทอร์เน็ตใช้อยู่ในปัจจุบัน และมาตรฐานหลังควอนตัมของ NIST \"อาศัยหลักการทางคณิตศาสตร์ที่แตกต่างกันซึ่งไม่มีจุดอ่อนเหมือนกัน\" ทั้งสองบริษัทกำลังนำการย้ายข้อมูลของตนเองไปใช้ในช่วงครึ่งแรกของปี 2570"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For SSH, this means two things:",
+        "th": "สำหรับ SSH นี่หมายถึงสองสิ่ง:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The key exchange protects your traffic. mlkem768x25519-sha256 combines ML-KEM-768 (NIST FIPS 203) with X25519. The connection stays secure as long as either one holds, so it is never weaker than what you use today. It is the default since OpenSSH 10.0, and OpenSSH 10.1 and later warn you when a connection does not use it.",
+        "th": "การแลกเปลี่ยนคีย์ช่วยปกป้องการรับส่งข้อมูลของคุณ mlkem768x25519-sha256 รวม ML-KEM-768 (NIST FIPS 203) เข้ากับ X25519 การเชื่อมต่อจะปลอดภัยตราบเท่าที่ยังมีการเชื่อมต่ออยู่ ดังนั้นจึงไม่เคยอ่อนแอไปกว่าที่คุณใช้ในปัจจุบัน เป็นค่าเริ่มต้นตั้งแต่ OpenSSH 10.0 และ OpenSSH 10.1 และใหม่กว่าจะเตือนคุณเมื่อการเชื่อมต่อไม่ได้ใช้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Signatures prove who is on each end. ssh-mldsa44-ed25519 combines ML-DSA-44 (NIST FIPS 204) with Ed25519, and a signature is valid only if both parts verify. OpenSSH supports it from 10.6.",
+        "th": "ลายเซ็นพิสูจน์ว่าใครอยู่แต่ละด้าน ssh-mldsa44-ed25519 รวม ML-DSA-44 (NIST FIPS 204) เข้ากับ Ed25519 และลายเซ็นจะมีผลก็ต่อเมื่อมีการยืนยันทั้งสองส่วนเท่านั้น OpenSSH รองรับตั้งแต่ 10.6."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We are rotating all the host keys of hf.co, ssh.hf.space and ssh.hf.jobs at once, post-quantum keys included, so that you update your known_hosts only once.",
+        "th": "เรากำลังหมุนเวียนคีย์โฮสต์ทั้งหมดของ hf.co, ssh.hf.space และ ssh.hf.jobs ในคราวเดียว รวมถึงคีย์หลังควอนตัมด้วย เพื่อให้คุณอัปเดตknown_hosts ของคุณเพียงครั้งเดียวเท่านั้น"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Check your key exchange",
+        "th": "ตรวจสอบการแลกเปลี่ยนกุญแจของคุณ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You should see kex: algorithm: mlkem768x25519-sha256. The -S none option forces a new connection, in case you reuse one with ControlMaster.",
+        "th": "คุณควรเห็น kex: อัลกอริทึม: mlkem768x25519-sha256 ตัวเลือก -S none บังคับให้มีการเชื่อมต่อใหม่ ในกรณีที่คุณนำมาใช้ใหม่กับ ControlMaster"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Try a post-quantum key",
+        "th": "ลองใช้คีย์หลังควอนตัม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You need OpenSSH 10.6 or later (check with ssh -V). Generate a key:",
+        "th": "คุณต้องใช้ OpenSSH 10.6 หรือใหม่กว่า (ตรวจสอบด้วย ssh -V) สร้างคีย์:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Add the content of ~/.ssh/id_mldsa44_ed25519.pub in your SSH key settings. Then test it, with only this key:",
+        "th": "เพิ่มเนื้อหาของ ~/.ssh/id_mldsa44_ed25519.pub ในการตั้งค่าคีย์ SSH ของคุณ จากนั้นทดสอบด้วยคีย์นี้เท่านั้น:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Check that the output contains a Server accepts key: line with the path of this key, and that the greeting shows your username. The same key also works for ssh.hf.space and ssh.hf.jobs.",
+        "th": "ตรวจสอบว่าเอาต์พุตมีคีย์ยอมรับเซิร์ฟเวอร์: สอดคล้องกับเส้นทางของคีย์นี้ และคำทักทายแสดงชื่อผู้ใช้ของคุณ คีย์เดียวกันนี้ยังใช้ได้กับ ssh.hf.space และ ssh.hf.jobs"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "FAQ",
+        "th": "คำถามที่พบบ่อย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Do I need to generate a new SSH key? No. The rotation only concerns the keys of our server. You need a new key only if you still use DSA.",
+        "th": "ฉันจำเป็นต้องสร้างคีย์ SSH ใหม่หรือไม่ ไม่ การหมุนเวียนเกี่ยวข้องกับคีย์ของเซิร์ฟเวอร์ของเราเท่านั้น คุณต้องมีคีย์ใหม่เฉพาะในกรณีที่คุณยังคงใช้ DSA อยู่"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Do I have to use a post-quantum key? No, it is optional. Your traffic is protected against recorded-traffic attacks as soon as your client negotiates the post-quantum key exchange, whatever key type you use.",
+        "th": "ฉันต้องใช้คีย์หลังควอนตัมหรือไม่ ไม่ มันเป็นทางเลือก การรับส่งข้อมูลของคุณจะได้รับการปกป้องจากการโจมตีการรับส่งข้อมูลที่บันทึกไว้ทันทีที่ลูกค้าของคุณเจรจาการแลกเปลี่ยนคีย์หลังควอนตัม ไม่ว่าคุณจะใช้คีย์ประเภทใดก็ตาม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "I see \"REMOTE HOST IDENTIFICATION HAS CHANGED\". Is it an attack? Before December 9 at 09:00 UTC, treat it as one: do not connect. After that, install the new keys as shown above. If a fingerprint does not match, contact security@huggingface.co.",
+        "th": "ฉันเห็นข้อความ \"การระบุโฮสต์ระยะไกลมีการเปลี่ยนแปลง\" มันเป็นการโจมตีหรือไม่? ก่อนวันที่ 9 ธันวาคม เวลา 09:00 UTC ให้ถือเป็นหนึ่ง: ห้ามเชื่อมต่อ หลังจากนั้นให้ติดตั้งคีย์ใหม่ตามที่แสดงด้านบน หากลายนิ้วมือไม่ตรงกัน โปรดติดต่อ security@huggingface.co"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Does this affect HTTPS or tokens? No. Only SSH is affected.",
+        "th": "สิ่งนี้ส่งผลต่อ HTTPS หรือโทเค็นหรือไม่ ไม่ มีเพียง SSH เท่านั้นที่ได้รับผลกระทบ"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "For our community",
+        "th": "เพื่อชุมชนของเรา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you see a fingerprint that does not match this post, contact us at security@huggingface.co. For setup questions, open a thread on the forum. Thanks for helping us keep the Hub secure!",
+        "th": "หากคุณเห็นลายนิ้วมือที่ไม่ตรงกับโพสต์นี้ โปรดติดต่อเราที่ security@huggingface.co สำหรับคำถามเกี่ยวกับการตั้งค่า ให้เปิดกระทู้ในฟอรัม ขอขอบคุณที่ช่วยเรารักษา Hub ให้ปลอดภัย!"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Community",
+        "th": "Community"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "· Sign up or log in to comment",
+        "th": "· Sign up or log in to comment"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/644bf6ef778ecbfb977e8e84/x2zFOkSIhDHf0LEZ1wzbU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/5f0c746619cb630495b814fd/wRUhB9XHntLBVYKdhKDJN.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/gpJEKECArWSGxOcZXnK08.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/67289c93ff90038d9a6e5675/klana6SP95tj8-VwXnIYC.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/620b7c408f5871b8a1a168a7/49M2lucv3I24rOMJFnhVd.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/gY6UEK3sv2h1aO78Ld7RU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/6ae03d74de80686ff7620c62/1UBlAlfDsDbvgkRKqohXX.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/cdOoRuyELBSgOXU8yxnjk.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/6317233cc92fd6fee317e030/cJHSvvimr1kqgQfHOjO5n.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/1627505688463-60107b385ac3e86b3ea4fc34.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/692d46a01dcd4562191b1346/ikn3Bl4qKxoG4pB62vRuy.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/67e199e97f6b4386bad07cc7/fxCC9xs9m8_Qw2IHl1y2j.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "+9",
+        "th": "+9"
+      }
+    }
+  ]
+}

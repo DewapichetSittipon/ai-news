@@ -48,8 +48,8 @@
     {
       "type": "li",
       "text": {
-        "en": "+15",
-        "th": "+15"
+        "en": "+29",
+        "th": "+29"
       }
     },
     {
@@ -576,6 +576,72 @@
       }
     },
     {
+      "type": "img",
+      "src": "/avatars/8d96745a14d62fb3ad55086396dcd68c.svg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/663da3fe85a3bbab354ecbbe/fu5t1ccx82MOJ1coIqPB6.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On the OpenSSH 10.2p1 (Ubuntu) build we tested, ssh -Q key | grep -Fx ssh-mldsa44-ed25519 printed nothing. With the current hf.co pin and the eight lines from this post in one file, ssh accepted the current Ed25519 pin, while ssh-keygen -R and ssh-keygen -H refused to edit the file. Here is the -R result.",
+        "th": "On the OpenSSH 10.2p1 (Ubuntu) build we tested, ssh -Q key | grep -Fx ssh-mldsa44-ed25519 printed nothing. With the current hf.co pin and the eight lines from this post in one file, ssh accepted the current Ed25519 pin, while ssh-keygen -R and ssh-keygen -H refused to edit the file. Here is the -R result."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It exits 1 and the file is unchanged, even though it lists the lines it found. Two consequences:",
+        "th": "It exits 1 and the file is unchanged, even though it lists the lines it found. Two consequences:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "In CI, if you choose the post's ssh-keygen -R followed by re-adding the new pins, the removal command exits 1 and leaves all pins in the file. Editing out the old pins directly remains an option.",
+        "th": "In CI, if you choose the post's ssh-keygen -R followed by re-adding the new pins, the removal command exits 1 and leaves all pins in the file. Editing out the old pins directly remains an option."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "On a workstation, once these lines are in ~/.ssh/known_hosts, ssh-keygen -R fails for any host you remove from that file, not only hf.co. This also affects any ssh-keygen -R command your SSH client suggests for that file after a host key change.",
+        "th": "On a workstation, once these lines are in ~/.ssh/known_hosts, ssh-keygen -R fails for any host you remove from that file, not only hf.co. This also affects any ssh-keygen -R command your SSH client suggests for that file after a host key change."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If your client does not support ssh-mldsa44-ed25519, leave those lines out when you add the keys. In the post's step, replace cat >> ~/.ssh/known_hosts <<'EOF' with:",
+        "th": "If your client does not support ssh-mldsa44-ed25519, leave those lines out when you add the keys. In the post's step, replace cat >> ~/.ssh/known_hosts <<'EOF' with:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The rest of the step stays the same.",
+        "th": "The rest of the step stays the same."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If those three lines are already in your file, delete just those lines with an editor and keep the other pins. Once we removed those lines from our test file, ssh-keygen -R could edit it again.",
+        "th": "If those three lines are already in your file, delete just those lines with an editor and keep the other pins. Once we removed those lines from our test file, ssh-keygen -R could edit it again."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We ran this on OpenSSH 10.2p1 (Ubuntu) only. The same refusal logic is in the OpenSSH 9.2 and 9.6 source, but we did not run those versions.",
+        "th": "We ran this on OpenSSH 10.2p1 (Ubuntu) only. The same refusal logic is in the OpenSSH 9.2 and 9.6 source, but we did not run those versions."
+      }
+    },
+    {
       "type": "p",
       "text": {
         "en": "· Sign up or log in to comment",
@@ -645,8 +711,8 @@
     {
       "type": "li",
       "text": {
-        "en": "+9",
-        "th": "+9"
+        "en": "+23",
+        "th": "+23"
       }
     }
   ]

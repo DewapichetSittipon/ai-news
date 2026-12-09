@@ -48,8 +48,8 @@
     {
       "type": "li",
       "text": {
-        "en": "+29",
-        "th": "+29"
+        "en": "+44",
+        "th": "+44"
       }
     },
     {
@@ -146,6 +146,13 @@
       "text": {
         "en": "For our community",
         "th": "เพื่อชุมชนของเรา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Edit (December 9, 2026): with OpenSSH older than 10.6, do not add the ssh-mldsa44-ed25519 lines to your known_hosts file: ssh-keygen -R and ssh-keygen -H then refuse the whole file, for every host. We updated the commands below to skip these lines on older clients. If you already added them, remove them from your known_hosts file. Thanks to the reader who reported it!",
+        "th": "Edit (December 9, 2026): with OpenSSH older than 10.6, do not add the ssh-mldsa44-ed25519 lines to your known_hosts file: ssh-keygen -R and ssh-keygen -H then refuse the whole file, for every host. We updated the commands below to skip these lines on older clients. If you already added them, remove them from your known_hosts file. Thanks to the reader who reported it!"
       }
     },
     {
@@ -340,8 +347,8 @@
     {
       "type": "p",
       "text": {
-        "en": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. Do not use ssh-keyscan to fill it: its output is not authenticated.",
-        "th": "เก็บ StrictHostKeyChecking=yes ไว้ใน CI และตรวจสอบให้แน่ใจว่าพินอยู่ในไฟล์known_hosts ที่กระบวนการ Git ของคุณอ่าน อย่าใช้ ssh-keyscan เพื่อกรอกข้อมูล เนื่องจากเอาต์พุตไม่ได้รับการรับรองความถูกต้อง"
+        "en": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. If your CI image runs OpenSSH older than 10.6 (for example Ubuntu 24.04 or Debian 12), leave out the ssh-mldsa44-ed25519 lines, as explained below. Do not use ssh-keyscan to fill it: its output is not authenticated.",
+        "th": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. If your CI image runs OpenSSH older than 10.6 (for example Ubuntu 24.04 or Debian 12), leave out the ssh-mldsa44-ed25519 lines, as explained below. Do not use ssh-keyscan to fill it: its output is not authenticated."
       }
     },
     {
@@ -424,8 +431,15 @@
     {
       "type": "p",
       "text": {
-        "en": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm. Clients older than OpenSSH 10.6 ignore the ssh-mldsa44-ed25519 lines.",
-        "th": "ssh-rsa ในบรรทัด hf.co เป็นประเภทของคีย์สาธารณะ ไม่ใช่อัลกอริทึมลายเซ็น SHA-1 ไคลเอนต์ที่เก่ากว่า OpenSSH 10.6 จะไม่สนใจบรรทัด ssh-mldsa44-ed25519"
+        "en": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm.",
+        "th": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Add the ssh-mldsa44-ed25519 lines only if your client supports them: ssh -Q key | grep -x ssh-mldsa44-ed25519 prints the type with OpenSSH 10.6 or later. Older clients can still connect with these lines in the file, but ssh-keygen -R and ssh-keygen -H then refuse the whole file and leave it unchanged, for every host. If this already happened, remove the ssh-mldsa44-ed25519 lines from your known_hosts file.",
+        "th": "Add the ssh-mldsa44-ed25519 lines only if your client supports them: ssh -Q key | grep -x ssh-mldsa44-ed25519 prints the type with OpenSSH 10.6 or later. Older clients can still connect with these lines in the file, but ssh-keygen -R and ssh-keygen -H then refuse the whole file and leave it unchanged, for every host. If this already happened, remove the ssh-mldsa44-ed25519 lines from your known_hosts file."
       }
     },
     {
@@ -642,6 +656,18 @@
       }
     },
     {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/61a5dcedf14aa6d7c74925f7/ZbVN8MsvjWwanqOwUdIeC.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Thanks @CyberNativeAI I've fix the snippets",
+        "th": "Thanks @CyberNativeAI I've fix the snippets"
+      }
+    },
+    {
       "type": "p",
       "text": {
         "en": "· Sign up or log in to comment",
@@ -711,8 +737,8 @@
     {
       "type": "li",
       "text": {
-        "en": "+23",
-        "th": "+23"
+        "en": "+38",
+        "th": "+38"
       }
     }
   ]

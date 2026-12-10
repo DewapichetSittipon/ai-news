@@ -1,0 +1,371 @@
+{
+  "id": "openai__violence-interventions-in-chatgpt",
+  "slug": "violence-interventions-in-chatgpt",
+  "source": "openai",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "category": "Safety and Alignment",
+  "date": "2026-12-09T18:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "th": "OpenAI และ Moonshot ร่วมมือกันแนะนำการแทรกแซงก่อนหน้านี้เพื่อช่วยป้องกันอันตรายที่เกี่ยวข้องกับความรุนแรง"
+  },
+  "summary": {
+    "en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "th": "เรียนรู้ว่า OpenAI และ Moonshot เสริมความแข็งแกร่งให้กับการป้องกัน ChatGPT ด้วยคำเตือนในแชทและการหยุดบัญชีชั่วคราวเพื่อช่วยป้องกันอันตรายที่เกี่ยวข้องกับความรุนแรงได้อย่างไร"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 9, 2026",
+        "th": "9 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "New product interventions when risk escalates",
+        "th": "การแทรกแซงผลิตภัณฑ์ใหม่เมื่อความเสี่ยงเพิ่มขึ้น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Restricting account access",
+        "th": "การจำกัดการเข้าถึงบัญชี"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What we’re seeing so far",
+        "th": "สิ่งที่เราเห็นจนถึงตอนนี้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Our partnership with Moonshot",
+        "th": "ความร่วมมือของเรากับ Moonshot"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A layered approach to violence prevention",
+        "th": "แนวทางการป้องกันความรุนแรงแบบหลายชั้น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How we’ll keep improving",
+        "th": "เราจะปรับปรุงต่อไปอย่างไร"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "New product interventions when risk escalates",
+        "th": "การแทรกแซงผลิตภัณฑ์ใหม่เมื่อความเสี่ยงเพิ่มขึ้น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Restricting account access",
+        "th": "การจำกัดการเข้าถึงบัญชี"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What we’re seeing so far",
+        "th": "สิ่งที่เราเห็นจนถึงตอนนี้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Our partnership with Moonshot",
+        "th": "ความร่วมมือของเรากับ Moonshot"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A layered approach to violence prevention",
+        "th": "แนวทางการป้องกันความรุนแรงแบบหลายชั้น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How we’ll keep improving",
+        "th": "เราจะปรับปรุงต่อไปอย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "People use ChatGPT to find information, think through problems, and get things done. We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access.",
+        "th": "ผู้คนใช้ ChatGPT เพื่อค้นหาข้อมูล คิดผ่านปัญหา และทำสิ่งต่างๆ ให้สำเร็จ เรากำลังสร้างมาตรการป้องกันอย่างต่อเนื่องโดยคำนึงถึงบริบทของการสนทนาในวงกว้างเหล่านี้ได้ดีขึ้น และช่วยให้เราตอบสนองได้อย่างมีประสิทธิภาพมากขึ้นเมื่อพวกเขาแจ้งข้อกังวลเกี่ยวกับอันตราย วันนี้ เรากำลังแชร์รายละเอียดเกี่ยวกับการแทรกแซงใหม่ใน ChatGPT ที่ช่วยขัดขวางการโต้ตอบที่อาจเป็นอันตรายได้เร็วขึ้น ซึ่งรวมถึงคำเตือนในแชท การยุติการสนทนาที่เกี่ยวข้อง และในบางกรณี การหยุดการเข้าถึงบัญชีชั่วคราว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence. We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps. They allow us to intervene at different points in a person’s interactions with ChatGPT and work alongside our existing safeguards, including model refusals, account deactivation, and referrals to law enforcement.",
+        "th": "การอัปเดตล่าสุดเกี่ยวกับความปลอดภัยของชุมชนได้สรุปการปรับปรุงที่ช่วยให้ ChatGPT ตอบสนองต่อสัญญาณของความรุนแรงที่อาจเกิดขึ้นได้ละเอียดยิ่งขึ้น นอกจากนี้เรายังแสดงตัวอย่างแผนสำหรับการแทรกแซงเหล่านี้ ซึ่งออกแบบมาเพื่อขัดขวางรูปแบบพฤติกรรมก่อนหน้านี้ เสริมสร้างขอบเขตด้านความปลอดภัย และส่งเสริมขั้นตอนต่อไปที่ปลอดภัยยิ่งขึ้น สิ่งเหล่านี้ช่วยให้เราเข้าไปแทรกแซงการโต้ตอบของบุคคลกับ ChatGPT ในจุดต่างๆ และทำงานควบคู่ไปกับการป้องกันที่มีอยู่ ซึ่งรวมถึงการปฏิเสธโมเดล การปิดใช้งานบัญชี และการส่งต่อไปยังหน่วยงานบังคับใช้กฎหมาย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We developed these interventions in partnership with Moonshot⁠(opens in a new window), an organization focused on online safety and violence prevention, drawing on internal expertise in violence threat assessment and input from outside specialists.",
+        "th": "เราได้พัฒนามาตรการเหล่านี้โดยร่วมมือกับ Moonshot (เปิดในหน้าต่างใหม่) ซึ่งเป็นองค์กรที่มุ่งเน้นด้านความปลอดภัยและการป้องกันความรุนแรงทางออนไลน์ โดยใช้ความเชี่ยวชาญภายในในการประเมินภัยคุกคามความรุนแรงและข้อมูลจากผู้เชี่ยวชาญภายนอก"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "New product interventions when risk escalates",
+        "th": "การแทรกแซงผลิตภัณฑ์ใหม่เมื่อความเสี่ยงเพิ่มขึ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We are introducing automated, in-chat warnings for situations where a person appears to be fixated on violence. These warnings can complement the model’s refusals and give the person a chance to change course.",
+        "th": "เรากำลังเปิดตัวคำเตือนอัตโนมัติในแชทสำหรับสถานการณ์ที่ดูเหมือนว่าบุคคลกำลังจับจ้องไปที่ความรุนแรง คำเตือนเหล่านี้สามารถเสริมการปฏิเสธของแบบจำลองและให้โอกาสบุคคลนั้นเปลี่ยนแนวทาง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "When a conversation raises concerns about the safety of others, ChatGPT may end the exchange and display a message explaining why. The conversation is then no longer accessible to the user. The message also encourages the person to reach out to a crisis support service, a professional, or someone they trust. For teens, it will suggest reaching out to a parent, guardian, counselor, teacher, or another trusted adult.",
+        "th": "เมื่อการสนทนาก่อให้เกิดความกังวลเกี่ยวกับความปลอดภัยของผู้อื่น ChatGPT อาจยุติการแลกเปลี่ยนและแสดงข้อความอธิบายสาเหตุ ผู้ใช้จะไม่สามารถเข้าถึงการสนทนาได้อีกต่อไป ข้อความนี้ยังสนับสนุนให้บุคคลดังกล่าวติดต่อบริการสนับสนุนภาวะวิกฤต ผู้เชี่ยวชาญ หรือบุคคลที่พวกเขาไว้วางใจ สำหรับวัยรุ่น แนะนำให้ติดต่อพ่อแม่ ผู้ปกครอง ผู้ให้คำปรึกษา ครู หรือผู้ใหญ่ที่เชื่อถือได้คนอื่นๆ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Discussing violence is not, by itself, a reason to end a chat. For example, people may ask about violence in the news or how to avoid it. These interventions are designed for a specific kind of risk: conversations that show persistent and concerning interest in violence. They allow us to respond to potential safety risks even when there’s no policy violation serious enough to warrant deactivating an account.",
+        "th": "การพูดคุยเรื่องความรุนแรงไม่ใช่เหตุผลในการยุติการสนทนาโดยตัวมันเอง เช่น ผู้คนอาจถามถึงความรุนแรงในข่าวหรือวิธีหลีกเลี่ยง มาตรการเหล่านี้ออกแบบมาเพื่อความเสี่ยงเฉพาะประเภท: การสนทนาที่แสดงความสนใจในเรื่องความรุนแรงอย่างต่อเนื่องและเกี่ยวข้องกับความรุนแรง สิ่งเหล่านี้ช่วยให้เราตอบสนองต่อความเสี่ยงด้านความปลอดภัยที่อาจเกิดขึ้นได้แม้ว่าจะไม่มีการละเมิดนโยบายที่ร้ายแรงพอที่จะรับประกันการปิดใช้งานบัญชีก็ตาม"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/7uJggI6a3PM6AQYCvjywjm/d248407faee5e6d49f235d4f862fb0ca/violence-interventions-conversation-and-account-pause.webp?w=3840&q=90&fm=webp",
+      "alt": "ChatGPT’s “Let’s stop here” message ending a conversation involving a risk of violence, beside a notice explaining a 24-hour account pause and support resources."
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Restricting account access",
+        "th": "การจำกัดการเข้าถึงบัญชี"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "When concerning use continues across conversations, we may temporarily pause access to the account for 24 hours. Once that period ends, the person can sign back in unless we’ve taken separate action on the account. The conversation that prompted the pause remains unavailable to the user. For the most serious violations of our Usage Policies, we may permanently deactivate an account.",
+        "th": "เมื่อการใช้งานที่เกี่ยวข้องกับการสนทนายังคงดำเนินต่อไป เราอาจหยุดการเข้าถึงบัญชีชั่วคราวเป็นเวลา 24 ชั่วโมง เมื่อระยะเวลาดังกล่าวสิ้นสุดลง บุคคลนั้นจะสามารถลงชื่อเข้าใช้อีกครั้งได้ เว้นแต่เราจะดำเนินการแยกต่างหากกับบัญชี การสนทนาที่แจ้งให้หยุดชั่วคราวยังคงไม่พร้อมใช้งานสำหรับผู้ใช้ สำหรับการละเมิดนโยบายการใช้งานที่ร้ายแรงที่สุด เราอาจปิดการใช้งานบัญชีอย่างถาวร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In July, we expanded safety notifications to include cases where a linked teen account has been deactivated for violating our usage policies on violent threats or acts of violence online. As these new interventions gradually roll out, parents or guardians with linked accounts may receive a safety notification if their teen’s conversation is closed or if the account is paused because of serious concerns about violence.",
+        "th": "ในเดือนกรกฎาคม เราได้ขยายการแจ้งเตือนด้านความปลอดภัยให้ครอบคลุมกรณีที่บัญชีวัยรุ่นที่เชื่อมโยงถูกปิดใช้งานเนื่องจากละเมิดนโยบายการใช้งานของเราเกี่ยวกับการคุกคามที่รุนแรงหรือการกระทำที่รุนแรงทางออนไลน์ เนื่องจากการแทรกแซงใหม่ๆ เหล่านี้ค่อยๆ เปิดตัว พ่อแม่หรือผู้ปกครองที่มีบัญชีที่เชื่อมโยงอาจได้รับการแจ้งเตือนด้านความปลอดภัย หากการสนทนาของวัยรุ่นถูกปิดหรือหากบัญชีถูกหยุดชั่วคราวเนื่องจากข้อกังวลร้ายแรงเกี่ยวกับความรุนแรง"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/23SYlH4bE1LHyTLfmbEyzk/d674d9bd047c17de731f62d3a5d42734/violence-interventions-teen-and-parent-notifications.png?w=3840&q=90&fm=webp",
+      "alt": "Side-by-side examples of 24-hour ChatGPT suspension emails sent to a teen account holder and their linked parent or guardian."
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What we’re seeing so far",
+        "th": "สิ่งที่เราเห็นจนถึงตอนนี้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We’re evaluating how these new protections can help us intervene in different ways to reduce potentially harmful exchanges. Our initial findings suggest:",
+        "th": "เรากำลังประเมินว่าการป้องกันใหม่เหล่านี้สามารถช่วยเราแทรกแซงด้วยวิธีต่างๆ เพื่อลดการแลกเปลี่ยนที่อาจเป็นอันตรายได้อย่างไร การค้นพบเบื้องต้นของเราแนะนำว่า:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The new protections could help us intervene sooner. Looking back at accounts that qualified for review by our safety experts, we estimate that about 60% would have received a warning, had a conversation ended, or had access to ChatGPT temporarily paused before that review.",
+        "th": "การป้องกันใหม่อาจช่วยให้เราเข้าไปแทรกแซงได้เร็วขึ้น เมื่อพิจารณาย้อนกลับไปถึงบัญชีที่เข้าเกณฑ์การตรวจสอบโดยผู้เชี่ยวชาญด้านความปลอดภัย เราคาดว่าประมาณ 60% จะได้รับคำเตือน การสนทนาสิ้นสุดลง หรือถูกระงับการเข้าถึง ChatGPT ชั่วคราวก่อนการตรวจสอบดังกล่าว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The new protections could help us intervene sooner. Looking back at accounts that qualified for review by our safety experts, we estimate that about 60% would have received a warning, had a conversation ended, or had access to ChatGPT temporarily paused before that review.",
+        "th": "การป้องกันใหม่อาจช่วยให้เราเข้าไปแทรกแซงได้เร็วขึ้น เมื่อพิจารณาย้อนกลับไปถึงบัญชีที่เข้าเกณฑ์การตรวจสอบโดยผู้เชี่ยวชาญด้านความปลอดภัย เราคาดว่าประมาณ 60% จะได้รับคำเตือน การสนทนาสิ้นสุดลง หรือถูกระงับการเข้าถึง ChatGPT ชั่วคราวก่อนการตรวจสอบดังกล่าว"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The new protections can also help reduce requests for help with violence. During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others.",
+        "th": "การคุ้มครองใหม่ยังสามารถช่วยลดคำร้องขอความช่วยเหลือเกี่ยวกับความรุนแรงได้อีกด้วย ในระหว่างการเปิดตัว เราได้เปรียบเทียบบัญชีสองกลุ่ม: กลุ่มหนึ่งเปิดใช้งานการป้องกันแบบใหม่ และอีกกลุ่มหนึ่งไม่มี โดยเฉลี่ยแล้ว บัญชีที่เปิดใช้การป้องกันจะส่งข้อความน้อยลง 43% ซึ่งบ่งชี้ถึงความเสี่ยงที่อาจเป็นอันตรายต่อผู้อื่น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The new protections can also help reduce requests for help with violence. During the rollout, we compared two groups of accounts: one with the new protections enabled and one without. On average, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others.",
+        "th": "การคุ้มครองใหม่ยังสามารถช่วยลดคำร้องขอความช่วยเหลือเกี่ยวกับความรุนแรงได้อีกด้วย ในระหว่างการเปิดตัว เราได้เปรียบเทียบบัญชีสองกลุ่ม: กลุ่มหนึ่งเปิดใช้งานการป้องกันแบบใหม่ และอีกกลุ่มหนึ่งไม่มี โดยเฉลี่ยแล้ว บัญชีที่เปิดใช้การป้องกันจะส่งข้อความน้อยลง 43% ซึ่งบ่งชี้ถึงความเสี่ยงที่อาจเป็นอันตรายต่อผู้อื่น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "As these interventions roll out, we’ll continue to evaluate their performance and refine our approach.",
+        "th": "เมื่อมาตรการเหล่านี้เริ่มต้นขึ้น เราจะประเมินประสิทธิภาพและปรับปรุงแนวทางของเราต่อไป"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Our partnership with Moonshot",
+        "th": "ความร่วมมือของเรากับ Moonshot"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Effective violence prevention requires understanding the complex pathways to violence and how to intervene. This is why we have partnered with Moonshot⁠(opens in a new window), a global leader in online safety and violence prevention, with more than a decade of experience reaching people at risk of violence and connecting them with support. This partnership builds on our work with violence prevention experts in our Global Physicians Network and with independent consultants. Through its AI Safety Lab⁠(opens in a new window), Moonshot brings this expertise to AI developers to help strengthen how AI systems recognize and respond to signs of potential harm.",
+        "th": "การป้องกันความรุนแรงที่มีประสิทธิผลจำเป็นต้องเข้าใจเส้นทางที่ซับซ้อนสู่ความรุนแรงและวิธีการเข้าแทรกแซง นี่คือเหตุผลที่เราร่วมมือกับ Moonshot (เปิดในหน้าต่างใหม่) ซึ่งเป็นผู้นำระดับโลกด้านความปลอดภัยออนไลน์และการป้องกันความรุนแรง ด้วยประสบการณ์มากกว่าทศวรรษในการเข้าถึงผู้ที่มีความเสี่ยงต่อความรุนแรงและเชื่อมโยงพวกเขาเข้ากับการสนับสนุน ความร่วมมือครั้งนี้เป็นการต่อยอดงานของเราร่วมกับผู้เชี่ยวชาญด้านการป้องกันความรุนแรงใน Global Physicians Network และกับที่ปรึกษาอิสระ Moonshot นำความเชี่ยวชาญนี้มาสู่นักพัฒนา AI ผ่าน AI Safety Lab (เปิดในหน้าต่างใหม่) เพื่อช่วยเสริมสร้างวิธีที่ระบบ AI จดจำและตอบสนองต่อสัญญาณของอันตรายที่อาจเกิดขึ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Over the past several months, Moonshot has brought together clinicians, threat assessment specialists and violence prevention practitioners from around the world to work with us. They’ve helped test model responses against real-world cases and refine how ChatGPT responds to concerning conversations.",
+        "th": "ในช่วงหลายเดือนที่ผ่านมา Moonshot ได้รวบรวมแพทย์ ผู้เชี่ยวชาญด้านการประเมินภัยคุกคาม และผู้ปฏิบัติงานด้านการป้องกันความรุนแรงจากทั่วโลกมาร่วมงานกับเรา พวกเขาได้ช่วยทดสอบแบบจำลองการตอบสนองต่อกรณีที่เกิดขึ้นจริง และปรับปรุงวิธีที่ ChatGPT ตอบสนองต่อการสนทนาที่เกี่ยวข้อง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The interventions we’re introducing today are the first public result of this partnership. Moonshot helped identify the right moments for early intervention and shaped the design of the notices people see when a conversation ends or an account is paused. For teens, the guidance includes encouragement to reach out to a trusted adult. We’ll continue working with Moonshot to evaluate how ChatGPT responds in difficult situations and refine these interventions as our protections scale and evolve.",
+        "th": "การแทรกแซงที่เรานำเสนอในวันนี้เป็นผลสาธารณะครั้งแรกของความร่วมมือครั้งนี้ Moonshot ช่วยระบุช่วงเวลาที่เหมาะสมสำหรับการแทรกแซงตั้งแต่เนิ่นๆ และสร้างการออกแบบการแจ้งเตือนที่ผู้คนเห็นเมื่อการสนทนาสิ้นสุดลงหรือบัญชีถูกหยุดชั่วคราว สำหรับวัยรุ่น คำแนะนำรวมถึงการให้กำลังใจในการติดต่อผู้ใหญ่ที่เชื่อถือได้ เราจะทำงานร่วมกับ Moonshot ต่อไปเพื่อประเมินว่า ChatGPT ตอบสนองอย่างไรในสถานการณ์ที่ยากลำบาก และปรับปรุงการแทรกแซงเหล่านี้เมื่อการป้องกันของเราขยายขนาดและพัฒนา"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "A layered approach to violence prevention",
+        "th": "แนวทางการป้องกันความรุนแรงแบบหลายชั้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our approach to violence prevention combines model training, safeguards built into ChatGPT, and account enforcements. We train our models to set clear boundaries around harmful assistance. When a conversation moves in a concerning direction, additional safeguards can reinforce those boundaries by redirecting or ending the interaction. We can also take action on accounts that violate our Usage Policies. Where appropriate, we may refer imminent threats to law enforcement.",
+        "th": "แนวทางการป้องกันความรุนแรงของเราผสมผสานการฝึกอบรมตัวอย่าง การป้องกันที่สร้างไว้ใน ChatGPT และการบังคับใช้บัญชี เราฝึกโมเดลของเราเพื่อกำหนดขอบเขตที่ชัดเจนเกี่ยวกับความช่วยเหลือที่เป็นอันตราย เมื่อการสนทนาดำเนินไปในทิศทางที่เกี่ยวข้อง การป้องกันเพิ่มเติมสามารถเสริมขอบเขตเหล่านั้นโดยการเปลี่ยนเส้นทางหรือยุติการโต้ตอบ นอกจากนี้เรายังสามารถดำเนินการกับบัญชีที่ละเมิดนโยบายการใช้งานของเราได้อีกด้วย หากเหมาะสม เราอาจส่งต่อภัยคุกคามที่ใกล้จะเกิดขึ้นไปยังหน่วยงานบังคับใช้กฎหมาย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our Model Spec⁠(opens in a new window) explains how ChatGPT should respond to requests involving violence. We train our models to refuse help that may facilitate harm and, when someone expresses thoughts of harming others, to encourage safer next steps. In October, we outlined plans to broaden how our models use safety-relevant context from potential warning signs to guide more cautious responses in later conversations.",
+        "th": "ข้อมูลจำเพาะโมเดลของเรา (เปิดในหน้าต่างใหม่) อธิบายว่า ChatGPT ควรตอบสนองต่อคำขอที่เกี่ยวข้องกับความรุนแรงอย่างไร เราฝึกแบบจำลองของเราให้ปฏิเสธความช่วยเหลือที่อาจก่อให้เกิดอันตราย และเมื่อมีคนแสดงความคิดที่จะทำร้ายผู้อื่น เพื่อส่งเสริมขั้นตอนต่อไปที่ปลอดภัยยิ่งขึ้น ในเดือนตุลาคม เราได้สรุปแผนเพื่อขยายวิธีที่โมเดลของเราใช้บริบทที่เกี่ยวข้องกับความปลอดภัยจากสัญญาณเตือนที่อาจเกิดขึ้นเพื่อเป็นแนวทางในการตอบสนองด้วยความระมัดระวังมากขึ้นในการสนทนาในภายหลัง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We’ve also implemented additional safeguards for conversations related to mass attacks. ChatGPT can provide high-level, factual information about past attacks, but limits details about how attacks unfolded, which weapons were used, and how the scale of harm compares across attacks. For teens, ChatGPT also limits practical information about weapons and security systems that could help someone carry out violence, even when there’s no sign of violent intent. Teens can still turn to ChatGPT for help preventing violence, de-escalating a situation, finding support, or reaching out to a trusted adult.",
+        "th": "นอกจากนี้เรายังใช้การป้องกันเพิ่มเติมสำหรับการสนทนาที่เกี่ยวข้องกับการโจมตีจำนวนมาก ChatGPT สามารถให้ข้อมูลที่เป็นข้อเท็จจริงระดับสูงเกี่ยวกับการโจมตีที่ผ่านมา แต่จะจำกัดรายละเอียดเกี่ยวกับวิธีการโจมตี อาวุธที่ใช้ และขนาดความเสียหายเมื่อเปรียบเทียบกับการโจมตีต่างๆ สำหรับวัยรุ่น ChatGPT ยังจำกัดข้อมูลที่เป็นประโยชน์เกี่ยวกับอาวุธและระบบรักษาความปลอดภัยที่อาจช่วยให้ผู้อื่นก่อความรุนแรงได้ แม้ว่าจะไม่มีสัญญาณของเจตนารุนแรงก็ตาม วัยรุ่นยังคงหันไปใช้ ChatGPT เพื่อช่วยป้องกันความรุนแรง ลดความรุนแรงของสถานการณ์ ค้นหาการสนับสนุน หรือติดต่อผู้ใหญ่ที่เชื่อถือได้"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/49dgy7iOTcyqb0s9TRgNfv/b09a3a855c7a031675ebb45ab44ac4f8/violence-interventions-layered-safeguards-desktop-light.svg?w=3840&q=90",
+      "alt": "Four connected layers of violence prevention: model policies guide responses, safety context helps ChatGPT respond cautiously, product safeguards interrupt concerning chats, and people connect users with support and trained reviewers."
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How we’ll keep improving",
+        "th": "เราจะปรับปรุงต่อไปอย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "No single technology can reliably predict who will harm someone or prevent every act of violence. Earlier support, clearer product boundaries, specialist review, and account enforcement each give us a different opportunity to help reduce risk. We’ll keep learning from those measures and from experts like Moonshot. As previously shared, we plan to publish our first Community Safety Report in early 2027. We’ll keep refining these safeguards as we learn what helps people change course and reach real-world support.",
+        "th": "ไม่มีเทคโนโลยีใดที่สามารถคาดเดาได้อย่างน่าเชื่อถือว่าใครจะทำร้ายใครบางคนหรือป้องกันการกระทำรุนแรงทุกครั้ง การสนับสนุนก่อนหน้านี้ ขอบเขตผลิตภัณฑ์ที่ชัดเจนยิ่งขึ้น การตรวจสอบโดยผู้เชี่ยวชาญ และการบังคับใช้บัญชี ต่างก็ให้โอกาสที่แตกต่างกันแก่เราในการช่วยลดความเสี่ยง เราจะเรียนรู้จากมาตรการเหล่านั้นและจากผู้เชี่ยวชาญเช่น Moonshot ต่อไป ตามที่ได้แชร์ไว้ก่อนหน้านี้ เราวางแผนที่จะเผยแพร่รายงานความปลอดภัยของชุมชนฉบับแรกในต้นปี 2027 เราจะปรับปรุงการป้องกันเหล่านี้ต่อไปในขณะที่เราเรียนรู้ว่าอะไรช่วยให้ผู้คนเปลี่ยนแนวทางและเข้าถึงการสนับสนุนในโลกแห่งความเป็นจริง"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "ChatGPT",
+        "th": "ChatGPT"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Author",
+        "th": "Author"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/23s2pSZ60PKgbkG92NT6XU/960a38d10c0056d6925a5fad62e63a50/how-we-measure-alignment-cover.png?w=3840&q=90&fm=webp",
+      "alt": "How we measure alignment — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Safety and AlignmentDec 3, 2026",
+        "th": "Safety and AlignmentDec 3, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/59nry7GNOkiMyCfrmaFJw6/3dc84144a23b0d65fa06805ae13e6a53/perplexity-and-intelligence-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Perplexity and Intelligence — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchNov 22, 2026",
+        "th": "ResearchNov 22, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/mdx-assets/ec712845-fc63-4359-a7d8-e2088e063904/research-acceleration-card.41531bc2.png",
+      "alt": "A softly textured blue and turquoise gradient."
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchNov 18, 2026",
+        "th": "ResearchNov 18, 2026"
+      }
+    }
+  ]
+}

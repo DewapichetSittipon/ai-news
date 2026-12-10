@@ -1,0 +1,895 @@
+{
+  "id": "openai__how-much-water-and-electricity-does-ai-use",
+  "slug": "how-much-water-and-electricity-does-ai-use",
+  "source": "openai",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "category": "Global Affairs",
+  "date": "2026-12-09T09:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "How much water and electricity does AI use?",
+    "th": "AI ใช้น้ำและไฟฟ้าเท่าไร?"
+  },
+  "summary": {
+    "en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "th": "การวิจัยใหม่ประมาณการพลังงาน น้ำ และการปล่อยก๊าซเรือนกระจกที่ใช้ในการตอบคำถาม ChatGPT และ Codex สำรวจข้อค้นพบ วิธีการ และข้อจำกัด"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 9, 2026",
+        "th": "9 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What we found",
+        "th": "สิ่งที่เราค้นพบ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How it adds upWater at the data centerElectricityEmissionsAt scale",
+        "th": "มันเพิ่มน้ำที่ศูนย์ข้อมูลได้อย่างไรไฟฟ้าการปล่อยมลพิษในขนาด"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Water at the data center",
+        "th": "น้ำที่ศูนย์ข้อมูล"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Electricity",
+        "th": "ไฟฟ้า"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Emissions",
+        "th": "การปล่อยมลพิษ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "At scale",
+        "th": "ในระดับ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What we still don’t know",
+        "th": "สิ่งที่เรายังไม่รู้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How we’re improving",
+        "th": "เรากำลังปรับปรุงอย่างไร"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Where we’re headed",
+        "th": "เรากำลังมุ่งหน้าไปที่ใด"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What we found",
+        "th": "สิ่งที่เราค้นพบ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How it adds upWater at the data centerElectricityEmissionsAt scale",
+        "th": "มันเพิ่มน้ำที่ศูนย์ข้อมูลได้อย่างไรไฟฟ้าการปล่อยมลพิษในขนาด"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Water at the data center",
+        "th": "น้ำที่ศูนย์ข้อมูล"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Electricity",
+        "th": "ไฟฟ้า"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Emissions",
+        "th": "การปล่อยมลพิษ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "At scale",
+        "th": "ในระดับ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What we still don’t know",
+        "th": "สิ่งที่เรายังไม่รู้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How we’re improving",
+        "th": "เรากำลังปรับปรุงอย่างไร"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Where we’re headed",
+        "th": "เรากำลังมุ่งหน้าไปที่ใด"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question.",
+        "th": "นับตั้งแต่เราเปิดตัว ChatGPT เมื่อสี่ปีที่แล้ว ผู้คนต่างสงสัยว่า AI ต้องใช้น้ำและพลังงานมากแค่ไหนในการตอบคำถาม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water⁠(opens in a new window), or that creating a five-second AI video used as much electricity as running a microwave⁠(opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water⁠(opens in a new window) for a typical prompt.",
+        "th": "ในช่วงต้น มีการประมาณการบางอย่างแนะนำว่าการสร้างอีเมลความยาว 100 คำเดียวนั้นเทียบเท่ากับน้ำหนึ่งขวด (opens in a new window) หรือการสร้างวิดีโอ AI ห้าวินาทีนั้นใช้พลังงานไฟฟ้าพอๆ กับการใช้ไมโครเวฟ (opens in a new window) เป็นเวลานานกว่าหนึ่งชั่วโมง เมื่อเร็วๆ นี้ บริษัท AI ได้เผยแพร่ตัวเลขที่น้อยกว่ามาก เช่น หยดน้ำห้าหยด (opens in a new window) สำหรับการแจ้งเตือนทั่วไป"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "So which is it? And why are the numbers so far apart?",
+        "th": "แล้วมันคืออะไร? แล้วทำไมตัวเลขถึงห่างกันจัง?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity. And every study uses different assumptions, different locations, and different energy sources.",
+        "th": "คำตอบสั้นๆ ก็คือ การศึกษาที่ต่างกันก็วัดผลสิ่งต่าง ๆ กัน บางส่วนพิจารณาเฉพาะการใช้งานโดยตรง เช่น น้ำและไฟฟ้าที่ใช้ในการดำเนินการและทำให้ศูนย์ข้อมูลเย็นลง ในขณะที่อื่นๆ ยังรวมถึงการใช้งานทางอ้อมด้วย เช่น โรงไฟฟ้าพลังน้ำใช้ในการผลิตไฟฟ้า และทุกการศึกษาใช้สมมติฐาน สถานที่ และแหล่งพลังงานที่แตกต่างกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "That’s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them.1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.",
+        "th": "นั่นเป็นเหตุผลที่เราต้องการรวบรวมประมาณการที่ดีที่สุดของเราเกี่ยวกับปริมาณน้ำและไฟฟ้าที่ใช้จริงในการตอบคำถามใน ChatGPT และ Codex ในเดือนกรกฎาคม 2026 ตามคำขอจริงและบันทึกจากศูนย์ข้อมูลที่ดูแลพวกเขา1 เราเชื่อว่านี่เป็นการศึกษาอุตสาหกรรมครั้งแรกที่รายงานทั้งน้ำที่ใช้ที่ศูนย์ข้อมูลและน้ำที่ใช้เพื่อผลิตไฟฟ้าที่ใช้ในการตอบคำถาม AI"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You can read the full technical report⁠(opens in a new window) here, and we’re sharing the highlights below:",
+        "th": "คุณสามารถอ่านรายงานทางเทคนิคฉบับเต็ม (เปิดในหน้าต่างใหม่) ที่นี่ และเราจะแชร์ไฮไลต์ด้านล่าง:"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What we found",
+        "th": "สิ่งที่เราค้นพบ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. If you’re overhauling code, you’re going to use far more resources than if you’re asking ChatGPT for recipe advice.",
+        "th": "อาจฟังดูชัดเจน แต่ปริมาณน้ำและพลังงานที่ใช้ในการตอบคำถาม ChatGPT หรือ Codex ขึ้นอยู่กับคำถามนั้น หากคุณกำลังยกเครื่องโค้ด คุณจะใช้ทรัพยากรมากกว่าการขอคำแนะนำสูตรอาหารจาก ChatGPT"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "That’s why we’re reporting three numbers for each measure: the median, or typical query (half used less, half used more); the average; and the 90th percentile, which includes some of the biggest queries.",
+        "th": "นั่นเป็นเหตุผลที่เรารายงานตัวเลขสามตัวสำหรับแต่ละการวัด: ค่ามัธยฐาน หรือข้อความค้นหาทั่วไป (ใช้น้อยกว่าครึ่งหนึ่ง ใช้มากกว่าครึ่งหนึ่ง) ค่าเฉลี่ย; และเปอร์เซ็นไทล์ที่ 90 ซึ่งรวมถึงข้อความค้นหาที่ใหญ่ที่สุดบางส่วน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A query counts as one request and everything it takes to answer it (i.e., multiple steps, web searches, images, audio) plus the cooling and spare equipment needed to serve it. And because each median is separate rather than different pieces of the same query, they shouldn't be added together.",
+        "th": "การสืบค้นนับเป็นหนึ่งคำขอและทุกอย่างที่ใช้ในการตอบ (เช่น หลายขั้นตอน การค้นเว็บ รูปภาพ เสียง) รวมถึงอุปกรณ์ทำความเย็นและอุปกรณ์สำรองที่จำเป็นในการให้บริการ และเนื่องจากค่ามัธยฐานแต่ละค่าจะแยกจากกันแทนที่จะเป็นส่วนที่แตกต่างกันของข้อความค้นหาเดียวกัน จึงไม่ควรรวมค่ามัธยฐานเข้าด้วยกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Electricity:",
+        "th": "ไฟฟ้า:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.",
+        "th": "ค่ามัธยฐาน: 0.33 วัตต์-ชั่วโมง ใกล้เคียงกับที่ทีวีใช้ใน 15 วินาที"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.",
+        "th": "ค่ามัธยฐาน: 0.33 วัตต์-ชั่วโมง ใกล้เคียงกับที่ทีวีใช้ใน 15 วินาที"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Average: 2.9 watt-hours, a little over two minutes of TV.",
+        "th": "เฉลี่ย: 2.9 วัตต์ต่อชั่วโมง ดูทีวีเกินสองนาทีเล็กน้อย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Average: 2.9 watt-hours, a little over two minutes of TV.",
+        "th": "เฉลี่ย: 2.9 วัตต์ต่อชั่วโมง ดูทีวีเกินสองนาทีเล็กน้อย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "90th percentile: 2.7 watt-hours, about two minutes of TV.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 2.7 วัตต์-ชั่วโมง ประมาณ 2 นาทีของทีวี"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "90th percentile: 2.7 watt-hours, about two minutes of TV.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 2.7 วัตต์-ชั่วโมง ประมาณ 2 นาทีของทีวี"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Water consumed at the data center:",
+        "th": "ปริมาณน้ำที่ใช้ในศูนย์ข้อมูล:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Median: 0.002 milliliters, a drop about the size of a sesame seed.",
+        "th": "ค่ามัธยฐาน: 0.002 มิลลิลิตร ลดลงประมาณขนาดเมล็ดงา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Median: 0.002 milliliters, a drop about the size of a sesame seed.",
+        "th": "ค่ามัธยฐาน: 0.002 มิลลิลิตร ลดลงประมาณขนาดเมล็ดงา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Average: 0.97 milliliters, about a fifth of a teaspoon.",
+        "th": "เฉลี่ย: 0.97 มิลลิลิตร ประมาณหนึ่งในห้าของช้อนชา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Average: 0.97 milliliters, about a fifth of a teaspoon.",
+        "th": "เฉลี่ย: 0.97 มิลลิลิตร ประมาณหนึ่งในห้าของช้อนชา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "90th percentile: 1.0 milliliter, also about a fifth of a teaspoon.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 1.0 มิลลิลิตร หรือประมาณหนึ่งในห้าของช้อนชาเช่นกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "90th percentile: 1.0 milliliter, also about a fifth of a teaspoon.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 1.0 มิลลิลิตร หรือประมาณหนึ่งในห้าของช้อนชาเช่นกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Water consumed to generate electricity (U.S. sites only):2",
+        "th": "น้ำที่ใช้เพื่อผลิตไฟฟ้า (ไซต์ของสหรัฐอเมริกาเท่านั้น):2"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Median: 0.91 milliliters, about a fifth of a teaspoon.",
+        "th": "ค่ามัธยฐาน: 0.91 มิลลิลิตร ประมาณหนึ่งในห้าของช้อนชา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Median: 0.91 milliliters, about a fifth of a teaspoon.",
+        "th": "ค่ามัธยฐาน: 0.91 มิลลิลิตร ประมาณหนึ่งในห้าของช้อนชา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Average: 11 milliliters, a little over two teaspoons.",
+        "th": "เฉลี่ย: 11 มิลลิลิตร มากกว่าสองช้อนชาเล็กน้อย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Average: 11 milliliters, a little over two teaspoons.",
+        "th": "เฉลี่ย: 11 มิลลิลิตร มากกว่าสองช้อนชาเล็กน้อย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "90th percentile: 11 milliliters, a little over two teaspoons.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 11 มิลลิลิตร มากกว่าสองช้อนชาเล็กน้อย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "90th percentile: 11 milliliters, a little over two teaspoons.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 11 มิลลิลิตร มากกว่าสองช้อนชาเล็กน้อย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Emissions (U.S. sites only):",
+        "th": "การปล่อยก๊าซเรือนกระจก (ไซต์ในสหรัฐฯ เท่านั้น):"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet.",
+        "th": "ค่ามัธยฐาน: 0.15 กรัมของ CO₂ เทียบเท่ากับปริมาณการปล่อยก๊าซของรถยนต์ที่ใช้แก๊สเมื่อขับไปในระยะ 2 ฟุต"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet.",
+        "th": "ค่ามัธยฐาน: 0.15 กรัมของ CO₂ เทียบเท่ากับปริมาณการปล่อยก๊าซของรถยนต์ที่ใช้แก๊สเมื่อขับไปในระยะ 2 ฟุต"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Average: 1.5 grams, about 20 feet of driving.",
+        "th": "เฉลี่ย: 1.5 กรัม ขับรถประมาณ 20 ฟุต"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Average: 1.5 grams, about 20 feet of driving.",
+        "th": "เฉลี่ย: 1.5 กรัม ขับรถประมาณ 20 ฟุต"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "90th percentile: 1.5 grams, about 20 feet of driving.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 1.5 กรัม ระยะทางขับรถประมาณ 20 ฟุต"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "90th percentile: 1.5 grams, about 20 feet of driving.",
+        "th": "เปอร์เซ็นไทล์ที่ 90: 1.5 กรัม ระยะทางขับรถประมาณ 20 ฟุต"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query. This brings the average up, in some cases even above the 90th percentile.",
+        "th": "ค่ามัธยฐานและค่าไฟฟ้าโดยเฉลี่ยนั้นห่างกันมาก เนื่องจากงานที่ต้องใช้เวลานานและมีความต้องการสูง เช่น การขอให้ Codex เลือกตัวยาชั้นนำโดยอิงจากข้อมูลในห้องปฏิบัติการ มีส่วนแบ่งเล็กน้อยที่ใช้พลังงานมากกว่าคำค้นหาทั่วไปมาก ซึ่งจะทำให้ค่าเฉลี่ยสูงขึ้น ในบางกรณีอาจสูงกว่าเปอร์เซ็นไทล์ที่ 90 อีกด้วย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Water use varies even more, in part because the data centers in our study use different cooling systems. Some use closed-loop cooling, recirculating the same water with very little ongoing water consumption. Others cool through evaporation, which consumes water but can use less electricity. Our figures reflect that mix.",
+        "th": "การใช้น้ำจะแตกต่างกันไปมากขึ้น ส่วนหนึ่งเป็นเพราะศูนย์ข้อมูลในการศึกษาของเราใช้ระบบทำความเย็นที่แตกต่างกัน บางชนิดใช้การระบายความร้อนแบบวงปิด โดยหมุนเวียนน้ำเดิมโดยใช้น้ำอย่างต่อเนื่องเพียงเล็กน้อย บางชนิดทำให้เย็นลงโดยการระเหย ซึ่งใช้น้ำแต่ใช้ไฟฟ้าน้อยกว่า ตัวเลขของเราสะท้อนให้เห็นถึงการผสมผสานนั้น"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How it adds up",
+        "th": "มันบวกกันยังไง."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Watt-hours, milliliters, and grams of CO₂ can be hard to picture, especially when you’re talking about more than one query. So we tried to make things a little more familiar:",
+        "th": "วัตต์-ชั่วโมง มิลลิลิตร และกรัมของCO₂ นั้นเป็นเรื่องยากที่จะเข้าใจ โดยเฉพาะอย่างยิ่งเมื่อคุณกำลังพูดถึงคำถามมากกว่าหนึ่งคำ ดังนั้นเราจึงพยายามทำให้สิ่งต่าง ๆ คุ้นเคยมากขึ้นอีกเล็กน้อย:"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Water at the data center",
+        "th": "น้ำที่ศูนย์ข้อมูล"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "These comparisons are by volume and don’t include water used to generate electricity.",
+        "th": "การเปรียบเทียบเหล่านี้เป็นการเปรียบเทียบโดยปริมาตรและไม่รวมน้ำที่ใช้ผลิตไฟฟ้า"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A half-liter bottle of water: about 250,000 median queries, or 500 at the 90th percentile.",
+        "th": "น้ำขวดครึ่งลิตร: ประมาณ 250,000 ข้อความค้นหาหรือ 500 ข้อความที่เปอร์เซ็นไทล์ที่ 90"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A half-liter bottle of water: about 250,000 median queries, or 500 at the 90th percentile.",
+        "th": "น้ำขวดครึ่งลิตร: ประมาณ 250,000 ข้อความค้นหาหรือ 500 ข้อความที่เปอร์เซ็นไทล์ที่ 90"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A shower (about 60 liters): 30 million median queries, or 60,000 at the 90th percentile.",
+        "th": "ห้องอาบน้ำฝักบัว (ประมาณ 60 ลิตร): 30 ล้านข้อความค้นหามัธยฐาน หรือ 60,000 ที่เปอร์เซ็นไทล์ที่ 90"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A shower (about 60 liters): 30 million median queries, or 60,000 at the 90th percentile.",
+        "th": "ห้องอาบน้ำฝักบัว (ประมาณ 60 ลิตร): 30 ล้านข้อความค้นหามัธยฐาน หรือ 60,000 ที่เปอร์เซ็นไทล์ที่ 90"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A day of water use at home for the average American (about 310 liters): 155 million median queries, or 310,000 at the 90th percentile.3",
+        "th": "การใช้น้ำที่บ้านหนึ่งวันของชาวอเมริกันโดยเฉลี่ย (ประมาณ 310 ลิตร): ค่ามัธยฐานของข้อความค้นหา 155 ล้านข้อความ หรือ 310,000 ข้อความที่เปอร์เซ็นไทล์ที่ 903"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A day of water use at home for the average American (about 310 liters): 155 million median queries, or 310,000 at the 90th percentile.3",
+        "th": "การใช้น้ำที่บ้านหนึ่งวันของชาวอเมริกันโดยเฉลี่ย (ประมาณ 310 ลิตร): ค่ามัธยฐานของข้อความค้นหา 155 ล้านข้อความ หรือ 310,000 ข้อความที่เปอร์เซ็นไทล์ที่ 903"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Electricity",
+        "th": "ไฟฟ้า"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Running a microwave for one minute: 51 median queries, or about 6 average ones.",
+        "th": "การใช้ไมโครเวฟเป็นเวลาหนึ่งนาที: 51 ข้อความค้นหามัธยฐาน หรือประมาณ 6 ข้อความโดยเฉลี่ย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Running a microwave for one minute: 51 median queries, or about 6 average ones.",
+        "th": "การใช้ไมโครเวฟเป็นเวลาหนึ่งนาที: 51 ข้อความค้นหามัธยฐาน หรือประมาณ 6 ข้อความโดยเฉลี่ย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Brewing a pot of coffee: 364 median queries, or about 40 average ones.",
+        "th": "การชงกาแฟหนึ่งแก้ว: ข้อความค้นหาเฉลี่ย 364 ข้อความ หรือข้อความค้นหาโดยเฉลี่ยประมาณ 40 ข้อความ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Brewing a pot of coffee: 364 median queries, or about 40 average ones.",
+        "th": "การชงกาแฟหนึ่งแก้ว: ข้อความค้นหาเฉลี่ย 364 ข้อความ หรือข้อความค้นหาโดยเฉลี่ยประมาณ 40 ข้อความ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Drying a load of laundry in an electric dryer: 9,700 median queries, or about 1,100 average ones.4",
+        "th": "การอบผ้าจำนวนมากด้วยเครื่องอบผ้าไฟฟ้า: ค่ามัธยฐานของข้อความค้นหา 9,700 รายการ หรือข้อความค้นหาโดยเฉลี่ยประมาณ 1,100 รายการ4"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Drying a load of laundry in an electric dryer: 9,700 median queries, or about 1,100 average ones.4",
+        "th": "การอบผ้าจำนวนมากด้วยเครื่องอบผ้าไฟฟ้า: ค่ามัธยฐานของข้อความค้นหา 9,700 รายการ หรือข้อความค้นหาโดยเฉลี่ยประมาณ 1,100 รายการ4"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Emissions",
+        "th": "การปล่อยมลพิษ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The average U.S. driver travels about 22 miles a day. That drive produces about as much CO₂e as generating the electricity for 58,000 median queries, or about 5,800 average ones.5",
+        "th": "คนขับชาวสหรัฐฯ โดยเฉลี่ยเดินทางประมาณ 22 ไมล์ต่อวัน ไดรฟ์นั้นผลิต CO₂e ได้มากเท่ากับการผลิตไฟฟ้าสำหรับค่ามัธยฐาน 58,000 ข้อความหรือประมาณ 5,800 ข้อความโดยเฉลี่ย5"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "At scale",
+        "th": "ในระดับ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.S. homes use on an average day.6",
+        "th": "ข้อความค้นหาหนึ่งพันล้านข้อสมมุติที่มีการผสมผสานแบบเดียวกับการศึกษาของเรา จะใช้ไฟฟ้าน้อยกว่า 3% ที่ทีวีในบ้านในสหรัฐฯ ใช้ในแต่ละวันโดยเฉลี่ย6"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What we still don’t know",
+        "th": "สิ่งที่เรายังไม่รู้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This study offers our clearest look yet at the resources used by AI, but it doesn’t answer everything.",
+        "th": "การศึกษานี้นำเสนอภาพรวมที่ชัดเจนที่สุดเกี่ยวกับทรัพยากรที่ AI ใช้ แต่ก็ไม่ได้ตอบทุกอย่าง"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "It’s a sample. Our data covers just over a quarter of our inference capacity. The data centers we studied match the rest of our fleet on the measures we checked, but there may be differences elsewhere.",
+        "th": "มันเป็นตัวอย่าง ข้อมูลของเราครอบคลุมมากกว่าหนึ่งในสี่ของความสามารถในการอนุมานของเรา ศูนย์ข้อมูลที่เราศึกษาตรงกับกลุ่มที่เหลือของเราตามมาตรการที่เราตรวจสอบ แต่อาจมีความแตกต่างในส่วนอื่น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It’s a sample. Our data covers just over a quarter of our inference capacity. The data centers we studied match the rest of our fleet on the measures we checked, but there may be differences elsewhere.",
+        "th": "มันเป็นตัวอย่าง ข้อมูลของเราครอบคลุมมากกว่าหนึ่งในสี่ของความสามารถในการอนุมานของเรา ศูนย์ข้อมูลที่เราศึกษาตรงกับกลุ่มที่เหลือของเราตามมาตรการที่เราตรวจสอบ แต่อาจมีความแตกต่างในส่วนอื่น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Grid water and emissions are U.S.-only. We didn’t have comparable grid data elsewhere.",
+        "th": "ปริมาณน้ำและการปล่อยก๊าซเรือนกระจกเป็นของสหรัฐอเมริกาเท่านั้น เราไม่มีข้อมูลกริดที่เทียบเคียงได้จากที่อื่น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Grid water and emissions are U.S.-only. We didn’t have comparable grid data elsewhere.",
+        "th": "ปริมาณน้ำและการปล่อยก๊าซเรือนกระจกเป็นของสหรัฐอเมริกาเท่านั้น เราไม่มีข้อมูลกริดที่เทียบเคียงได้จากที่อื่น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Emissions reflect the local grid, not clean-energy purchases. For Google sites, counting the renewable energy our providers buy lowers emissions by 89%.",
+        "th": "การปล่อยก๊าซเรือนกระจกสะท้อนถึงโครงข่ายไฟฟ้าในท้องถิ่น ไม่ใช่การซื้อพลังงานสะอาด สำหรับเว็บไซต์ของ Google การนับพลังงานหมุนเวียนที่ผู้ให้บริการของเราซื้อจะช่วยลดการปล่อยก๊าซลงได้ 89%"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Emissions reflect the local grid, not clean-energy purchases. For Google sites, counting the renewable energy our providers buy lowers emissions by 89%.",
+        "th": "การปล่อยก๊าซเรือนกระจกสะท้อนถึงโครงข่ายไฟฟ้าในท้องถิ่น ไม่ใช่การซื้อพลังงานสะอาด สำหรับเว็บไซต์ของ Google การนับพลังงานหมุนเวียนที่ผู้ให้บริการของเราซื้อจะช่วยลดการปล่อยก๊าซลงได้ 89%"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "It’s a snapshot. These are figures from a single month, and models, chips, and usage all change.",
+        "th": "มันเป็นภาพรวม ข้อมูลเหล่านี้เป็นตัวเลขจากเดือนเดียว และรุ่น ชิป และการใช้งานทั้งหมดเปลี่ยนแปลงไป"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It’s a snapshot. These are figures from a single month, and models, chips, and usage all change.",
+        "th": "มันเป็นภาพรวม ข้อมูลเหล่านี้เป็นตัวเลขจากเดือนเดียว และรุ่น ชิป และการใช้งานทั้งหมดเปลี่ยนแปลงไป"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "It’s incomplete. The headline numbers don’t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.",
+        "th": "มันไม่สมบูรณ์ ตัวเลขพาดหัวไม่รวมถึงการฝึกอบรม (สำหรับรุ่นเรือธงรุ่นล่าสุด การฝึกล่วงหน้าใช้เวลาประมาณ 2.43 วัตต์-ชั่วโมงต่อการสืบค้น จนถึงตอนนี้ ตัวเลขที่ลดลงเนื่องจากโมเดลให้บริการการสืบค้นเพิ่มเติม) ปริมาณการใช้ API การสร้างศูนย์ข้อมูล หรือชิปการผลิต"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It’s incomplete. The headline numbers don’t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.",
+        "th": "มันไม่สมบูรณ์ ตัวเลขพาดหัวไม่รวมถึงการฝึกอบรม (สำหรับรุ่นเรือธงรุ่นล่าสุด การฝึกล่วงหน้าใช้เวลาประมาณ 2.43 วัตต์-ชั่วโมงต่อการสืบค้น จนถึงตอนนี้ ตัวเลขที่ลดลงเนื่องจากโมเดลให้บริการการสืบค้นเพิ่มเติม) ปริมาณการใช้ API การสร้างศูนย์ข้อมูล หรือชิปการผลิต"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data.",
+        "th": "มันวัดคำค้นหา ไม่ใช่ชุมชน การศึกษานี้ไม่ได้แสดงให้เห็นพื้นที่ทั้งหมดของเรา หรือว่าศูนย์ข้อมูลใดๆ ส่งผลต่อการจัดหาน้ำหรือโครงข่ายไฟฟ้าของชุมชนอย่างไร เนื่องจากเราเช่าความจุมากกว่าสร้างเอง เราจึงไม่มีข้อมูลนั้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data.",
+        "th": "มันวัดคำค้นหา ไม่ใช่ชุมชน การศึกษานี้ไม่ได้แสดงให้เห็นพื้นที่ทั้งหมดของเรา หรือว่าศูนย์ข้อมูลใดๆ ส่งผลต่อการจัดหาน้ำหรือโครงข่ายไฟฟ้าของชุมชนอย่างไร เนื่องจากเราเช่าความจุมากกว่าสร้างเอง เราจึงไม่มีข้อมูลนั้น"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How we’re improving",
+        "th": "เรากำลังปรับปรุงอย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "These numbers aren’t fixed: we’re getting more efficient all the time.",
+        "th": "ตัวเลขเหล่านี้ไม่คงที่: เรากำลังมีประสิทธิภาพมากขึ้นเรื่อยๆ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens. Most of that came from improvements to our software. Of course total use can still grow as more people use our products and ask more of them.",
+        "th": "ตั้งแต่เดือนมีนาคมถึงกรกฎาคม ไฟฟ้าเฉลี่ยต่อการค้นหาลดลง 27% และน้ำเฉลี่ยที่ศูนย์ข้อมูลลดลง 49% แม้ว่าการค้นหาโดยเฉลี่ยจะใช้โทเค็นมากกว่าก็ตาม ส่วนใหญ่มาจากการปรับปรุงซอฟต์แวร์ของเรา แน่นอนว่าการใช้งานทั้งหมดยังคงเพิ่มขึ้นได้เมื่อมีผู้คนใช้ผลิตภัณฑ์ของเราและถามถึงผลิตภัณฑ์มากขึ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It also matters how we build. For every data center we design, our approach to water reflects local conditions, including closed-loop or low-water cooling where it makes sense.",
+        "th": "มันสำคัญเช่นกันว่าเราสร้างอย่างไร สำหรับศูนย์ข้อมูลทุกแห่งที่เราออกแบบ แนวทางด้านน้ำของเราสะท้อนถึงสภาพท้องถิ่น รวมถึงการระบายความร้อนแบบวงปิดหรือแบบใช้น้ำต่ำตามความเหมาะสม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Those choices involve tradeoffs—cooling without water can take more electricity, which consumes water somewhere else—which is part of why we measure both direct and indirect use. On energy, we pay for the grid upgrades and electrical service our projects need, and work with utilities to support reliable power without passing the costs on to local ratepayers.",
+        "th": "ตัวเลือกเหล่านั้นเกี่ยวข้องกับการแลกเปลี่ยน การระบายความร้อนโดยไม่ใช้น้ำอาจต้องใช้ไฟฟ้ามากขึ้น ซึ่งใช้น้ำในที่อื่น ซึ่งเป็นส่วนหนึ่งของเหตุผลที่เราวัดการใช้ทั้งทางตรงและทางอ้อม ในด้านพลังงาน เราจ่ายค่าอัพเกรดโครงข่ายและบริการไฟฟ้าที่โครงการของเราต้องการ และทำงานร่วมกับสาธารณูปโภคเพื่อรองรับพลังงานที่เชื่อถือได้โดยไม่ส่งต่อค่าใช้จ่ายให้กับผู้ชำระเงินในท้องถิ่น"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Where we’re headed",
+        "th": "เรากำลังมุ่งหน้าไปที่ใด"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you live near a data center, or one that’s being built, you probably have a different question: how much water and power will that one use? Under our National Community Compact⁠(opens in a new window), every future data center we own and operate will have a custom water plan, and we’ll report the actual amount of water we use publicly.",
+        "th": "หากคุณอาศัยอยู่ใกล้ศูนย์ข้อมูลหรือที่กำลังสร้างขึ้น คุณอาจมีคำถามที่แตกต่างออกไป: ศูนย์ข้อมูลดังกล่าวจะใช้น้ำและพลังงานเท่าใด ภายใต้ข้อตกลงชุมชนแห่งชาติ (opens in a new window) ศูนย์ข้อมูลในอนาคตทุกแห่งที่เราเป็นเจ้าของและดำเนินการจะมีแผนการใช้น้ำที่กำหนดเอง และเราจะรายงานปริมาณน้ำจริงที่เราใช้ต่อสาธารณะ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "At some data center campuses, the goal will be to replenish more water than they consume. In Milam County, Texas, for example, OpenAI and SB Energy are aiming to become water positive within the first five years of operations by supporting local water conservation and restoration. At Project Lighthouse in Port Washington, Wisconsin, Oracle and Vantage are trying to do the same.",
+        "th": "ที่วิทยาเขตของศูนย์ข้อมูลบางแห่ง เป้าหมายคือการเติมน้ำให้มากกว่าที่ใช้ ตัวอย่างเช่น ในเขต Milam รัฐเท็กซัส OpenAI และ SB Energy ตั้งเป้าที่จะกลายเป็นน้ำเชิงบวกภายในห้าปีแรกของการดำเนินงาน โดยสนับสนุนการอนุรักษ์และฟื้นฟูน้ำในท้องถิ่น ที่ Project Lighthouse ในพอร์ตวอชิงตัน รัฐวิสคอนซิน ออราเคิล และแวนเทจ กำลังพยายามทำเช่นเดียวกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "People are right to wonder what it takes to run AI. By measuring what we use and emit, we’ll be able to make better decisions and give users, communities, and policymakers the information they need to do the same.",
+        "th": "ผู้คนมีสิทธิ์ที่จะสงสัยว่า AI ต้องใช้อะไรบ้าง ด้วยการวัดสิ่งที่เราใช้และปล่อยออกมา เราจะสามารถตัดสินใจได้ดีขึ้น และให้ข้อมูลแก่ผู้ใช้ ชุมชน และผู้กำหนดนโยบายเพื่อทำสิ่งเดียวกัน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "ChatGPT",
+        "th": "ChatGPT"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Codex",
+        "th": "Codex"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Footnotes",
+        "th": "Footnotes"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "1Traffic data was anonymous inference request metadata such as token counts, plan type, and site serving the request.",
+        "th": "1ข้อมูลการรับส่งข้อมูลเป็นข้อมูลเมตาคำขอการอนุมานที่ไม่เปิดเผยตัวตน เช่น จำนวนโทเค็น ประเภทแผน และไซต์ที่ให้บริการคำขอ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Traffic data was anonymous inference request metadata such as token counts, plan type, and site serving the request.",
+        "th": "ข้อมูลการรับส่งข้อมูลเป็นข้อมูลเมตาคำขอการอนุมานที่ไม่เปิดเผยตัวตน เช่น จำนวนโทเค็น ประเภทแผน และไซต์ที่ให้บริการคำขอ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2Indirect water and emissions are analyzed for U.S. sites only. Energy and direct water use are for a sample of global sites.",
+        "th": "2น้ำทางอ้อมและการปล่อยก๊าซเรือนกระจกได้รับการวิเคราะห์สำหรับไซต์งานในสหรัฐอเมริกาเท่านั้น พลังงานและการใช้น้ำทางตรงเป็นเพียงตัวอย่างของไซต์ทั่วโลก"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Indirect water and emissions are analyzed for U.S. sites only. Energy and direct water use are for a sample of global sites.",
+        "th": "น้ำทางอ้อมและการปล่อยก๊าซเรือนกระจกได้รับการวิเคราะห์สำหรับไซต์ในสหรัฐอเมริกาเท่านั้น พลังงานและการใช้น้ำทางตรงเป็นเพียงตัวอย่างของไซต์ทั่วโลก"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "3Sources: Average shower (EPA 2017⁠(opens in a new window)), daily water use at home (USGS, Estimated Use of Water in the United States in 2015⁠(opens in a new window), Circular 1441, 2018, p. 22 and Table 6: 82 U.S. gallons per person per day).",
+        "th": "3แหล่งที่มา: ห้องอาบน้ำฝักบัวโดยเฉลี่ย (EPA 2017⁠(opens in a new window)) การใช้น้ำทุกวันที่บ้าน (USGS การใช้น้ำโดยประมาณในสหรัฐอเมริกาในปี 2015 (opens in a new window) หนังสือเวียน 1441 ปี 2018 หน้า 22 และตาราง 6: 82 แกลลอนสหรัฐฯ ต่อคน ต่อวัน)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Sources: Average shower (EPA 2017⁠(opens in a new window)), daily water use at home (USGS, Estimated Use of Water in the United States in 2015⁠(opens in a new window), Circular 1441, 2018, p. 22 and Table 6: 82 U.S. gallons per person per day).",
+        "th": "แหล่งที่มา: ฝักบัวอาบน้ำโดยเฉลี่ย (EPA 2017⁠(opens in a new window)) การใช้น้ำทุกวันที่บ้าน (USGS การใช้น้ำโดยประมาณในสหรัฐอเมริกาในปี 2015 (opens in a new window) หนังสือเวียน 1441 ปี 2018 หน้า 22 และตาราง 6: 82 แกลลอนสหรัฐฯ ต่อคน ต่อวัน)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "4Sources: 1,000 W microwave, Wirecutter’s Pick for Best Budget Microwave⁠(opens in a new window), brewing coffee Silicon Valley Power⁠(opens in a new window), electric dryer calculated from EIA RECS Survey data⁠(opens in a new window).",
+        "th": "4แหล่งที่มา: ไมโครเวฟ 1,000 วัตต์, ไมโครเวฟราคาประหยัดที่ดีที่สุดโดย Wirecutter (เปิดในหน้าต่างใหม่), การชงกาแฟ Silicon Valley Power (เปิดในหน้าต่างใหม่), เครื่องอบผ้าไฟฟ้าที่คำนวณจากข้อมูลการสำรวจ EIA RECS (เปิดในหน้าต่างใหม่)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Sources: 1,000 W microwave, Wirecutter’s Pick for Best Budget Microwave⁠(opens in a new window), brewing coffee Silicon Valley Power⁠(opens in a new window), electric dryer calculated from EIA RECS Survey data⁠(opens in a new window).",
+        "th": "แหล่งที่มา: ไมโครเวฟ 1,000 วัตต์, ไมโครเวฟราคาประหยัดที่ดีที่สุดโดย Wirecutter (เปิดในหน้าต่างใหม่), การชงกาแฟ Silicon Valley Power (เปิดในหน้าต่างใหม่), เครื่องอบผ้าไฟฟ้าที่คำนวณจากข้อมูลการสำรวจ EIA RECS (เปิดในหน้าต่างใหม่)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "5Source: Average daily driving (FHWA, Summary of Travel Trends: 2022 National Household Travel Survey⁠(opens in a new window), January 2024, Table 2-9, p. 16: 21.84 vehicle-miles per driver per day).",
+        "th": "5แหล่งที่มา: การขับขี่โดยเฉลี่ยในแต่ละวัน (FHWA สรุปแนวโน้มการเดินทาง: การสำรวจการเดินทางในครัวเรือนแห่งชาติปี 2022 (เปิดในหน้าต่างใหม่) มกราคม 2024 ตารางที่ 2-9 หน้า 16: 21.84 ไมล์รถยนต์ต่อคนขับต่อวัน)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Source: Average daily driving (FHWA, Summary of Travel Trends: 2022 National Household Travel Survey⁠(opens in a new window), January 2024, Table 2-9, p. 16: 21.84 vehicle-miles per driver per day).",
+        "th": "ที่มา: การขับขี่โดยเฉลี่ยต่อวัน (FHWA สรุปแนวโน้มการเดินทาง: การสำรวจการเดินทางในครัวเรือนแห่งชาติปี 2022 (เปิดในหน้าต่างใหม่) มกราคม 2024 ตารางที่ 2-9 หน้า 16: 21.84 ไมล์รถยนต์ต่อคนขับต่อวัน)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "6U.S. Energy Information Administration, Table CE5.1b, “Detailed household site electricity end-use consumption, part 2: totals, 2020”⁠(opens in a new window), 2020 Residential Energy Consumption Survey (revised March 2024), p. 5, “All homes” row. The reported most-used, second, and third TVs consumed 25.2 + 9.1 + 3.7 = 38.0 billion kWh in 2020, or 103.8 million kWh per day (366 days).",
+        "th": "6สหรัฐฯ การบริหารข้อมูลพลังงาน ตาราง CE5.1b “รายละเอียดปริมาณการใช้ไฟฟ้าปลายทางในครัวเรือนโดยละเอียด ส่วนที่ 2: ผลรวม ปี 2020” (เปิดในหน้าต่างใหม่) แบบสำรวจการใช้พลังงานที่อยู่อาศัยปี 2020 (แก้ไขเดือนมีนาคม 2024) หน้า 1 5 แถว \"บ้านทั้งหมด\" ทีวีเครื่องที่สองและสามที่มีการใช้งานมากที่สุดตามรายงานใช้พลังงาน 25.2 + 9.1 + 3.7 = 38.0 พันล้านกิโลวัตต์ชั่วโมงในปี 2020 หรือ 103.8 ล้านกิโลวัตต์ชั่วโมงต่อวัน (366 วัน)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "U.S. Energy Information Administration, Table CE5.1b, “Detailed household site electricity end-use consumption, part 2: totals, 2020”⁠(opens in a new window), 2020 Residential Energy Consumption Survey (revised March 2024), p. 5, “All homes” row. The reported most-used, second, and third TVs consumed 25.2 + 9.1 + 3.7 = 38.0 billion kWh in 2020, or 103.8 million kWh per day (366 days).",
+        "th": "การบริหารข้อมูลพลังงานของสหรัฐอเมริกา, ตาราง CE5.1b, “รายละเอียดปริมาณการใช้ไฟฟ้าปลายทางในครัวเรือนโดยละเอียด ส่วนที่ 2: ผลรวม ปี 2020” (เปิดในหน้าต่างใหม่) แบบสำรวจการใช้พลังงานที่อยู่อาศัยปี 2020 (แก้ไขเดือนมีนาคม 2024) หน้า 5 แถว \"บ้านทั้งหมด\" ทีวีเครื่องที่สองและสามที่มีการใช้งานมากที่สุดตามรายงานใช้พลังงาน 25.2 + 9.1 + 3.7 = 38.0 พันล้านกิโลวัตต์ชั่วโมงในปี 2020 หรือ 103.8 ล้านกิโลวัตต์ชั่วโมงต่อวัน (366 วัน)"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/6IxY662lnaZansOYahraPR/944ebce591f1e329775a9007130d67bb/millennium-expands-openai-access-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Millennium expands access to OpenAI models and expertise — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyDec 8, 2026",
+        "th": "CompanyDec 8, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/4lvvJAqzi7TIRxJYoJa3i9/d6f9d5997e10a4c1e48bce90e34072e6/expanding-ai-access-california-government-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Expanding access to AI across California’s state and local governments — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Global AffairsDec 4, 2026",
+        "th": "กิจการระดับโลก 4 ธันวาคม 2569"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2bA7QPTSZaJVByYG3Mwzmx/b16c8992e16bbf69eadaf54dd3a50bc8/openai-salesforce-partnership-cover.png?w=3840&q=90&fm=webp",
+      "alt": "OpenAI and Salesforce partnership — Art card"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyDec 2, 2026",
+        "th": "CompanyDec 2, 2026"
+      }
+    }
+  ]
+}

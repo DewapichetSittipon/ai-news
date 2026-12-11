@@ -1,13 +1,115 @@
 {
-  "generatedAt": "2026-12-10T21:44:29.326Z",
+  "generatedAt": "2026-12-11T11:23:42.753Z",
   "items": [
+    {
+      "id": "anthropic__cyber-verification-program",
+      "slug": "cyber-verification-program",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "category": "News",
+      "date": "2026-12-11T11:16:50.438Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Expanding the Cyber Verification Program",
+        "th": "Expanding the Cyber Verification Program"
+      },
+      "summary": {
+        "en": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
+        "th": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals."
+      }
+    },
+    {
+      "id": "anthropic__claude-frontier-academy",
+      "slug": "claude-frontier-academy",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "category": "News",
+      "date": "2026-12-11T11:16:50.438Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+        "th": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap"
+      },
+      "summary": {
+        "en": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.",
+        "th": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027."
+      }
+    },
+    {
+      "id": "anthropic__joint-statement-cryptography",
+      "slug": "joint-statement-cryptography",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "category": "News",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__features",
+      "slug": "features",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/features",
+      "category": "News",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Features",
+        "th": "Features"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__risk-report-updates",
+      "slug": "risk-report-updates",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "News",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+      "title": {
+        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "th": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+      },
+      "summary": {
+        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "th": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+      }
+    },
+    {
+      "id": "anthropic__joint-statement-post-quantum-cryptography",
+      "slug": "joint-statement-post-quantum-cryptography",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "category": "News",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Joint statement on transition to post-quantum cryptography",
+        "th": "Joint statement on transition to post-quantum cryptography"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
     {
       "id": "anthropic__security",
       "slug": "security",
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/security",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Security",
@@ -24,8 +126,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/ipo-close",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
         "th": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
@@ -41,8 +143,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic prices initial public offering",
         "th": "Anthropic prices initial public offering"
@@ -58,8 +160,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/roadshow-launch",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic launches roadshow for proposed initial public offering",
         "th": "Anthropic launches roadshow for proposed initial public offering"
@@ -75,7 +177,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
       "title": {
         "en": "AI for Science expands to foundations and research institutions",
@@ -92,7 +194,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg",
       "title": {
         "en": "Expanding our partnership with GSA to bring Claude to all levels of government",
@@ -109,7 +211,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/partnerships",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Partnerships",
@@ -126,8 +228,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/s1-sec",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic files S-1 with the SEC for proposed initial public offering",
         "th": "Anthropic files S-1 with the SEC for proposed initial public offering"
@@ -143,8 +245,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Donating Agent Skills to the Agentic AI Foundation",
         "th": "Donating Agent Skills to the Agentic AI Foundation"
@@ -160,7 +262,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/product",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Product",
@@ -177,7 +279,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
       "title": {
         "en": "Open call for guest investigators in the life sciences",
@@ -194,8 +296,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
         "th": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust"
@@ -211,7 +313,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/public-benefit-fund",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
       "title": {
         "en": "Investing in the public benefit",
@@ -228,7 +330,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
       "title": {
         "en": "An update on independent evaluators",
@@ -245,7 +347,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/policy",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Policy",
@@ -262,7 +364,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/2026-us-midterms",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
       "title": {
         "en": "Preparing for the 2026 US midterms",
@@ -279,7 +381,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/safeguards",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Safeguards",
@@ -296,8 +398,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/singapore-office-opening",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
         "th": "Anthropic opens Singapore office and signs MOU with the Government of Singapore"
@@ -313,7 +415,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/distillation-defenses",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/8c43ae859fe55c00a4b42a1c71e269ad55f95f99.jpg",
       "title": {
         "en": "Strengthening our defenses against distillation attacks",
@@ -330,7 +432,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg",
       "title": {
         "en": "Introducing the Anthropic Cyber Mission",
@@ -347,7 +449,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/2026-usage-policy-update",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
+      "date": "2026-12-11T11:16:50.437Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "2026 Usage Policy update",
@@ -364,8 +466,8 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/genesis-mission-commitment",
       "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T11:16:50.437Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Building on our commitment to American scientific discovery",
         "th": "Building on our commitment to American scientific discovery"
@@ -376,63 +478,12 @@
       }
     },
     {
-      "id": "anthropic__cyber-verification-program",
-      "slug": "cyber-verification-program",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
-      "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
-      "title": {
-        "en": "Expanding the Cyber Verification Program",
-        "th": "Expanding the Cyber Verification Program"
-      },
-      "summary": {
-        "en": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-        "th": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals."
-      }
-    },
-    {
-      "id": "anthropic__claude-frontier-academy",
-      "slug": "claude-frontier-academy",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
-      "title": {
-        "en": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-        "th": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap"
-      },
-      "summary": {
-        "en": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.",
-        "th": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027."
-      }
-    },
-    {
-      "id": "anthropic__barclays-scales-claude",
-      "slug": "barclays-scales-claude",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/barclays-scales-claude",
-      "category": "News",
-      "date": "2026-12-10T21:42:05.207Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
-      "title": {
-        "en": "Barclays scales Claude to upgrade operations and improve client experience",
-        "th": "Barclays scales Claude to upgrade operations and improve client experience"
-      },
-      "summary": {
-        "en": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
-        "th": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations."
-      }
-    },
-    {
       "id": "anthropic__announcements",
       "slug": "announcements",
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/announcements",
       "category": "News",
-      "date": "2026-12-10T21:42:05.206Z",
+      "date": "2026-12-11T11:16:50.436Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Announcements",
@@ -444,54 +495,37 @@
       }
     },
     {
-      "id": "anthropic__joint-statement-cryptography",
-      "slug": "joint-statement-cryptography",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "id": "huggingface__hf-s3ream",
+      "slug": "hf-s3ream",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/hf-s3ream",
       "category": "News",
-      "date": "2026-12-10T21:42:05.206Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "date": "2026-12-11T00:00:00.000Z",
+      "image": null,
       "title": {
-        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+        "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "th": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
       },
       "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+        "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "th": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
       }
     },
     {
-      "id": "anthropic__features",
-      "slug": "features",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/features",
+      "id": "huggingface__open-data-behind-nemotron-models",
+      "slug": "open-data-behind-nemotron-models",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "category": "News",
-      "date": "2026-12-10T21:42:05.206Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "date": "2026-12-10T19:15:09.000Z",
+      "image": null,
       "title": {
-        "en": "Features",
-        "th": "Features"
+        "en": "The Open Data Behind Nemotron Models",
+        "th": "The Open Data Behind Nemotron Models"
       },
       "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__joint-statement-post-quantum-cryptography",
-      "slug": "joint-statement-post-quantum-cryptography",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "category": "News",
-      "date": "2026-12-10T21:42:05.206Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
-      "title": {
-        "en": "Joint statement on transition to post-quantum cryptography",
-        "th": "Joint statement on transition to post-quantum cryptography"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+        "en": "The Open Data Behind Nemotron Models",
+        "th": "The Open Data Behind Nemotron Models"
       }
     },
     {
@@ -580,6 +614,23 @@
       }
     },
     {
+      "id": "huggingface__google-cloud-neurips",
+      "slug": "google-cloud-neurips",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "category": "News",
+      "date": "2026-12-10T15:05:52.000Z",
+      "image": null,
+      "title": {
+        "en": "Training the next Olmo with Google Cloud TPUs",
+        "th": "Training the next Olmo with Google Cloud TPUs"
+      },
+      "summary": {
+        "en": "Training the next Olmo with Google Cloud TPUs",
+        "th": "Training the next Olmo with Google Cloud TPUs"
+      }
+    },
+    {
       "id": "openai__investing-in-san-francisco-housing",
       "slug": "investing-in-san-francisco-housing",
       "source": "openai",
@@ -648,6 +699,23 @@
       }
     },
     {
+      "id": "huggingface__transcribepsy2",
+      "slug": "transcribepsy2",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "category": "News",
+      "date": "2026-12-10T09:18:08.000Z",
+      "image": null,
+      "title": {
+        "en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "th": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
+      },
+      "summary": {
+        "en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "th": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
+      }
+    },
+    {
       "id": "openai__reconstructing-molecular-structures-with-ai",
       "slug": "reconstructing-molecular-structures-with-ai",
       "source": "openai",
@@ -662,6 +730,57 @@
       "summary": {
         "en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
         "th": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+      }
+    },
+    {
+      "id": "huggingface__phonon-15-languages",
+      "slug": "phonon-15-languages",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "category": "News",
+      "date": "2026-12-10T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Phonon TTS now speaks 15 languages",
+        "th": "Phonon TTS now speaks 15 languages"
+      },
+      "summary": {
+        "en": "Phonon TTS now speaks 15 languages",
+        "th": "Phonon TTS now speaks 15 languages"
+      }
+    },
+    {
+      "id": "huggingface__color-speech",
+      "slug": "color-speech",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/color-speech",
+      "category": "News",
+      "date": "2026-12-10T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Accelerating Color’s beta development with open models",
+        "th": "Accelerating Color’s beta development with open models"
+      },
+      "summary": {
+        "en": "Accelerating Color’s beta development with open models",
+        "th": "Accelerating Color’s beta development with open models"
+      }
+    },
+    {
+      "id": "huggingface__evaleval-eu-ai-office",
+      "slug": "evaleval-eu-ai-office",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "category": "News",
+      "date": "2026-12-10T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "th": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+      },
+      "summary": {
+        "en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "th": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
       }
     },
     {
@@ -682,6 +801,23 @@
       }
     },
     {
+      "id": "huggingface__lenovo-nvidia-hackathon-thinkstation-pgx",
+      "slug": "lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "category": "News",
+      "date": "2026-12-09T19:14:53.000Z",
+      "image": null,
+      "title": {
+        "en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "th": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+      },
+      "summary": {
+        "en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "th": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+      }
+    },
+    {
       "id": "openai__violence-interventions-in-chatgpt",
       "slug": "violence-interventions-in-chatgpt",
       "source": "openai",
@@ -696,6 +832,23 @@
       "summary": {
         "en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
         "th": "เรียนรู้ว่า OpenAI และ Moonshot เสริมความแข็งแกร่งให้กับการป้องกัน ChatGPT ด้วยคำเตือนในแชทและการหยุดบัญชีชั่วคราวเพื่อช่วยป้องกันอันตรายที่เกี่ยวข้องกับความรุนแรงได้อย่างไร"
+      }
+    },
+    {
+      "id": "huggingface__cuga-agents-that-wake-up",
+      "slug": "cuga-agents-that-wake-up",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "News",
+      "date": "2026-12-09T17:04:49.000Z",
+      "image": null,
+      "title": {
+        "en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "th": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+      },
+      "summary": {
+        "en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "th": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
       }
     },
     {
@@ -747,6 +900,23 @@
       "summary": {
         "en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
         "th": "การวิจัยใหม่ประมาณการพลังงาน น้ำ และการปล่อยก๊าซเรือนกระจกที่ใช้ในการตอบคำถาม ChatGPT และ Codex สำรวจข้อค้นพบ วิธีการ และข้อจำกัด"
+      }
+    },
+    {
+      "id": "huggingface__recall-eval",
+      "slug": "recall-eval",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "category": "News",
+      "date": "2026-12-09T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "th": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+      },
+      "summary": {
+        "en": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "th": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
       }
     },
     {
@@ -852,6 +1022,23 @@
       }
     },
     {
+      "id": "huggingface__ssh-post-quantum",
+      "slug": "ssh-post-quantum",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "category": "News",
+      "date": "2026-12-08T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Post-quantum SSH on the Hub",
+        "th": "Post-quantum SSH on the Hub"
+      },
+      "summary": {
+        "en": "Post-quantum SSH on the Hub",
+        "th": "Post-quantum SSH on the Hub"
+      }
+    },
+    {
       "id": "google-ai__kaggle-ai-evaluation-intensive-course-january-2027",
       "slug": "kaggle-ai-evaluation-intensive-course-january-2027",
       "source": "google-ai",
@@ -866,6 +1053,23 @@
       "summary": {
         "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and regi",
         "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and regi"
+      }
+    },
+    {
+      "id": "huggingface__harness-adapters-for-all",
+      "slug": "harness-adapters-for-all",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "category": "News",
+      "date": "2026-12-07T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Harness Adapters for All, Now!",
+        "th": "Harness Adapters for All, Now!"
+      },
+      "summary": {
+        "en": "Harness Adapters for All, Now!",
+        "th": "Harness Adapters for All, Now!"
       }
     },
     {
@@ -903,6 +1107,23 @@
       }
     },
     {
+      "id": "huggingface__ash-a-compact-robot-model",
+      "slug": "ash-a-compact-robot-model",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "category": "News",
+      "date": "2026-12-04T15:30:06.000Z",
+      "image": null,
+      "title": {
+        "en": "Ash: a leading Physical AI model built for the edge",
+        "th": "Ash: a leading Physical AI model built for the edge"
+      },
+      "summary": {
+        "en": "Ash: a leading Physical AI model built for the edge",
+        "th": "Ash: a leading Physical AI model built for the edge"
+      }
+    },
+    {
       "id": "openai__sierra-internal-ai-codex",
       "slug": "sierra-internal-ai-codex",
       "source": "openai",
@@ -917,6 +1138,23 @@
       "summary": {
         "en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
         "th": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      }
+    },
+    {
+      "id": "huggingface__qwen4",
+      "slug": "qwen4",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "News",
+      "date": "2026-12-04T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "th": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      },
+      "summary": {
+        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "th": "Welcome Qwen 4: Cutting-edge intelligence on-device"
       }
     },
     {
@@ -1056,6 +1294,23 @@
       }
     },
     {
+      "id": "huggingface__eva-bench-goes-multilingual",
+      "slug": "eva-bench-goes-multilingual",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "category": "News",
+      "date": "2026-12-02T15:06:47.000Z",
+      "image": null,
+      "title": {
+        "en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "th": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+      },
+      "summary": {
+        "en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "th": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+      }
+    },
+    {
       "id": "openai__joint-statement-post-quantum-cryptography",
       "slug": "joint-statement-post-quantum-cryptography",
       "source": "openai",
@@ -1141,6 +1396,23 @@
       }
     },
     {
+      "id": "huggingface__voice-code-bench",
+      "slug": "voice-code-bench",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "category": "News",
+      "date": "2026-12-02T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Voice Code Bench joins the Open ASR Leaderboard",
+        "th": "Voice Code Bench joins the Open ASR Leaderboard"
+      },
+      "summary": {
+        "en": "Voice Code Bench joins the Open ASR Leaderboard",
+        "th": "Voice Code Bench joins the Open ASR Leaderboard"
+      }
+    },
+    {
       "id": "deepmind__cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "slug": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "source": "deepmind",
@@ -1192,6 +1464,23 @@
       }
     },
     {
+      "id": "huggingface__state-of-os-hf-fall-2026",
+      "slug": "state-of-os-hf-fall-2026",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "category": "News",
+      "date": "2026-11-30T22:15:02.000Z",
+      "image": null,
+      "title": {
+        "en": "State of Open Source on Hugging Face: Fall 2026",
+        "th": "State of Open Source on Hugging Face: Fall 2026"
+      },
+      "summary": {
+        "en": "State of Open Source on Hugging Face: Fall 2026",
+        "th": "State of Open Source on Hugging Face: Fall 2026"
+      }
+    },
+    {
       "id": "google-ai__google-antigravity-varun-mohan",
       "slug": "google-antigravity-varun-mohan",
       "source": "google-ai",
@@ -1209,6 +1498,23 @@
       }
     },
     {
+      "id": "huggingface__granite-docling-v2-compact-vision-language-models",
+      "slug": "granite-docling-v2-compact-vision-language-models",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "category": "News",
+      "date": "2026-11-30T15:10:01.000Z",
+      "image": null,
+      "title": {
+        "en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "th": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+      },
+      "summary": {
+        "en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "th": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+      }
+    },
+    {
       "id": "google-ai__search-services-history-controls",
       "slug": "search-services-history-controls",
       "source": "google-ai",
@@ -1223,6 +1529,23 @@
       "summary": {
         "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping ",
         "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping"
+      }
+    },
+    {
+      "id": "huggingface__edge-ai-in-wonderland",
+      "slug": "edge-ai-in-wonderland",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "category": "News",
+      "date": "2026-11-30T11:16:32.000Z",
+      "image": null,
+      "title": {
+        "en": "Edge AI in wonderland",
+        "th": "Edge AI in wonderland"
+      },
+      "summary": {
+        "en": "Edge AI in wonderland",
+        "th": "Edge AI in wonderland"
       }
     },
     {
@@ -1274,6 +1597,91 @@
       "summary": {
         "en": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
         "th": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+      }
+    },
+    {
+      "id": "huggingface__agent-evals-on-the-hub",
+      "slug": "agent-evals-on-the-hub",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "category": "News",
+      "date": "2026-11-28T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Evaluating agents entirely on the Hub",
+        "th": "Evaluating agents entirely on the Hub"
+      },
+      "summary": {
+        "en": "Evaluating agents entirely on the Hub",
+        "th": "Evaluating agents entirely on the Hub"
+      }
+    },
+    {
+      "id": "huggingface__video-trainium3",
+      "slug": "video-trainium3",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "category": "News",
+      "date": "2026-11-27T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "th": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+      },
+      "summary": {
+        "en": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "th": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+      }
+    },
+    {
+      "id": "huggingface__llamacpp-amd-bench",
+      "slug": "llamacpp-amd-bench",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "category": "News",
+      "date": "2026-11-26T11:37:17.000Z",
+      "image": null,
+      "title": {
+        "en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "th": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
+      },
+      "summary": {
+        "en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "th": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
+      }
+    },
+    {
+      "id": "huggingface__training-swarms",
+      "slug": "training-swarms",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "category": "News",
+      "date": "2026-11-26T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "th": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
+      },
+      "summary": {
+        "en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "th": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
+      }
+    },
+    {
+      "id": "huggingface__inkling-2-mini-inference-hillclimb",
+      "slug": "inkling-2-mini-inference-hillclimb",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "category": "News",
+      "date": "2026-11-25T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+        "th": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
+      },
+      "summary": {
+        "en": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+        "th": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
       }
     },
     {
@@ -1345,20 +1753,20 @@
       }
     },
     {
-      "id": "openai__ifood",
-      "slug": "ifood",
+      "id": "openai__clay-plugins-openai",
+      "slug": "clay-plugins-openai",
       "source": "openai",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "category": "News",
       "date": "2026-11-24T00:00:00.000Z",
       "image": null,
       "title": {
-        "en": "How iFood scales coding agents across 15,000 repositories",
-        "th": "How iFood scales coding agents across 15,000 repositories"
+        "en": "Clay helps sales teams win with Codex and ChatGPT",
+        "th": "Clay helps sales teams win with Codex and ChatGPT"
       },
       "summary": {
-        "en": "How iFood scales coding agents across 15,000 repositories",
-        "th": "How iFood scales coding agents across 15,000 repositories"
+        "en": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+        "th": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
       }
     },
     {
@@ -1379,20 +1787,20 @@
       }
     },
     {
-      "id": "openai__clay-plugins-openai",
-      "slug": "clay-plugins-openai",
+      "id": "openai__ifood",
+      "slug": "ifood",
       "source": "openai",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "category": "News",
       "date": "2026-11-24T00:00:00.000Z",
       "image": null,
       "title": {
-        "en": "Clay helps sales teams win with Codex and ChatGPT",
-        "th": "Clay helps sales teams win with Codex and ChatGPT"
+        "en": "How iFood scales coding agents across 15,000 repositories",
+        "th": "How iFood scales coding agents across 15,000 repositories"
       },
       "summary": {
-        "en": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-        "th": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+        "en": "How iFood scales coding agents across 15,000 repositories",
+        "th": "How iFood scales coding agents across 15,000 repositories"
       }
     },
     {
@@ -1481,6 +1889,23 @@
       }
     },
     {
+      "id": "huggingface__agentic-evals",
+      "slug": "agentic-evals",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "category": "News",
+      "date": "2026-11-23T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "How to build and maintain an agentic evaluation",
+        "th": "How to build and maintain an agentic evaluation"
+      },
+      "summary": {
+        "en": "How to build and maintain an agentic evaluation",
+        "th": "How to build and maintain an agentic evaluation"
+      }
+    },
+    {
       "id": "openai__perplexity-and-intelligence",
       "slug": "perplexity-and-intelligence",
       "source": "openai",
@@ -1546,6 +1971,40 @@
       "summary": {
         "en": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
         "th": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
+      }
+    },
+    {
+      "id": "huggingface__inkling2mini",
+      "slug": "inkling2mini",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "category": "News",
+      "date": "2026-11-20T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+        "th": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup"
+      },
+      "summary": {
+        "en": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+        "th": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup"
+      }
+    },
+    {
+      "id": "huggingface__harness-adapters-at-scale",
+      "slug": "harness-adapters-at-scale",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "category": "News",
+      "date": "2026-11-20T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+        "th": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost"
+      },
+      "summary": {
+        "en": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+        "th": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost"
       }
     },
     {
@@ -1634,6 +2093,40 @@
       }
     },
     {
+      "id": "huggingface__daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "slug": "daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "category": "News",
+      "date": "2026-11-18T19:54:56.000Z",
+      "image": null,
+      "title": {
+        "en": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+        "th": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency"
+      },
+      "summary": {
+        "en": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+        "th": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency"
+      }
+    },
+    {
+      "id": "huggingface__predicting-fine-tuning-time",
+      "slug": "predicting-fine-tuning-time",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+      "category": "News",
+      "date": "2026-11-18T18:53:43.000Z",
+      "image": null,
+      "title": {
+        "en": "Why your fine-tuning job takes longer than the FLOPs say",
+        "th": "Why your fine-tuning job takes longer than the FLOPs say"
+      },
+      "summary": {
+        "en": "Why your fine-tuning job takes longer than the FLOPs say",
+        "th": "Why your fine-tuning job takes longer than the FLOPs say"
+      }
+    },
+    {
       "id": "deepmind__genie-4-is-now-available",
       "slug": "genie-4-is-now-available",
       "source": "deepmind",
@@ -1668,6 +2161,40 @@
       }
     },
     {
+      "id": "huggingface__moe-expert-streaming",
+      "slug": "moe-expert-streaming",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/moe-expert-streaming",
+      "category": "News",
+      "date": "2026-11-18T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+        "th": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers"
+      },
+      "summary": {
+        "en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+        "th": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers"
+      }
+    },
+    {
+      "id": "huggingface__rumble-2-flash",
+      "slug": "rumble-2-flash",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/rumble-2-flash",
+      "category": "News",
+      "date": "2026-11-18T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+        "th": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages"
+      },
+      "summary": {
+        "en": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+        "th": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages"
+      }
+    },
+    {
       "id": "google-ai__tasks-in-gemini-free-new-features",
       "slug": "tasks-in-gemini-free-new-features",
       "source": "google-ai",
@@ -1682,6 +2209,40 @@
       "summary": {
         "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp\">Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and ",
         "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp\">Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and"
+      }
+    },
+    {
+      "id": "huggingface__openrouter",
+      "slug": "openrouter",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/openrouter",
+      "category": "News",
+      "date": "2026-11-16T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+        "th": "Hugging Face and OpenRouter join forces to make open-weight models easy to run"
+      },
+      "summary": {
+        "en": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+        "th": "Hugging Face and OpenRouter join forces to make open-weight models easy to run"
+      }
+    },
+    {
+      "id": "huggingface__llmon-an-llm-native-markup-language-now-in-granite",
+      "slug": "llmon-an-llm-native-markup-language-now-in-granite",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "category": "News",
+      "date": "2026-11-12T19:07:35.000Z",
+      "image": null,
+      "title": {
+        "en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+        "th": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B"
+      },
+      "summary": {
+        "en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+        "th": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B"
       }
     },
     {
@@ -1702,6 +2263,23 @@
       }
     },
     {
+      "id": "huggingface__3d-lora-finetuning",
+      "slug": "3d-lora-finetuning",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "category": "News",
+      "date": "2026-11-12T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+        "th": "The Definitive Fine-Tuning Guide for 3D Generation Models"
+      },
+      "summary": {
+        "en": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+        "th": "The Definitive Fine-Tuning Guide for 3D Generation Models"
+      }
+    },
+    {
       "id": "deepmind__alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
       "slug": "alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
       "source": "deepmind",
@@ -1716,6 +2294,40 @@
       "summary": {
         "en": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
         "th": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
+      }
+    },
+    {
+      "id": "huggingface__botpsy",
+      "slug": "botpsy",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/qvac/botpsy",
+      "category": "News",
+      "date": "2026-11-11T05:01:16.000Z",
+      "image": null,
+      "title": {
+        "en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+        "th": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model"
+      },
+      "summary": {
+        "en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+        "th": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model"
+      }
+    },
+    {
+      "id": "huggingface__token-pooling",
+      "slug": "token-pooling",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/token-pooling",
+      "category": "News",
+      "date": "2026-11-11T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+        "th": "Token Pooling-Aware Training for Multi-Vector Embedding Models"
+      },
+      "summary": {
+        "en": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+        "th": "Token Pooling-Aware Training for Multi-Vector Embedding Models"
       }
     },
     {
@@ -1770,6 +2382,40 @@
       }
     },
     {
+      "id": "huggingface__hub-gcp-marketplace",
+      "slug": "hub-gcp-marketplace",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "category": "News",
+      "date": "2026-11-10T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Pay for Hugging Face Hub with your Google Cloud Account",
+        "th": "Pay for Hugging Face Hub with your Google Cloud Account"
+      },
+      "summary": {
+        "en": "Pay for Hugging Face Hub with your Google Cloud Account",
+        "th": "Pay for Hugging Face Hub with your Google Cloud Account"
+      }
+    },
+    {
+      "id": "huggingface__decision",
+      "slug": "decision",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/decision",
+      "category": "News",
+      "date": "2026-11-10T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Decision Models in Hugging Face",
+        "th": "Decision Models in Hugging Face"
+      },
+      "summary": {
+        "en": "Decision Models in Hugging Face",
+        "th": "Decision Models in Hugging Face"
+      }
+    },
+    {
       "id": "deepmind__gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
       "slug": "gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
       "source": "deepmind",
@@ -1784,6 +2430,40 @@
       "summary": {
         "en": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
         "th": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
+      }
+    },
+    {
+      "id": "huggingface__higher-order-pruning-experts",
+      "slug": "higher-order-pruning-experts",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "category": "News",
+      "date": "2026-11-09T12:34:29.000Z",
+      "image": null,
+      "title": {
+        "en": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+        "th": "Your Experts Have Partners. There's HOPE for Keeping Them Together"
+      },
+      "summary": {
+        "en": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+        "th": "Your Experts Have Partners. There's HOPE for Keeping Them Together"
+      }
+    },
+    {
+      "id": "huggingface__open-asr-leaderboard-liva",
+      "slug": "open-asr-leaderboard-liva",
+      "source": "huggingface",
+      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+      "category": "News",
+      "date": "2026-11-06T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+        "th": "Egyptian and Nigerian English join the Open ASR Leaderboard"
+      },
+      "summary": {
+        "en": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+        "th": "Egyptian and Nigerian English join the Open ASR Leaderboard"
       }
     },
     {

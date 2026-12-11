@@ -1,0 +1,757 @@
+{
+  "id": "huggingface__ssh-post-quantum",
+  "slug": "ssh-post-quantum",
+  "source": "huggingface",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "category": "News",
+  "date": "2026-12-08T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "Post-quantum SSH on the Hub",
+    "th": "Post-quantum SSH on the Hub"
+  },
+  "summary": {
+    "en": "Post-quantum SSH on the Hub",
+    "th": "Post-quantum SSH on the Hub"
+  },
+  "body": [
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/644bf6ef778ecbfb977e8e84/x2zFOkSIhDHf0LEZ1wzbU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/5f0c746619cb630495b814fd/wRUhB9XHntLBVYKdhKDJN.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/gpJEKECArWSGxOcZXnK08.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/67289c93ff90038d9a6e5675/klana6SP95tj8-VwXnIYC.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/620b7c408f5871b8a1a168a7/49M2lucv3I24rOMJFnhVd.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/gY6UEK3sv2h1aO78Ld7RU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "+47",
+        "th": "+47"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/61a5dcedf14aa6d7c74925f7/ZbVN8MsvjWwanqOwUdIeC.png",
+      "alt": "Adrien's avatar"
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Who is affected",
+        "th": "Who is affected"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What changes",
+        "th": "What changes"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What you need to do On your machine In CI and automation If you still use a DSA key",
+        "th": "What you need to do On your machine In CI and automation If you still use a DSA key"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "On your machine",
+        "th": "On your machine"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "In CI and automation",
+        "th": "In CI and automation"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "If you still use a DSA key",
+        "th": "If you still use a DSA key"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "New host key fingerprints known_hosts lines",
+        "th": "New host key fingerprints known_hosts lines"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "known_hosts lines",
+        "th": "known_hosts lines"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Why post-quantum SSH, and why now",
+        "th": "Why post-quantum SSH, and why now"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Check your key exchange",
+        "th": "Check your key exchange"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Try a post-quantum key",
+        "th": "Try a post-quantum key"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "FAQ",
+        "th": "FAQ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "For our community",
+        "th": "For our community"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Edit (December 9, 2026): with OpenSSH older than 10.6, do not add the ssh-mldsa44-ed25519 lines to your known_hosts file: ssh-keygen -R and ssh-keygen -H then refuse the whole file, for every host. We updated the commands below to skip these lines on older clients. If you already added them, remove them from your known_hosts file. Thanks to the reader who reported it!",
+        "th": "Edit (December 9, 2026): with OpenSSH older than 10.6, do not add the ssh-mldsa44-ed25519 lines to your known_hosts file: ssh-keygen -R and ssh-keygen -H then refuse the whole file, for every host. We updated the commands below to skip these lines on older clients. If you already added them, remove them from your known_hosts file. Thanks to the reader who reported it!"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account.",
+        "th": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Who is affected",
+        "th": "Who is affected"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You are affected if you connect to the Hub over SSH, on your machine or in CI:",
+        "th": "You are affected if you connect to the Hub over SSH, on your machine or in CI:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "with Git: run git remote -v in your repository. If the remote starts with git@hf.co:, read on. If it starts with https://huggingface.co/, nothing changes for you;",
+        "th": "with Git: run git remote -v in your repository. If the remote starts with git@hf.co:, read on. If it starts with https://huggingface.co/, nothing changes for you;"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "to a Space or a Job, with ssh or with hf spaces ssh and hf jobs ssh.",
+        "th": "to a Space or a Job, with ssh or with hf spaces ssh and hf jobs ssh."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Tokens and HTTPS access are not affected.",
+        "th": "Tokens and HTTPS access are not affected."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What changes",
+        "th": "What changes"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On December 9, 2026 at 09:00 UTC:",
+        "th": "On December 9, 2026 at 09:00 UTC:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "the host keys of hf.co, ssh.hf.space and ssh.hf.jobs change;",
+        "th": "the host keys of hf.co, ssh.hf.space and ssh.hf.jobs change;"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "hf.co, ssh.hf.space and ssh.hf.jobs refuse RSA signatures with SHA-1 (ssh-rsa).",
+        "th": "hf.co, ssh.hf.space and ssh.hf.jobs refuse RSA signatures with SHA-1 (ssh-rsa)."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected.",
+        "th": "RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On all three endpoints:",
+        "th": "On all three endpoints:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The servers offer the hybrid post-quantum key exchange mlkem768x25519-sha256. This is live since December 3, 2026.",
+        "th": "The servers offer the hybrid post-quantum key exchange mlkem768x25519-sha256. This is live since December 3, 2026."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Since December 7, 2026, you can add ssh-mldsa44-ed25519 keys in your SSH key settings.",
+        "th": "Since December 7, 2026, you can add ssh-mldsa44-ed25519 keys in your SSH key settings."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "DSA (ssh-dss) keys are no longer accepted.",
+        "th": "DSA (ssh-dss) keys are no longer accepted."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Your Ed25519, ECDSA and RSA keys keep working.",
+        "th": "Your Ed25519, ECDSA and RSA keys keep working."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What you need to do",
+        "th": "What you need to do"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "On your machine",
+        "th": "On your machine"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with:",
+        "th": "After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Install the official keys first, then connect with strict checking:",
+        "th": "Install the official keys first, then connect with strict checking:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you use another known_hosts file, add -f <file> to ssh-keygen -R. If you connect through an alias in ~/.ssh/config, or on a custom port, use the name that is in your known_hosts file.",
+        "th": "If you use another known_hosts file, add -f <file> to ssh-keygen -R. If you connect through an alias in ~/.ssh/config, or on a custom port, use the name that is in your known_hosts file."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you prefer to accept the key when SSH asks, compare the key type and the full SHA256 fingerprint with the list below. If anything does not match, stop, and contact us at security@huggingface.co.",
+        "th": "If you prefer to accept the key when SSH asks, compare the key type and the full SHA256 fingerprint with the list below. If anything does not match, stop, and contact us at security@huggingface.co."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "In CI and automation",
+        "th": "In CI and automation"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you pin our host keys in CI, in a Docker image or in a deploy script:",
+        "th": "If you pin our host keys in CI, in a Docker image or in a deploy script:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Before the rotation, add the new known_hosts lines next to the old ones. SSH accepts a key if it matches any line, so your jobs keep working through the cutover.",
+        "th": "Before the rotation, add the new known_hosts lines next to the old ones. SSH accepts a key if it matches any line, so your jobs keep working through the cutover."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "After the rotation, remove the old lines. Note that ssh-keygen -R <host> removes all the lines of that host, the new ones too: edit the file, or run it and add the new lines again.",
+        "th": "After the rotation, remove the old lines. Note that ssh-keygen -R <host> removes all the lines of that host, the new ones too: edit the file, or run it and add the new lines again."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "During the cutover, which takes a few minutes, a connection can still reach a server with the old keys. With both sets in your file, it works either way.",
+        "th": "During the cutover, which takes a few minutes, a connection can still reach a server with the old keys. With both sets in your file, it works either way."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. If your CI image runs OpenSSH older than 10.6 (for example Ubuntu 24.04 or Debian 12), leave out the ssh-mldsa44-ed25519 lines, as explained below. Do not use ssh-keyscan to fill it: its output is not authenticated.",
+        "th": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. If your CI image runs OpenSSH older than 10.6 (for example Ubuntu 24.04 or Debian 12), leave out the ssh-mldsa44-ed25519 lines, as explained below. Do not use ssh-keyscan to fill it: its output is not authenticated."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our servers do not support OpenSSH's UpdateHostKeys extension, so clients do not pick up the new keys on their own.",
+        "th": "Our servers do not support OpenSSH's UpdateHostKeys extension, so clients do not pick up the new keys on their own."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "If you still use a DSA key",
+        "th": "If you still use a DSA key"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Replace it with an Ed25519 key (ssh-keygen -t ed25519) and add it to your account.",
+        "th": "Replace it with an Ed25519 key (ssh-keygen -t ed25519) and add it to your account."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "New host key fingerprints",
+        "th": "New host key fingerprints"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "From December 9, 2026 at 09:00 UTC, our servers will present these keys.",
+        "th": "From December 9, 2026 at 09:00 UTC, our servers will present these keys."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "hf.co:",
+        "th": "hf.co:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ssh.hf.space:",
+        "th": "ssh.hf.space:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ssh.hf.jobs:",
+        "th": "ssh.hf.jobs:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Until then, they present the current keys:",
+        "th": "Until then, they present the current keys:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To check the fingerprints of the entries in your known_hosts file:",
+        "th": "To check the fingerprints of the entries in your known_hosts file:"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "known_hosts lines",
+        "th": "known_hosts lines"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm.",
+        "th": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Add the ssh-mldsa44-ed25519 lines only if your client supports them: ssh -Q key | grep -x ssh-mldsa44-ed25519 prints the type with OpenSSH 10.6 or later. Older clients can still connect with these lines in the file, but ssh-keygen -R and ssh-keygen -H then refuse the whole file and leave it unchanged, for every host. If this already happened, remove the ssh-mldsa44-ed25519 lines from your known_hosts file.",
+        "th": "Add the ssh-mldsa44-ed25519 lines only if your client supports them: ssh -Q key | grep -x ssh-mldsa44-ed25519 prints the type with OpenSSH 10.6 or later. Older clients can still connect with these lines in the file, but ssh-keygen -R and ssh-keygen -H then refuse the whole file and leave it unchanged, for every host. If this already happened, remove the ssh-mldsa44-ed25519 lines from your known_hosts file."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Why post-quantum SSH, and why now",
+        "th": "Why post-quantum SSH, and why now"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Until recently, the case for post-quantum cryptography (also called post-AI cryptography by some) was about the future: a large enough quantum computer could one day break the elliptic curves SSH relies on, and traffic recorded today could be decrypted then (\"store now, decrypt later\"). Most estimates put such a computer in the 2030s.",
+        "th": "Until recently, the case for post-quantum cryptography (also called post-AI cryptography by some) was about the future: a large enough quantum computer could one day break the elliptic curves SSH relies on, and traffic recorded today could be decrypted then (\"store now, decrypt later\"). Most estimates put such a computer in the 2030s."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "That timeline is no longer the only reason to move. On December 5, Anthropic and OpenAI announced that their researchers had found weaknesses in some of the cryptography the internet uses today, and that NIST's post-quantum standards \"rely on different math principles that do not share the same weaknesses.\" Both companies are bringing their own migrations forward to the first half of 2027.",
+        "th": "That timeline is no longer the only reason to move. On December 5, Anthropic and OpenAI announced that their researchers had found weaknesses in some of the cryptography the internet uses today, and that NIST's post-quantum standards \"rely on different math principles that do not share the same weaknesses.\" Both companies are bringing their own migrations forward to the first half of 2027."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For SSH, this means two things:",
+        "th": "For SSH, this means two things:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The key exchange protects your traffic. mlkem768x25519-sha256 combines ML-KEM-768 (NIST FIPS 203) with X25519. The connection stays secure as long as either one holds, so it is never weaker than what you use today. It is the default since OpenSSH 10.0, and OpenSSH 10.1 and later warn you when a connection does not use it.",
+        "th": "The key exchange protects your traffic. mlkem768x25519-sha256 combines ML-KEM-768 (NIST FIPS 203) with X25519. The connection stays secure as long as either one holds, so it is never weaker than what you use today. It is the default since OpenSSH 10.0, and OpenSSH 10.1 and later warn you when a connection does not use it."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Signatures prove who is on each end. ssh-mldsa44-ed25519 combines ML-DSA-44 (NIST FIPS 204) with Ed25519, and a signature is valid only if both parts verify. OpenSSH supports it from 10.6.",
+        "th": "Signatures prove who is on each end. ssh-mldsa44-ed25519 combines ML-DSA-44 (NIST FIPS 204) with Ed25519, and a signature is valid only if both parts verify. OpenSSH supports it from 10.6."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We are rotating all the host keys of hf.co, ssh.hf.space and ssh.hf.jobs at once, post-quantum keys included, so that you update your known_hosts only once.",
+        "th": "We are rotating all the host keys of hf.co, ssh.hf.space and ssh.hf.jobs at once, post-quantum keys included, so that you update your known_hosts only once."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Check your key exchange",
+        "th": "Check your key exchange"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You should see kex: algorithm: mlkem768x25519-sha256. The -S none option forces a new connection, in case you reuse one with ControlMaster.",
+        "th": "You should see kex: algorithm: mlkem768x25519-sha256. The -S none option forces a new connection, in case you reuse one with ControlMaster."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Try a post-quantum key",
+        "th": "Try a post-quantum key"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You need OpenSSH 10.6 or later (check with ssh -V). Generate a key:",
+        "th": "You need OpenSSH 10.6 or later (check with ssh -V). Generate a key:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Add the content of ~/.ssh/id_mldsa44_ed25519.pub in your SSH key settings. Then test it, with only this key:",
+        "th": "Add the content of ~/.ssh/id_mldsa44_ed25519.pub in your SSH key settings. Then test it, with only this key:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Check that the output contains a Server accepts key: line with the path of this key, and that the greeting shows your username. The same key also works for ssh.hf.space and ssh.hf.jobs.",
+        "th": "Check that the output contains a Server accepts key: line with the path of this key, and that the greeting shows your username. The same key also works for ssh.hf.space and ssh.hf.jobs."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "FAQ",
+        "th": "FAQ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Do I need to generate a new SSH key? No. The rotation only concerns the keys of our server. You need a new key only if you still use DSA.",
+        "th": "Do I need to generate a new SSH key? No. The rotation only concerns the keys of our server. You need a new key only if you still use DSA."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Do I have to use a post-quantum key? No, it is optional. Your traffic is protected against recorded-traffic attacks as soon as your client negotiates the post-quantum key exchange, whatever key type you use.",
+        "th": "Do I have to use a post-quantum key? No, it is optional. Your traffic is protected against recorded-traffic attacks as soon as your client negotiates the post-quantum key exchange, whatever key type you use."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "I see \"REMOTE HOST IDENTIFICATION HAS CHANGED\". Is it an attack? Before December 9 at 09:00 UTC, treat it as one: do not connect. After that, install the new keys as shown above. If a fingerprint does not match, contact security@huggingface.co.",
+        "th": "I see \"REMOTE HOST IDENTIFICATION HAS CHANGED\". Is it an attack? Before December 9 at 09:00 UTC, treat it as one: do not connect. After that, install the new keys as shown above. If a fingerprint does not match, contact security@huggingface.co."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Does this affect HTTPS or tokens? No. Only SSH is affected.",
+        "th": "Does this affect HTTPS or tokens? No. Only SSH is affected."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "For our community",
+        "th": "For our community"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you see a fingerprint that does not match this post, contact us at security@huggingface.co. For setup questions, open a thread on the forum. Thanks for helping us keep the Hub secure!",
+        "th": "If you see a fingerprint that does not match this post, contact us at security@huggingface.co. For setup questions, open a thread on the forum. Thanks for helping us keep the Hub secure!"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Community",
+        "th": "Community"
+      }
+    },
+    {
+      "type": "img",
+      "src": "/avatars/8d96745a14d62fb3ad55086396dcd68c.svg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/663da3fe85a3bbab354ecbbe/fu5t1ccx82MOJ1coIqPB6.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On the OpenSSH 10.2p1 (Ubuntu) build we tested, ssh -Q key | grep -Fx ssh-mldsa44-ed25519 printed nothing. With the current hf.co pin and the eight lines from this post in one file, ssh accepted the current Ed25519 pin, while ssh-keygen -R and ssh-keygen -H refused to edit the file. Here is the -R result.",
+        "th": "On the OpenSSH 10.2p1 (Ubuntu) build we tested, ssh -Q key | grep -Fx ssh-mldsa44-ed25519 printed nothing. With the current hf.co pin and the eight lines from this post in one file, ssh accepted the current Ed25519 pin, while ssh-keygen -R and ssh-keygen -H refused to edit the file. Here is the -R result."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It exits 1 and the file is unchanged, even though it lists the lines it found. Two consequences:",
+        "th": "It exits 1 and the file is unchanged, even though it lists the lines it found. Two consequences:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "In CI, if you choose the post's ssh-keygen -R followed by re-adding the new pins, the removal command exits 1 and leaves all pins in the file. Editing out the old pins directly remains an option.",
+        "th": "In CI, if you choose the post's ssh-keygen -R followed by re-adding the new pins, the removal command exits 1 and leaves all pins in the file. Editing out the old pins directly remains an option."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "On a workstation, once these lines are in ~/.ssh/known_hosts, ssh-keygen -R fails for any host you remove from that file, not only hf.co. This also affects any ssh-keygen -R command your SSH client suggests for that file after a host key change.",
+        "th": "On a workstation, once these lines are in ~/.ssh/known_hosts, ssh-keygen -R fails for any host you remove from that file, not only hf.co. This also affects any ssh-keygen -R command your SSH client suggests for that file after a host key change."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If your client does not support ssh-mldsa44-ed25519, leave those lines out when you add the keys. In the post's step, replace cat >> ~/.ssh/known_hosts <<'EOF' with:",
+        "th": "If your client does not support ssh-mldsa44-ed25519, leave those lines out when you add the keys. In the post's step, replace cat >> ~/.ssh/known_hosts <<'EOF' with:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The rest of the step stays the same.",
+        "th": "The rest of the step stays the same."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If those three lines are already in your file, delete just those lines with an editor and keep the other pins. Once we removed those lines from our test file, ssh-keygen -R could edit it again.",
+        "th": "If those three lines are already in your file, delete just those lines with an editor and keep the other pins. Once we removed those lines from our test file, ssh-keygen -R could edit it again."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We ran this on OpenSSH 10.2p1 (Ubuntu) only. The same refusal logic is in the OpenSSH 9.2 and 9.6 source, but we did not run those versions.",
+        "th": "We ran this on OpenSSH 10.2p1 (Ubuntu) only. The same refusal logic is in the OpenSSH 9.2 and 9.6 source, but we did not run those versions."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/61a5dcedf14aa6d7c74925f7/ZbVN8MsvjWwanqOwUdIeC.png",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Thanks @CyberNativeAI I've fix the snippets",
+        "th": "Thanks @CyberNativeAI I've fix the snippets"
+      }
+    },
+    {
+      "type": "img",
+      "src": "/avatars/32e0f9195bc43d043143b4226cb75f22.svg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For those of us managing a mix of OpenSSH versions, I’m glad existing RSA-4096 deploy keys still work with SHA-2 signatures. That lets us roll out hybrid post-quantum key exchange on newer clients without having to replace every deploy key at the same time.",
+        "th": "For those of us managing a mix of OpenSSH versions, I’m glad existing RSA-4096 deploy keys still work with SHA-2 signatures. That lets us roll out hybrid post-quantum key exchange on newer clients without having to replace every deploy key at the same time."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "· Sign up or log in to comment",
+        "th": "· Sign up or log in to comment"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/644bf6ef778ecbfb977e8e84/x2zFOkSIhDHf0LEZ1wzbU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/5f0c746619cb630495b814fd/wRUhB9XHntLBVYKdhKDJN.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/gpJEKECArWSGxOcZXnK08.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/67289c93ff90038d9a6e5675/klana6SP95tj8-VwXnIYC.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/620b7c408f5871b8a1a168a7/49M2lucv3I24rOMJFnhVd.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/gY6UEK3sv2h1aO78Ld7RU.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/6ae03d74de80686ff7620c62/1UBlAlfDsDbvgkRKqohXX.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/cdOoRuyELBSgOXU8yxnjk.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/6317233cc92fd6fee317e030/cJHSvvimr1kqgQfHOjO5n.png",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/1627505688463-60107b385ac3e86b3ea4fc34.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/692d46a01dcd4562191b1346/ikn3Bl4qKxoG4pB62vRuy.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/67e199e97f6b4386bad07cc7/fxCC9xs9m8_Qw2IHl1y2j.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "+41",
+        "th": "+41"
+      }
+    }
+  ]
+}

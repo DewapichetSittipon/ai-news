@@ -1,0 +1,314 @@
+{
+  "id": "openai__is-insurance-the-answer",
+  "slug": "is-insurance-the-answer",
+  "source": "openai",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "category": "Intelligence Age",
+  "date": "2026-12-14T18:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "Is insurance the answer?",
+    "th": "ประกันคือคำตอบ?"
+  },
+  "summary": {
+    "en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "th": "Dean Ball สำรวจวิธีที่บริษัทประกันภัยสามารถใช้การประเมินอิสระเพื่อกำหนดความเสี่ยงในการสูญเสียการควบคุมตัวแทน AI ชายแดนภายในห้องปฏิบัติการวิจัย"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 14, 2026",
+        "th": "14 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By Dean Ball",
+        "th": "โดย ดีน บอล"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Introduction",
+        "th": "Introduction"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The Discipline of Prices",
+        "th": "วินัยของราคา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Insuring Against Loss of Control",
+        "th": "ประกันการสูญเสียการควบคุม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Underwriting a Frontier Lab",
+        "th": "การจัดจำหน่าย Frontier Lab"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Pacing the Frontier",
+        "th": "ก้าวข้ามพรมแดน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The Limits of Insurance",
+        "th": "ข้อจำกัดของการประกันภัย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Author’s note: This post reflects the author’s own views, and not necessarily the views of OpenAI or any of its other employees.",
+        "th": "หมายเหตุของผู้เขียน: โพสต์นี้สะท้อนถึงมุมมองของผู้เขียนเอง และไม่จำเป็นต้องเป็นมุมมองของ OpenAI หรือพนักงานคนอื่น ๆ"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Introduction",
+        "th": "Introduction"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Over the past year, as the stakes of frontier AI development have risen, the concept of independent third-party technical assessment has gone from a relatively fringe idea to something many in the field agree should be a bedrock of frontier AI governance. But as this idea has increased in prominence, so too have the unanswered questions about this regulatory framework. How will we ensure independent assessors are truly independent of both industry influence and undue political pressure? What is the best way to foster trust among policymakers and the broader public in the ecosystem of third-party assessment bodies? Do these organizations have a role to play in the pacing of frontier AI development, and if so, what role exactly?",
+        "th": "ในปีที่ผ่านมา ขณะที่ความเสี่ยงในการพัฒนา AI ระดับแนวหน้าเพิ่มสูงขึ้น แนวคิดของการประเมินทางเทคนิคโดยบุคคลที่สามที่เป็นอิสระได้เปลี่ยนจากแนวคิดที่ค่อนข้างล้ำสมัยไปสู่สิ่งที่หลายคนในสาขานี้เห็นพ้องกันว่าควรเป็นรากฐานของการกำกับดูแลด้าน AI ระดับแนวหน้า แต่เนื่องจากแนวคิดนี้มีความโดดเด่นเพิ่มมากขึ้น คำถามที่ยังไม่มีคำตอบเกี่ยวกับกรอบการกำกับดูแลนี้ก็เช่นกัน เราจะแน่ใจได้อย่างไรว่าผู้ประเมินอิสระเป็นอิสระจากอิทธิพลของอุตสาหกรรมและแรงกดดันทางการเมืองที่ไม่เหมาะสมอย่างแท้จริง อะไรคือวิธีที่ดีที่สุดในการส่งเสริมความไว้วางใจระหว่างผู้กำหนดนโยบายและสาธารณชนในวงกว้างในระบบนิเวศของหน่วยงานประเมินบุคคลที่สาม องค์กรเหล่านี้มีบทบาทในการขับเคลื่อนการพัฒนา AI ระดับแนวหน้าหรือไม่ และหากเป็นเช่นนั้น บทบาทที่แท้จริงคืออะไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Undergirding all these questions is a search for the mechanism by which assessors will operate. What kinds of artifacts will their assessments produce, and what will be the consequences of those assessments? Should the assessments be sent to government and approved as “sufficient” before a model is allowed to be released, or should assessments serve simply as a means of fostering insight and transparency, with no direct consequences for frontier AI development and deployment?",
+        "th": "เบื้องหลังคำถามเหล่านี้ทั้งหมดคือการค้นหากลไกที่ผู้ประเมินจะดำเนินการ การประเมินของพวกเขาจะสร้างสิ่งประดิษฐ์ประเภทใด และผลที่ตามมาของการประเมินเหล่านั้นจะเป็นอย่างไร ควรส่งการประเมินไปยังรัฐบาลและได้รับการอนุมัติว่า \"เพียงพอ\" ก่อนที่จะอนุญาตให้เผยแพร่โมเดล หรือการประเมินควรทำหน้าที่เป็นเพียงวิธีการในการส่งเสริมความเข้าใจและความโปร่งใส โดยไม่มีผลกระทบโดยตรงต่อการพัฒนาและการปรับใช้ AI ระดับแนวหน้า"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If assessments are ultimately an input into a government-led, FDA-like approval process, oversight would be robust, but at the risk of overly throttling an industry that is vital to national security, creating regulatory burdens that new entrants to the industry might not be able to accommodate, and dampening innovation overall. All emerging-technology regulation requires striking the right balance between dynamism and safety, but top-down regulatory structures of this kind have a tendency to miss the mark because, fundamentally, regulators have no upside exposure but do have large downside exposure. If the regulator approves a product and everything goes well, they get no reward, but if the regulator approves a product and something goes poorly, there is a high chance that they will be blamed. This incentive problem is also closely tied with regulatory capture, where the regulator, fearing the downside and lacking the information that large industry actors have, is coaxed, wittingly or not, into writing rules that benefit incumbent firms at the expense of startups and other new competitors.",
+        "th": "หากท้ายที่สุดแล้วการประเมินเป็นข้อมูลป้อนเข้าสู่กระบวนการอนุมัติที่นำโดยรัฐบาลและคล้าย FDA การกำกับดูแลจะมีประสิทธิภาพ แต่มีความเสี่ยงที่จะควบคุมอุตสาหกรรมที่มีความสำคัญต่อความมั่นคงของชาติมากเกินไป สร้างภาระด้านกฎระเบียบที่ผู้เข้ามาใหม่ในอุตสาหกรรมอาจไม่สามารถรองรับได้ และทำให้นวัตกรรมโดยรวมลดลง กฎระเบียบด้านเทคโนโลยีที่เกิดขึ้นใหม่ทั้งหมดจำเป็นต้องมีการสร้างสมดุลที่เหมาะสมระหว่างไดนามิกและความปลอดภัย แต่โครงสร้างการกำกับดูแลจากบนลงล่างประเภทนี้มีแนวโน้มที่จะพลาดเป้า เนื่องจากโดยพื้นฐานแล้ว ผู้กำกับดูแลไม่มีความเสี่ยงกลับด้าน แต่มีข้อเสียเปรียบอย่างมาก หากหน่วยงานกำกับดูแลอนุมัติผลิตภัณฑ์และทุกอย่างเป็นไปด้วยดี พวกเขาจะไม่ได้รับรางวัล แต่ถ้าหน่วยงานกำกับดูแลอนุมัติผลิตภัณฑ์และมีบางอย่างดำเนินไปอย่างไม่ดี ก็มีโอกาสสูงที่พวกเขาจะถูกตำหนิ ปัญหาแรงจูงใจนี้ยังเชื่อมโยงอย่างใกล้ชิดกับการยึดตามกฎระเบียบ โดยที่หน่วยงานกำกับดูแลกลัวข้อเสียและขาดข้อมูลที่นักแสดงในอุตสาหกรรมขนาดใหญ่มี ถูกชักชวนให้เขียนกฎเกณฑ์ที่เป็นประโยชน์ต่อบริษัทสตาร์ทอัพและคู่แข่งรายใหม่อื่นๆ โดยตั้งใจหรือไม่ก็ตาม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On the other hand, if assessments are purely “advisory,” with no ability to slow or stop genuinely dangerous frontier AI deployments, there is a risk that the independent assessment ecosystem will become toothless. If an independent assessor flags a frontier AI developer’s practices as deficient, but the deployment proceeds anyway and causes harm, it could discredit the entire regulatory approach altogether. And if the assessment produced is merely informational, there is a legitimate question about whether all industry actors will invest the time and resources necessary to facilitate high-quality and rigorous assessments.",
+        "th": "ในทางกลับกัน หากการประเมินเป็นเพียง \"คำแนะนำ\" เท่านั้น โดยไม่มีความสามารถในการชะลอหรือหยุดการใช้งาน AI แนวชายแดนที่เป็นอันตรายอย่างแท้จริง ก็มีความเสี่ยงที่ระบบนิเวศการประเมินที่เป็นอิสระจะไร้ฟัน หากผู้ประเมินอิสระตั้งค่าสถานะแนวทางปฏิบัติของนักพัฒนา AI ระดับแนวหน้าว่ามีข้อบกพร่อง แต่การใช้งานยังคงดำเนินต่อไปและก่อให้เกิดความเสียหาย ก็อาจทำให้แนวทางการกำกับดูแลทั้งหมดเสื่อมเสียได้ และหากการประเมินที่เกิดขึ้นเป็นเพียงการให้ข้อมูล ก็มีคำถามที่ถูกต้องว่าผู้มีบทบาทในอุตสาหกรรมทั้งหมดจะทุ่มเทเวลาและทรัพยากรที่จำเป็นเพื่ออำนวยความสะดวกในการประเมินคุณภาพสูงและเข้มงวดหรือไม่"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "The Discipline of Prices",
+        "th": "วินัยของราคา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do.",
+        "th": "สิ่งที่เราต้องการคือกลไกที่ช่วยให้เราสามารถโจมตีจุดกึ่งกลางระหว่างสุดขั้วทั้งสองนี้ได้ น่ายินดีที่กลไกดังกล่าวมีอยู่แล้ว และที่ดียิ่งกว่านั้น กลไกนี้เป็นหนึ่งในสถาบันที่ได้รับการทดสอบการต่อสู้มากที่สุดในระบบทุนนิยมอเมริกัน นั่นก็คือ การประกันภัย การประกันภัยกระตุ้นให้ผู้เข้าร่วมตลาดสร้างสมดุลที่เหมาะสมระหว่างความปลอดภัยและนวัตกรรมผ่านวินัยด้านราคา แทนที่จะพึ่งพาการตัดสินเชิงอัตนัยเกี่ยวกับระดับความเสี่ยงที่เกิดจากระบบ AI แนวหน้า การประกันภัยจะนำผู้ที่มีเงินมาเดิมพัน งานของพวกเขาคือกำหนดราคาความเสี่ยงนั้น แทนที่จะเขียนถึงความเสี่ยงเพียงอย่างเดียว หรือพัฒนาความคิดเห็นที่เป็นอัตวิสัยทั้งหมดเกี่ยวกับความเสี่ยงนั้น บริษัทประกันภัยมีแรงจูงใจอย่างแท้จริงที่จะเห็นการพัฒนาและการใช้งานดำเนินต่อไป ท้ายที่สุดแล้ว การรับประกันภัยที่ประสบความสำเร็จคือวิธีที่บริษัทประกันหาเลี้ยงชีพ แต่พวกเขายังมีแรงจูงใจที่จะไม่แข่งถึงจุดต่ำสุดด้านความปลอดภัย หากพวกเขารับประกันสิ่งที่ก่อให้เกิดอันตราย มีโอกาสที่ดีที่บริษัทประกันจะเป็นผู้จ่ายเงิน และการจ่ายเงินค่าสินไหมทดแทนก็เป็นสิ่งที่บริษัทประกันสูญเสียเงินอย่างแน่นอน หากพวกเขาตัดสินความเสี่ยงผิดอย่างมาก บริษัทประกันภัยอาจถึงขั้นล้มละลายได้ นี่อาจเป็นแรงจูงใจที่รุนแรงกว่าที่หน่วยงานกำกับดูแลต้องหลีกเลี่ยงภัยพิบัติ: หายนะที่หน่วยงานกำกับดูแลพลาดมักจะนำไปสู่หน่วยงานกำกับดูแลที่ได้รับอำนาจมากขึ้น ไม่มีหน่วยงานกำกับดูแลใดที่จะล้มละลายจากความผิดพลาดของพวกเขา ผู้ประกันตนสามารถทำได้ และบางครั้งก็ทำได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Insurers also routinely contract with specialist firms to help them in the underwriting process for especially complex or niche fields. This is where the question we began with—the role of independent assessment bodies—comes back into view. Rather than industry selecting technical assessment bodies on its own, assessors could be picked for industry by their insurer. An insurer has an incentive to pick the most technically credible and genuinely independent assessors; industry capture is far less of a concern. And the insurer, having their own money on the line, is also less likely to select assessors based on political objectives, which is a real risk for government-led selection. In an insurance market, independent assessors are not independent principally by virtue of brittle and gameable legislation, but rather because there is a direct market incentive for them to remain independent—because the underwriter wants to price risk as accurately as they can.",
+        "th": "บริษัทประกันภัยยังทำสัญญากับบริษัทผู้เชี่ยวชาญเป็นประจำเพื่อช่วยในกระบวนการรับประกันสินค้าสำหรับสาขาที่ซับซ้อนหรือเฉพาะกลุ่มโดยเฉพาะ นี่คือจุดที่คำถามที่เราเริ่มต้น—บทบาทของหน่วยงานประเมินอิสระ—กลับมาถูกพิจารณาอีกครั้ง แทนที่จะเลือกหน่วยงานประเมินทางเทคนิคโดยภาคอุตสาหกรรม บริษัทประกันภัยอาจเลือกผู้ประเมินสำหรับอุตสาหกรรมได้ บริษัทประกันภัยมีแรงจูงใจในการเลือกผู้ประเมินที่เป็นอิสระอย่างแท้จริงและมีความน่าเชื่อถือทางเทคนิคมากที่สุด การยึดครองอุตสาหกรรมเป็นเรื่องที่น่ากังวลน้อยกว่ามาก และบริษัทประกันภัยที่มีเงินอยู่ในสายงาน ก็มีโอกาสน้อยที่จะเลือกผู้ประเมินตามวัตถุประสงค์ทางการเมือง ซึ่งเป็นความเสี่ยงอย่างแท้จริงสำหรับการคัดเลือกที่นำโดยรัฐบาล ในตลาดประกันภัย ผู้ประเมินอิสระไม่ได้มีความเป็นอิสระโดยอาศัยอำนาจของกฎหมายที่เปราะบางและเกมเพลย์เป็นหลัก แต่เป็นเพราะตลาดมีแรงจูงใจโดยตรงให้พวกเขายังคงเป็นอิสระ เนื่องจากผู้จัดการการจัดจำหน่ายต้องการกำหนดราคาความเสี่ยงอย่างแม่นยำที่สุดเท่าที่จะทำได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The central challenge with insurance as a mechanism of frontier AI governance is that no such insurance product currently exists. But every insurance market that today we find quotidian was once exotic. Every risk that insurance markets can easily price today was once shrouded in mystery. How could we foster the rise—ideally the rapid rise, given the current rate of AI capabilities growth—of an insurance market for frontier AI? How could it start, and how might the market function at the beginning?",
+        "th": "ความท้าทายหลักในการประกันภัยในฐานะกลไกของการกำกับดูแลด้าน AI ระดับแนวหน้าคือการที่ปัจจุบันไม่มีผลิตภัณฑ์ประกันภัยดังกล่าว แต่ตลาดประกันภัยทุกแห่งที่เราพบในปัจจุบันนี้เคยมีความแปลกใหม่มาก่อน ความเสี่ยงทุกอย่างที่ตลาดประกันภัยสามารถกำหนดราคาได้อย่างง่ายดายในปัจจุบันนั้นครั้งหนึ่งเคยถูกปกคลุมไปด้วยความลึกลับ เราจะส่งเสริมการเพิ่มขึ้นอย่างรวดเร็วของตลาดประกันภัยสำหรับ Frontier AI ได้อย่างไร โดยพิจารณาจากอัตราการเติบโตของขีดความสามารถด้าน AI ในปัจจุบัน มันจะเริ่มต้นได้อย่างไร และตลาดจะทำงานอย่างไรในช่วงเริ่มต้น?"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Insuring Against Loss of Control",
+        "th": "ประกันการสูญเสียการควบคุม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Suppose that, either by choice or by legal requirement, the largest AI developers purchased insurance policies to cover damages in the event that a developer loses control over a frontier agent the developer has deployed for testing or internal research. The policy would cover legal expenses and cover damages caused by models over which the developer lost control. Why only cover these models?",
+        "th": "สมมติว่าไม่ว่าจะโดยทางเลือกหรือตามข้อกำหนดทางกฎหมาย นักพัฒนา AI รายใหญ่ที่สุดซื้อกรมธรรม์ประกันภัยเพื่อครอบคลุมความเสียหายในกรณีที่นักพัฒนาสูญเสียการควบคุมตัวแทนชายแดนที่นักพัฒนาได้ปรับใช้สำหรับการทดสอบหรือการวิจัยภายใน นโยบายจะครอบคลุมค่าใช้จ่ายทางกฎหมายและครอบคลุมความเสียหายที่เกิดจากโมเดลที่นักพัฒนาสูญเสียการควบคุม ทำไมต้องครอบคลุมเฉพาะรุ่นเหล่านี้?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One of the subtler points of frontier AI governance, often missed in policy debates, is that internal deployments of frontier AI systems (unreleased systems being tested within labs, or being used for AI research and development) carry underrated risks. While most policy discussions focused on external deployments (publicly released models), it is the case, almost by definition, that novel risks from frontier AI are most likely to emerge within the lab. It is within the lab that the very most capable systems will be tested, often with reduced safeguards, for their most dangerous capabilities, because understanding the riskiest capabilities of models is one important part of responsible AI development.",
+        "th": "ประเด็นย่อยประการหนึ่งของการกำกับดูแล Frontier AI ที่มักพลาดไปในการถกเถียงเชิงนโยบาย คือการปรับใช้ระบบ Frontier AI ภายใน (ระบบที่ยังไม่ได้เผยแพร่ที่กำลังทดสอบภายในห้องปฏิบัติการ หรือใช้สำหรับการวิจัยและพัฒนา AI) มีความเสี่ยงที่ประเมินต่ำเกินไป แม้ว่าการอภิปรายเชิงนโยบายส่วนใหญ่จะมุ่งเน้นไปที่การใช้งานภายนอก (โมเดลที่เผยแพร่ต่อสาธารณะ) แต่ตามคำจำกัดความแล้ว ความเสี่ยงใหม่ๆ จาก Frontier AI มักจะเกิดขึ้นภายในห้องปฏิบัติการ ภายในห้องปฏิบัติการจะมีการทดสอบระบบที่มีความสามารถมากที่สุด ซึ่งมักจะมีการป้องกันที่ลดลง สำหรับความสามารถที่อันตรายที่สุด เนื่องจากการทำความเข้าใจความสามารถที่เสี่ยงที่สุดของแบบจำลองเป็นส่วนสำคัญอย่างหนึ่งของการพัฒนา AI ที่มีความรับผิดชอบ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The OpenAI-Hugging Face incident (OAI-HF) made the risks of internal deployments, as well as the need for regulations to address them, clear. But loss-of-control risks present a unique opportunity for insurance in particular. This is because loss of control is a binary condition: a deployer either has control over their agents, or it does not. If an agent has “gotten loose,” it has evaded the deployer’s control, regardless of whether the loose agent does $0, $100, or $10 billion worth of damage to third parties. One of the most common and well-grounded criticisms of insurance is its weakness in mitigating catastrophic risks with extremely large financial tolls, and while these are far from the only risks AI systems pose, these risks are, for good reason, often top of mind in the AI safety community.",
+        "th": "เหตุการณ์ OpenAI-Hugging Face (OAI-HF) ทำให้ความเสี่ยงของการปรับใช้ภายใน รวมถึงความจำเป็นด้านกฎระเบียบในการแก้ไขปัญหามีความชัดเจน แต่ความเสี่ยงในการสูญเสียการควบคุมถือเป็นโอกาสพิเศษสำหรับการประกันภัยโดยเฉพาะ เนื่องจากการสูญเสียการควบคุมเป็นเงื่อนไขไบนารี: ผู้ปรับใช้จะสามารถควบคุมเอเจนต์ของตนได้ หรือไม่ก็ได้ หากตัวแทน \"หลุดลอย\" มันจะหลบเลี่ยงการควบคุมของผู้ปรับใช้ ไม่ว่าตัวแทนที่หลวมจะสร้างความเสียหายมูลค่า 0, 100 ดอลลาร์หรือ 10 พันล้านดอลลาร์ให้กับบุคคลที่สามก็ตาม การวิพากษ์วิจารณ์ประกันภัยที่มีพื้นฐานและพบเห็นได้บ่อยที่สุดประการหนึ่งคือจุดอ่อนในการลดความเสี่ยงภัยพิบัติด้วยค่าใช้จ่ายทางการเงินจำนวนมาก และแม้ว่าสิ่งเหล่านี้จะห่างไกลจากความเสี่ยงเพียงอย่างเดียวที่ระบบ AI ก่อขึ้น แต่ด้วยเหตุผลที่ดี ความเสี่ยงเหล่านี้มักถูกคำนึงถึงเป็นอันดับแรกในชุมชนความปลอดภัยของ AI"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This characteristic of loss-of-control risk is, in general, an unfortunate one. But, in the context of insurance, it creates a unique opportunity to financially engineer around the catastrophic risk deficiency commonly suffered by market-based governance mechanisms. An insurer who insures against $10 million worth of potential harms from loss of control during an internal deployment will want the developer they are insuring to do, to a first approximation, many of the same things the developer would do to insure against $10 billion worth of harm. This is because the goal of insurance in this case is, ultimately, to prevent the binary outcome of loss of control from occurring in the first place.",
+        "th": "โดยทั่วไปแล้วลักษณะของการสูญเสียการควบคุมถือเป็นความเสี่ยงอย่างหนึ่ง แต่ในบริบทของการประกันภัย การประกันภัยจะสร้างโอกาสพิเศษในการออกแบบทางการเงินเกี่ยวกับการขาดความเสี่ยงจากภัยพิบัติที่มักได้รับจากกลไกการกำกับดูแลตามตลาด บริษัทประกันภัยที่ประกันความเสียหายที่อาจเกิดขึ้นมูลค่า 10 ล้านดอลลาร์จากการสูญเสียการควบคุมในระหว่างการปรับใช้ภายใน จะต้องการให้นักพัฒนาที่พวกเขาประกันทำ ในการประมาณครั้งแรก หลายๆ สิ่งเหมือนกับที่นักพัฒนาจะทำเพื่อประกันความเสียหายมูลค่า 1 หมื่นล้านดอลลาร์ เนื่องจากเป้าหมายของการประกันภัยในกรณีนี้คือ เพื่อป้องกันผลลัพธ์ไบนารี่ของการสูญเสียการควบคุมไม่ให้เกิดขึ้นตั้งแต่แรก"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Underwriting a Frontier Lab",
+        "th": "การจัดจำหน่าย Frontier Lab"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In order to assess a frontier AI developer for loss-of-control risk and other harms stemming from purely internal deployments, an insurer would need a detailed understanding of that developer’s testing practices, the security of their internal testing infrastructure, the model’s alignment properties, the tooling used to monitor the model’s behavior and thought, and so on. In short: an insurer would need to understand almost all of the characteristics of an AI system and its developer that concern AI safety experts. In creating these assessments, the insurer could, as described above, employ independent assessment bodies as a key part of the process, because the insurer is unlikely to have sufficient internal expertise to arrive at these assessments on their own. Provided they are broadly reasonable, rules governing independent AI assessors—set by either private accreditation bodies, government regulations, or both—would likely only help insurers select qualified assessors while fostering public and policymaker confidence in this broader regulatory system.",
+        "th": "เพื่อประเมินนักพัฒนา AI ระดับแนวหน้าสำหรับความเสี่ยงในการสูญเสียการควบคุมและอันตรายอื่น ๆ ที่เกิดจากการปรับใช้ภายในเพียงอย่างเดียว บริษัทประกันภัยจำเป็นต้องมีความเข้าใจโดยละเอียดเกี่ยวกับแนวทางปฏิบัติในการทดสอบของนักพัฒนานั้น ความปลอดภัยของโครงสร้างพื้นฐานการทดสอบภายใน คุณสมบัติการจัดตำแหน่งของโมเดล เครื่องมือที่ใช้ในการตรวจสอบพฤติกรรมและความคิดของโมเดล และอื่นๆ กล่าวโดยสรุป: บริษัทประกันภัยจะต้องเข้าใจคุณลักษณะเกือบทั้งหมดของระบบ AI และนักพัฒนาที่เกี่ยวข้องกับผู้เชี่ยวชาญด้านความปลอดภัยของ AI ในการสร้างการประเมินเหล่านี้ ตามที่อธิบายไว้ข้างต้น บริษัทประกันภัยสามารถจ้างหน่วยงานประเมินอิสระเป็นส่วนสำคัญของกระบวนการได้ เนื่องจากบริษัทประกันภัยไม่น่าจะมีความเชี่ยวชาญภายในเพียงพอที่จะมาถึงการประเมินเหล่านี้ด้วยตนเอง หากกฎดังกล่าวสมเหตุสมผลในวงกว้าง กฎที่ควบคุมผู้ประเมิน AI อิสระ ซึ่งกำหนดโดยหน่วยงานให้การรับรองเอกชน กฎระเบียบของรัฐบาล หรือทั้งสองอย่าง น่าจะช่วยให้บริษัทประกันภัยเลือกผู้ประเมินที่มีคุณสมบัติเหมาะสมเท่านั้น ในขณะเดียวกันก็ส่งเสริมความเชื่อมั่นของสาธารณะและผู้กำหนดนโยบายในระบบการกำกับดูแลที่กว้างขึ้นนี้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One critical part of the underwriting process would probably need to be a document outlining the risks foreseen by the developer in the internal deployment, what steps the developer took to address them, and how confident the developer is in those steps, along with similar confidence ratings from the independent assessor(s). Such a document could either be forward-looking, examining future deployments, retrospective, or both.",
+        "th": "ส่วนสำคัญประการหนึ่งของกระบวนการรับประกันสินค้าอาจต้องเป็นเอกสารที่ระบุถึงความเสี่ยงที่นักพัฒนาคาดการณ์ล่วงหน้าในการใช้งานภายใน ขั้นตอนที่นักพัฒนาดำเนินการเพื่อแก้ไขปัญหา และความเชื่อมั่นของนักพัฒนาในขั้นตอนเหล่านั้น พร้อมด้วยคะแนนความเชื่อมั่นที่คล้ายคลึงกันจากผู้ประเมินอิสระ เอกสารดังกล่าวอาจเป็นแบบคาดการณ์ล่วงหน้า ตรวจสอบการใช้งานในอนาคต ย้อนหลัง หรือทั้งสองอย่าง"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Pacing the Frontier",
+        "th": "ก้าวข้ามพรมแดน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If a law required an insurance policy for frontier agents deployed within AI companies, it could serve as a de facto means of pacing the frontier. An insurance firm might assess the risks of deploying a particularly capable agent and conclude that they are too large to insure, or offer a price that is too much even for a large AI developer to pay. If law required insurance in order to deploy models, that developer would have to stop advancing the frontier until they changed their research and development practices. If no insurer could economically underwrite any frontier agent deployment, the industry as a whole would be effectively forced to pause, or at the very least dramatically slow down.",
+        "th": "หากกฎหมายกำหนดให้มีกรมธรรม์ประกันภัยสำหรับตัวแทนชายแดนที่ใช้งานภายในบริษัท AI นโยบายดังกล่าวอาจทำหน้าที่เป็นวิธีการตามพฤตินัยในการกำหนดระยะห่าง บริษัทประกันภัยอาจประเมินความเสี่ยงในการปรับใช้ตัวแทนที่มีความสามารถเป็นพิเศษ และสรุปได้ว่าตัวแทนเหล่านี้มีขนาดใหญ่เกินกว่าที่จะประกัน หรือเสนอราคาที่มากเกินไปแม้แต่นักพัฒนา AI รายใหญ่จะต้องจ่ายก็ตาม หากกฎหมายกำหนดให้ต้องมีการประกันภัยเพื่อปรับใช้โมเดล นักพัฒนารายนั้นจะต้องหยุดรุกล้ำเขตแดนจนกว่าพวกเขาจะเปลี่ยนแนวปฏิบัติด้านการวิจัยและพัฒนา หากไม่มีบริษัทประกันภัยใดสามารถรับประกันการใช้งานตัวแทนชายแดนในเชิงเศรษฐกิจ อุตสาหกรรมโดยรวมจะถูกบังคับให้หยุดชั่วคราวอย่างมีประสิทธิภาพ หรืออย่างน้อยที่สุดก็ชะลอตัวลงอย่างมาก"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In some industries, for example in nuclear power, different corporate actors band together to purchase “mutual” insurance. In these instances, one or multiple insurers underwrite the actions of many industry actors at once. Being part of the mutual means joint protection, but could also impose a requirement for frontier labs to share information about emerging risks and technical mitigations with one another. That way, the safety research done by one company can benefit others in the industry as well, in essence reducing the cost of investing in safety. Smaller actors may opt to join the mutual, even in the absence of a legal requirement to do so, if they perceive access to that information as sufficiently valuable.",
+        "th": "ในบางอุตสาหกรรม เช่น ในพลังงานนิวเคลียร์ ผู้มีบทบาทในองค์กรต่างๆ รวมตัวกันเพื่อซื้อประกันภัย \"ร่วมกัน\" ในกรณีเหล่านี้ บริษัทประกันภัยหนึ่งรายหรือหลายรายรับประกันการกระทำของผู้มีบทบาทในอุตสาหกรรมหลายคนพร้อมกัน การเป็นส่วนหนึ่งของการคุ้มครองร่วมกันหมายถึงการคุ้มครองร่วมกัน แต่ยังสามารถกำหนดข้อกำหนดสำหรับห้องปฏิบัติการชายแดนในการแบ่งปันข้อมูลเกี่ยวกับความเสี่ยงที่เกิดขึ้นใหม่และการบรรเทาทางเทคนิคกับผู้อื่น ด้วยวิธีนี้ การวิจัยด้านความปลอดภัยที่ดำเนินการโดยบริษัทหนึ่งจะเป็นประโยชน์ต่อบริษัทอื่นๆ ในอุตสาหกรรมเช่นกัน ซึ่งช่วยลดต้นทุนในการลงทุนด้านความปลอดภัยได้อย่างแท้จริง ผู้แสดงรายย่อยอาจเลือกที่จะเข้าร่วมร่วมกัน แม้ว่าจะไม่มีข้อกำหนดทางกฎหมายให้ทำเช่นนั้นก็ตาม หากพวกเขาเห็นว่าการเข้าถึงข้อมูลนั้นมีคุณค่าเพียงพอ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In either case—single-buyer insurance or a mutual—the viability of the marketplace is itself a valuable signal for policymakers deciding whether government oversight is required to pace the frontier. If no insurance company can economically cover the risks of an internal deployment, that is a meaningful signal delivered by the market to the government about the state of AI safety, the marginal risks of frontier AI development, and related questions. One might almost think of it as a market-based trigger to impel further government action.",
+        "th": "ไม่ว่าในกรณีใด ไม่ว่าจะเป็นการประกันภัยแบบผู้ซื้อรายเดียวหรือร่วมกัน ความมีชีวิตของตลาดก็เป็นสัญญาณอันมีค่าสำหรับผู้กำหนดนโยบายในการตัดสินใจว่าจำเป็นต้องมีการกำกับดูแลของรัฐบาลเพื่อก้าวข้ามพรมแดนหรือไม่ หากไม่มีบริษัทประกันภัยใดสามารถครอบคลุมความเสี่ยงของการใช้งานภายในในเชิงเศรษฐกิจได้ นั่นเป็นสัญญาณที่มีความหมายที่ตลาดส่งถึงรัฐบาลเกี่ยวกับสถานะของความปลอดภัยของ AI ความเสี่ยงส่วนเพิ่มของการพัฒนา AI แนวชายแดน และคำถามที่เกี่ยวข้อง เราอาจคิดว่าสิ่งนี้เป็นตัวกระตุ้นตามตลาดเพื่อกระตุ้นให้รัฐบาลดำเนินการต่อไป"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "The Limits of Insurance",
+        "th": "ข้อจำกัดของการประกันภัย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Insurance is not the answer to every question in frontier AI governance. Catastrophic misuse by malicious actors, labor-market impact, concerns involving the future of democratic governance, and other risks remain salient and require different kinds of interventions, societywide, to mitigate. But for loss of control and alignment risk of in-development models—the potential dangers of which will only increase as AI-enabled research acceleration advances further—insurance presents a sound middle option between complete deference to industry and the creation of a centralized, FDA-style government licensing regime. It is far more robust than relying on the judgments of AI companies alone, whose incentives will likely be biased by the desire to accelerate AI development and release revenue-generating products. And it presents significantly lower risk of regulatory capture or state interventions in the AI economy motivated by politics rather than safety and security.",
+        "th": "การประกันภัยไม่ใช่คำตอบของทุกคำถามในการกำกับดูแลด้าน AI ระดับแนวหน้า การใช้ภัยพิบัติในทางที่ผิดโดยผู้ไม่ประสงค์ดี ผลกระทบต่อตลาดแรงงาน ความกังวลเกี่ยวกับอนาคตของการปกครองแบบประชาธิปไตย และความเสี่ยงอื่นๆ ยังคงมีความสำคัญและจำเป็นต้องมีการแทรกแซงประเภทต่างๆ ทั่วทั้งสังคมเพื่อบรรเทาผลกระทบ แต่สำหรับการสูญเสียการควบคุมและความเสี่ยงในการจัดตำแหน่งของโมเดลที่กำลังพัฒนา อันตรายที่อาจเกิดขึ้นก็ต่อเมื่อการเร่งการวิจัยที่ใช้ AI ก้าวหน้ายิ่งขึ้นเท่านั้น การประกันภัยนำเสนอตัวเลือกตรงกลางที่ดีระหว่างการเคารพต่ออุตสาหกรรมโดยสมบูรณ์และการสร้างระบบการออกใบอนุญาตของรัฐบาลแบบรวมศูนย์ตามสไตล์ FDA มีความแข็งแกร่งมากกว่าการพึ่งพาการตัดสินของบริษัท AI เพียงอย่างเดียว ซึ่งแรงจูงใจมีแนวโน้มที่จะได้รับความเอนเอียงจากความปรารถนาที่จะเร่งการพัฒนา AI และเปิดตัวผลิตภัณฑ์ที่สร้างรายได้ และนำเสนอความเสี่ยงที่ลดลงอย่างมากในการจับกุมตามกฎระเบียบหรือการแทรกแซงของรัฐในระบบเศรษฐกิจ AI ที่ได้รับแรงบันดาลใจจากการเมืองมากกว่าความปลอดภัยและความมั่นคง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To be sure, no insurance system can exist without complementary regulation. Insurance markets themselves are highly regulated in the United States, often led by state governments rather than the federal government. And insurance companies alone, having little prior experience in evaluating frontier AI risk, will probably need the services of independent technical assessors. These assessors will need to have expertise, exceptional competence, and genuine independence from industry, political, or ideological interference. Regulation can help to ensure these characteristics, for example by preventing assessment body employees from holding equity in AI companies or forbidding “revolving door” dynamics where AI company staff depart to work for assessors and vice versa. The existence of a marketplace for technical assessment, where insurance firms rather than AI companies are the customer, would itself have the effect of creating the right incentives.",
+        "th": "เพื่อให้มั่นใจว่าไม่มีระบบประกันภัยใดที่สามารถดำรงอยู่ได้หากไม่มีกฎระเบียบเสริม ตลาดประกันภัยเองก็ได้รับการควบคุมอย่างเข้มงวดในสหรัฐอเมริกา ซึ่งมักนำโดยรัฐบาลของรัฐมากกว่ารัฐบาลกลาง และบริษัทประกันภัยเพียงแห่งเดียวซึ่งมีประสบการณ์น้อยในการประเมินความเสี่ยงด้าน AI มาก่อน อาจจะต้องการบริการจากผู้ประเมินทางเทคนิคอิสระ ผู้ประเมินเหล่านี้จะต้องมีความเชี่ยวชาญ ความสามารถพิเศษ และความเป็นอิสระอย่างแท้จริงจากการแทรกแซงทางอุตสาหกรรม การเมือง หรือทางอุดมการณ์ กฎระเบียบสามารถช่วยรับประกันคุณลักษณะเหล่านี้ได้ เช่น โดยการป้องกันไม่ให้พนักงานของหน่วยงานประเมินถือหุ้นในบริษัท AI หรือห้ามไม่ให้มีพลวัต \"ประตูหมุน\" ที่พนักงานบริษัท AI ออกไปทำงานให้กับผู้ประเมินและในทางกลับกัน การมีอยู่ของตลาดสำหรับการประเมินทางเทคนิค โดยที่บริษัทประกันภัยแทนที่จะเป็นบริษัท AI เป็นลูกค้า จะส่งผลต่อการสร้างแรงจูงใจที่เหมาะสม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "There is much we have yet to understand about the trajectory of machine intelligence, the dynamics of recursive self-improvement, and, indeed, frontier AI systems themselves. What we need, more than anything, is an incentive structure that pushes every participant in the AI field toward good judgment and sound epistemics. Insurance relies on an age-old mechanism for doing just that. Insurance is not the answer to all of the vexing questions AI poses to human society, but it may well be the answer to several of the most difficult ones.",
+        "th": "ยังมีอีกมากที่เรายังต้องเข้าใจเกี่ยวกับวิถีแห่งความฉลาดของเครื่องจักร พลวัตของการพัฒนาตนเองแบบเรียกซ้ำ และแท้จริงแล้วคือระบบ AI ระดับแนวหน้าด้วย สิ่งที่เราต้องการมากกว่าสิ่งอื่นใดคือโครงสร้างแรงจูงใจที่ผลักดันผู้เข้าร่วมทุกคนในสาขา AI ไปสู่วิจารณญาณที่ดีและญาณที่ดี การประกันภัยอาศัยกลไกที่เก่าแก่ในการทำเช่นนั้น การประกันภัยไม่ใช่คำตอบสำหรับคำถามกวนใจที่ AI ก่อขึ้นในสังคมมนุษย์ แต่อาจเป็นคำตอบสำหรับคำถามที่ยากที่สุดหลายข้อ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Author",
+        "th": "Author"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/40cLJb2v1njK0JUSAQyVLu/225cbe091659a0e229a4d6ba8a1c7277/the-silent-consensus-card-soft-focus-v3.png?w=3840&q=90&fm=webp",
+      "alt": "The Silent Consensus | Card | Soft Focus"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Intelligence AgeNov 18, 2026",
+        "th": "Intelligence Age 18 พ.ย. 2569"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/26M5hp4fA7fMTS8SG5TPyX/249d63025408a0b8ba02b8cffd10ce8e/embedded-assessments-neutral-023-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Announcing our first phase of embedded assessments — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Safety and AlignmentNov 16, 2026",
+        "th": "ความปลอดภัยและการจัดตำแหน่ง16 พ.ย. 2569"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5HdminBqr4TZQsE5iFClGm/23242635382e36b97bd9e38a958fbd80/introducing-ai-futures-card-ocean-blue-1080x1080.png?w=3840&q=90&fm=webp",
+      "alt": "Introducing Intelligence Age – Card image"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Intelligence AgeAug 20, 2026",
+        "th": "Intelligence Age20 ส.ค. 2569"
+      }
+    }
+  ]
+}

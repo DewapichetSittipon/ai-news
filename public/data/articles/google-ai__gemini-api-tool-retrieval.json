@@ -88,13 +88,6 @@
     {
       "type": "p",
       "text": {
-        "en": "Tool Retrieval is now in preview in the Gemini Interactions API. Load tool parameter schemas on demand instead of sending your full tool library in every prompt,designed to reduce input tokens and keep tool selection accurate as your agent scales.",
-        "th": "Tool Retrieval is now in preview in the Gemini Interactions API. Load tool parameter schemas on demand instead of sending your full tool library in every prompt,designed to reduce input tokens and keep tool selection accurate as your agent scales."
-      }
-    },
-    {
-      "type": "p",
-      "text": {
         "en": "Lucia Loher",
         "th": "Lucia Loher"
       }

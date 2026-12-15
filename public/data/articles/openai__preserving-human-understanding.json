@@ -1,0 +1,517 @@
+{
+  "id": "openai__preserving-human-understanding",
+  "slug": "preserving-human-understanding",
+  "source": "openai",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "category": "Company",
+  "date": "2026-12-14T12:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "Preserving human understanding in the age of superintelligence",
+    "th": "การอนุรักษ์ความเข้าใจของมนุษย์ในยุคแห่งปัญญาขั้นสูง"
+  },
+  "summary": {
+    "en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "th": "OpenAI สรุปแผนการที่จะรักษาการวิจัย AI ภายใต้การดูแลของมนุษย์ และเหตุใดจึงไม่ดำเนินการปรับปรุงตนเองแบบเรียกซ้ำเต็มรูปแบบ"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 14, 2026",
+        "th": "14 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By Kai Chen (Head of Alignment) and OpenAI",
+        "th": "โดย Kai Chen (หัวหน้าฝ่ายการจัดตำแหน่ง) และ OpenAI"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Human understanding as a goal",
+        "th": "ความเข้าใจของมนุษย์เป็นเป้าหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Our current approach1. We are investing in research directions that preserve and enhance human understanding2. We are incentivizing understanding by maintaining human accountability3. We intend to keep recursive self-improvement (RSI) under human direction",
+        "th": "แนวทางปัจจุบันของเรา1. เรากำลังลงทุนในทิศทางการวิจัยเพื่อรักษาและเพิ่มพูนความเข้าใจของมนุษย์2. เรากำลังสร้างแรงจูงใจให้เกิดความเข้าใจโดยการรักษาความรับผิดชอบของมนุษย์3 เราตั้งใจที่จะพัฒนาตนเองแบบเรียกซ้ำ (RSI) ภายใต้การดูแลของมนุษย์"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "1. We are investing in research directions that preserve and enhance human understanding",
+        "th": "1. เรากำลังลงทุนในทิศทางการวิจัยเพื่อรักษาและเพิ่มพูนความเข้าใจของมนุษย์"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2. We are incentivizing understanding by maintaining human accountability",
+        "th": "2. เรากำลังสร้างแรงจูงใจให้เกิดความเข้าใจโดยการรักษาความรับผิดชอบของมนุษย์"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "3. We intend to keep recursive self-improvement (RSI) under human direction",
+        "th": "3. เราตั้งใจที่จะพัฒนาตนเองแบบเรียกซ้ำ (RSI) ภายใต้การดูแลของมนุษย์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control.",
+        "th": "มีคนพูดถึง AI มากมายที่นำไปสู่การค้นพบทางวิทยาศาสตร์และความเจริญรุ่งเรืองทางวัตถุอย่างกว้างขวาง อย่างไรก็ตาม สิ่งนี้รวบรวมเพียงส่วนหนึ่งของความหมายที่ AI จะเป็นประโยชน์ต่อมนุษยชาติ เมื่อแบบจำลองมีความสามารถมากขึ้น บุคคลและองค์กรที่ให้ความไว้วางใจในการตัดสินใจที่เป็นผลสืบเนื่องมากขึ้น จะได้รับความได้เปรียบทางการแข่งขัน คณะผู้แทนนี้สามารถให้ผลลัพธ์ที่ดีกว่ามนุษย์หรือกลุ่มมนุษย์ใดๆ ที่จะบรรลุได้ในช่วงเวลาเดียวกัน เมื่อเวลาผ่านไป การมอบหมายงานอาจกลายเป็นการพึ่งพาอาศัยกัน ซึ่งกัดกร่อนความสามารถในการตัดสินอย่างอิสระของเราซึ่งจำเป็นต่อการควบคุมต่อไป"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit.",
+        "th": "อนาคตที่มนุษยชาติได้รับการดูแลอย่างดีโดยขึ้นอยู่กับบางสิ่งที่มีประสิทธิภาพและทรงพลังมากกว่า—สะดวกสบาย ความบันเทิง และรางวัลสำหรับการแสวงหาที่ไม่มีอิทธิพลต่อทิศทางของอารยธรรมอีกต่อไป—ไม่ใช่อนาคตที่เราควรปรารถนา การพัฒนาทางปัญญาและศีลธรรมอย่างต่อเนื่องของเราต้องเป็นเป้าหมายที่ชัดเจนในขณะที่เราแสวงหาผลประโยชน์ทางวัตถุที่ AI มอบให้ เราควรยินดีที่จะยอมรับความก้าวหน้าที่ช้าลงด้วยระบบที่มีประสิทธิภาพน้อยลง หากสิ่งนั้นช่วยให้เราสามารถรักษาความสามารถของเราในการทำความเข้าใจและกำหนดรูปแบบโลกที่เราอาศัยอยู่ได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence.",
+        "th": "ข้อกังวลเหล่านี้ควบคู่ไปกับความเสี่ยงที่อาจเกิดขึ้นจากการใช้งานในทางที่ผิด การหยุดชะงักทางเศรษฐกิจ และพฤติกรรมของโมเดลที่ไม่สอดคล้องกัน การจัดการกับความเสี่ยงเหล่านั้นยังคงเป็นเรื่องเร่งด่วนในการวิจัยและงานด้านนโยบายของเรา โพสต์นี้มุ่งเน้นไปที่สิ่งที่เหลืออยู่แม้ว่าเราจะจัดการความเสี่ยงเหล่านั้นแล้วก็ตาม: ความท้าทายพื้นฐานที่มากขึ้นในการรักษาสิทธิ์เสรีของมนุษย์ในโลกที่มีความชาญฉลาด"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Human understanding as a goal",
+        "th": "ความเข้าใจของมนุษย์เป็นเป้าหมาย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Throughout history, scientific and moral progress have both depended on making sense of what was previously incomprehensible. If we continue to scale model capabilities without preserving our ability to understand and direct their work, we risk becoming stagnant beneficiaries of a progress we no longer participate in.",
+        "th": "ตลอดประวัติศาสตร์ ความก้าวหน้าทางวิทยาศาสตร์และศีลธรรมขึ้นอยู่กับการทำความเข้าใจถึงสิ่งที่ไม่สามารถเข้าใจได้ก่อนหน้านี้ หากเรายังคงขยายขีดความสามารถของโมเดลโดยไม่รักษาความสามารถในการทำความเข้าใจและควบคุมงานของพวกเขา เราก็เสี่ยงที่จะกลายเป็นผู้รับผลประโยชน์ที่ซบเซาจากความก้าวหน้าที่เราไม่ได้เข้าร่วมอีกต่อไป"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This does not mean that full understanding must always precede application. Clinical trials can provide evidence that a treatment is effective without us knowing the precise mechanism of action. Engineers substantially improved the efficiency of steam engines decades before the foundations of thermodynamics were established.",
+        "th": "นี่ไม่ได้หมายความว่าความเข้าใจอย่างถ่องแท้จะต้องมาก่อนการสมัครเสมอไป การทดลองทางคลินิกสามารถให้หลักฐานว่าการรักษามีประสิทธิผลโดยที่เราไม่รู้กลไกการออกฤทธิ์ที่แม่นยำ วิศวกรได้ปรับปรุงประสิทธิภาพของเครื่องยนต์ไอน้ำอย่างมากหลายทศวรรษก่อนที่จะมีการก่อตั้งรากฐานของอุณหพลศาสตร์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Depending on how we intend to use a result and the consequences of being wrong, verification can suffice. But even in such cases, we should continue to invest in understanding. Models should explain their outputs and help us develop useful abstractions for reasoning about how and why their solutions work.",
+        "th": "ขึ้นอยู่กับว่าเราตั้งใจจะใช้ผลลัพธ์อย่างไรและผลที่ตามมาของความผิดพลาด การตรวจสอบก็เพียงพอแล้ว แต่ถึงแม้ในกรณีเช่นนี้ เราก็ควรลงทุนในความเข้าใจต่อไป แบบจำลองควรอธิบายผลลัพธ์ของพวกเขาและช่วยให้เราพัฒนานามธรรมที่เป็นประโยชน์สำหรับการให้เหตุผลเกี่ยวกับวิธีการและสาเหตุที่โซลูชันของพวกเขาทำงาน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal.",
+        "th": "โดยเฉพาะอย่างยิ่งการวิจัย AI ต้องการมาตรฐานความเข้าใจที่สูงขึ้นเพื่อรักษาการควบคุมดูแลของมนุษย์ที่มีความหมาย ความเข้าใจทางทฤษฎีของเราเกี่ยวกับการเรียนรู้เชิงลึกยังคงมีจำกัด และการพัฒนาเรื่องราวที่เข้มงวดมากขึ้นเกี่ยวกับวิธีการทำงานของระบบเหล่านี้ถือเป็นเป้าหมายการวิจัยที่สำคัญ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One might argue that preserving our ability to understand and direct progress limits what is possible with AI. We say two things to that:",
+        "th": "อาจมีคนแย้งว่าการรักษาความสามารถของเราในการทำความเข้าใจและควบคุมความก้าวหน้านั้นจำกัดสิ่งที่เป็นไปได้ด้วย AI เราพูดสองสิ่งกับสิ่งนั้น:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Human comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition.",
+        "th": "ความเข้าใจของมนุษย์ไม่คงที่ แบบจำลองควรได้รับการฝึกอบรมเพื่อช่วยเราพัฒนาแนวคิดและเครื่องมือการให้เหตุผลเพื่อขยายความรู้ความเข้าใจของเรา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Human comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition.",
+        "th": "ความเข้าใจของมนุษย์ไม่คงที่ แบบจำลองควรได้รับการฝึกอบรมเพื่อช่วยเราพัฒนาแนวคิดและเครื่องมือการให้เหตุผลเพื่อขยายความรู้ความเข้าใจของเรา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding1. A solution can be substantially easier to understand than to discover. We would be surprised if curing cancer, reversing biological aging, achieving universal material abundance, or exploring the far reaches of the galaxy required ideas fundamentally beyond human comprehension.",
+        "th": "อนาคตที่เข้าใจได้ยังคงสามารถเปลี่ยนแปลงได้ ความก้าวหน้ามากมายที่เราทำได้แค่ฝันถึงในปัจจุบันนั้นมีแนวโน้มที่จะบรรลุผลสำเร็จได้ภายในขอบเขตของความเข้าใจของมนุษย์ที่เสริมด้วย AI1 วิธีแก้ปัญหาสามารถเข้าใจได้ง่ายกว่าการค้นพบอย่างมาก เราคงจะแปลกใจถ้าการรักษามะเร็ง การย้อนวัยทางชีวภาพ การบรรลุความอุดมสมบูรณ์ของวัตถุที่เป็นสากล หรือการสำรวจกาแล็กซีอันไกลโพ้นนั้น จำเป็นต้องมีแนวคิดพื้นฐานที่เกินกว่าความเข้าใจของมนุษย์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding1. A solution can be substantially easier to understand than to discover. We would be surprised if curing cancer, reversing biological aging, achieving universal material abundance, or exploring the far reaches of the galaxy required ideas fundamentally beyond human comprehension.",
+        "th": "อนาคตที่เข้าใจได้ยังคงสามารถเปลี่ยนแปลงได้ ความก้าวหน้ามากมายที่เราทำได้แค่ฝันถึงในปัจจุบันนั้นมีแนวโน้มที่จะบรรลุผลสำเร็จได้ภายในขอบเขตของความเข้าใจของมนุษย์ที่เสริมด้วย AI1 วิธีแก้ปัญหาสามารถเข้าใจได้ง่ายกว่าการค้นพบอย่างมาก เราคงจะแปลกใจถ้าการรักษามะเร็ง การย้อนวัยทางชีวภาพ การบรรลุความอุดมสมบูรณ์ของวัตถุที่เป็นสากล หรือการสำรวจกาแล็กซีอันไกลโพ้นนั้น จำเป็นต้องมีแนวคิดพื้นฐานที่เกินกว่าความเข้าใจของมนุษย์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We should work to expand human comprehension and limit AI capabilities relative to it.",
+        "th": "เราควรทำงานเพื่อขยายความเข้าใจของมนุษย์และจำกัดความสามารถด้าน AI ที่เกี่ยวข้องกับความเข้าใจดังกล่าว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A few unresolved questions:",
+        "th": "คำถามที่ยังไม่ได้รับการแก้ไขบางส่วน:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Whose understanding is needed? No individual needs to understand everything - knowledge is already distributed across specialists and institutions. But understanding the parts may not be enough to evaluate the whole.",
+        "th": "จำเป็นต้องมีความเข้าใจของใคร? ไม่จำเป็นต้องเข้าใจทุกสิ่งทุกอย่าง ความรู้ได้รับการเผยแพร่ไปยังผู้เชี่ยวชาญและสถาบันต่างๆ แล้ว แต่การเข้าใจส่วนต่างๆอาจไม่เพียงพอที่จะประเมินส่วนทั้งหมดได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Whose understanding is needed? No individual needs to understand everything - knowledge is already distributed across specialists and institutions. But understanding the parts may not be enough to evaluate the whole.",
+        "th": "จำเป็นต้องมีความเข้าใจของใคร? ไม่จำเป็นต้องเข้าใจทุกสิ่งทุกอย่าง ความรู้ได้รับการเผยแพร่ไปยังผู้เชี่ยวชาญและสถาบันต่างๆ แล้ว แต่การเข้าใจส่วนต่างๆอาจไม่เพียงพอที่จะประเมินส่วนทั้งหมดได้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How do we sustain expertise? As more research is automated, how will new researchers gain the experience needed to exercise independent judgment? We need to maintain opportunities for training, mentorship, and substantive research participation, even when delegating the work would be faster or cheaper.",
+        "th": "เราจะรักษาความเชี่ยวชาญได้อย่างไร? เมื่อการวิจัยเป็นแบบอัตโนมัติมากขึ้น นักวิจัยใหม่จะได้รับประสบการณ์ที่จำเป็นในการใช้วิจารณญาณอย่างอิสระได้อย่างไร เราจำเป็นต้องรักษาโอกาสในการฝึกอบรม การให้คำปรึกษา และการเข้าร่วมการวิจัยที่สำคัญ แม้ว่าการมอบหมายงานจะเร็วขึ้นหรือถูกกว่าก็ตาม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "How do we sustain expertise? As more research is automated, how will new researchers gain the experience needed to exercise independent judgment? We need to maintain opportunities for training, mentorship, and substantive research participation, even when delegating the work would be faster or cheaper.",
+        "th": "เราจะรักษาความเชี่ยวชาญได้อย่างไร? เมื่อการวิจัยเป็นแบบอัตโนมัติมากขึ้น นักวิจัยใหม่จะได้รับประสบการณ์ที่จำเป็นในการใช้วิจารณญาณอย่างอิสระได้อย่างไร เราจำเป็นต้องรักษาโอกาสในการฝึกอบรม การให้คำปรึกษา และการเข้าร่วมการวิจัยที่สำคัญ แม้ว่าการมอบหมายงานจะเร็วขึ้นหรือถูกกว่าก็ตาม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How does comprehension translate into agency? An elite group retaining understanding does not ensure that others can meaningfully influence decisions that shape their lives. Preserving understanding alone does not resolve questions of maintaining democratic governance in a world where power is concentrated.",
+        "th": "ความเข้าใจแปลเป็นสิทธิ์เสรีได้อย่างไร กลุ่มชนชั้นสูงที่รักษาความเข้าใจไม่ได้รับประกันว่าผู้อื่นจะสามารถมีอิทธิพลต่อการตัดสินใจที่หล่อหลอมชีวิตของพวกเขาได้อย่างมีความหมาย การรักษาความเข้าใจเพียงอย่างเดียวไม่สามารถแก้ปัญหาในการรักษาธรรมาภิบาลที่เป็นประชาธิปไตยในโลกที่อำนาจกระจุกตัวอยู่ได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "How does comprehension translate into agency? An elite group retaining understanding does not ensure that others can meaningfully influence decisions that shape their lives. Preserving understanding alone does not resolve questions of maintaining democratic governance in a world where power is concentrated.",
+        "th": "ความเข้าใจแปลเป็นสิทธิ์เสรีได้อย่างไร กลุ่มชนชั้นสูงที่รักษาความเข้าใจไม่ได้รับประกันว่าผู้อื่นจะสามารถมีอิทธิพลต่อการตัดสินใจที่หล่อหลอมชีวิตของพวกเขาได้อย่างมีความหมาย การรักษาความเข้าใจเพียงอย่างเดียวไม่สามารถแก้ปัญหาในการรักษาธรรมาภิบาลที่เป็นประชาธิปไตยในโลกที่อำนาจกระจุกตัวอยู่ได้"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Our current approach",
+        "th": "แนวทางปัจจุบันของเรา"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Establishing human understanding as an explicit objective can inform what research we prioritize and what we incentivize internally.",
+        "th": "การสร้างความเข้าใจของมนุษย์เป็นวัตถุประสงค์ที่ชัดเจนสามารถแจ้งได้ว่าการวิจัยใดที่เราจัดลำดับความสำคัญและสิ่งที่เราสร้างแรงจูงใจภายใน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "As we work to establish reliable measures of human understanding and clear criteria for when its limits warrant slowing development, we are sharing our current approach to invite broader discussion of why this objective matters and how best to pursue it.",
+        "th": "ในขณะที่เราทำงานเพื่อสร้างมาตรการที่เชื่อถือได้สำหรับความเข้าใจของมนุษย์และเกณฑ์ที่ชัดเจนว่าเมื่อใดที่ขีดจำกัดของมันจะทำให้การพัฒนาช้าลง เรากำลังแบ่งปันแนวทางปัจจุบันของเราเพื่อเชิญชวนให้เกิดการอภิปรายในวงกว้างว่าเหตุใดวัตถุประสงค์นี้จึงมีความสำคัญและวิธีที่ดีที่สุดในการดำเนินการตามเป้าหมายนั้น"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "1. We are investing in research directions that preserve and enhance human understanding",
+        "th": "1. เรากำลังลงทุนในทิศทางการวิจัยเพื่อรักษาและเพิ่มพูนความเข้าใจของมนุษย์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We shouldn’t assume that models and their outputs will remain legible to humans by default. We will expand our investment in research that makes human understanding and effective oversight explicit objectives:",
+        "th": "เราไม่ควรสรุปว่าโมเดลและผลลัพธ์ของโมเดลจะยังคงสามารถอ่านได้สำหรับมนุษย์ตามค่าเริ่มต้น เราจะขยายการลงทุนในการวิจัยที่ทำให้ความเข้าใจของมนุษย์และการกำกับดูแลที่มีประสิทธิภาพ วัตถุประสงค์ที่ชัดเจน:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Training under weaker supervision. Develop training methods that require models to produce work that less capable AIs or humans can reliably evaluate.",
+        "th": "การฝึกอบรมภายใต้การดูแลที่อ่อนแอกว่า พัฒนาวิธีการฝึกอบรมที่ต้องใช้แบบจำลองเพื่อสร้างงานที่ AI หรือมนุษย์ที่มีความสามารถน้อยกว่าสามารถประเมินได้อย่างน่าเชื่อถือ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Training under weaker supervision. Develop training methods that require models to produce work that less capable AIs or humans can reliably evaluate.",
+        "th": "การฝึกอบรมภายใต้การดูแลที่อ่อนแอกว่า พัฒนาวิธีการฝึกอบรมที่ต้องใช้แบบจำลองเพื่อสร้างงานที่ AI หรือมนุษย์ที่มีความสามารถน้อยกว่าสามารถประเมินได้อย่างน่าเชื่อถือ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Legibility and communication. Train and evaluate models on whether their explanations help humans reason about the underlying work. Internally we are already struggling with models producing verbose, slop writing and artifacts that can make the underlying work harder to evaluate.",
+        "th": "ความชัดเจนและการสื่อสาร ฝึกอบรมและประเมินแบบจำลองว่าคำอธิบายช่วยให้มนุษย์ให้เหตุผลเกี่ยวกับงานที่เกี่ยวข้องได้หรือไม่ ภายใน เรากำลังดิ้นรนกับโมเดลที่สร้างรายละเอียด การเขียนที่เลอะเทอะ และสิ่งประดิษฐ์ที่สามารถทำให้งานที่ซ่อนอยู่ประเมินได้ยากขึ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Legibility and communication. Train and evaluate models on whether their explanations help humans reason about the underlying work. Internally we are already struggling with models producing verbose, slop writing and artifacts that can make the underlying work harder to evaluate.",
+        "th": "ความชัดเจนและการสื่อสาร ฝึกอบรมและประเมินแบบจำลองว่าคำอธิบายช่วยให้มนุษย์ให้เหตุผลเกี่ยวกับงานที่เกี่ยวข้องได้หรือไม่ ภายใน เรากำลังดิ้นรนกับโมเดลที่สร้างรายละเอียด การเขียนที่เลอะเทอะ และสิ่งประดิษฐ์ที่สามารถทำให้งานที่ซ่อนอยู่ประเมินได้ยากขึ้น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Transparent scaling of test-time compute. Pursue capability gains from multi-agent coordination and increased inference compute while keeping each agent’s work and the overall process inspectable.",
+        "th": "การปรับขนาดการประมวลผลเวลาทดสอบอย่างโปร่งใส ติดตามความสามารถที่ได้รับจากการประสานงานหลายตัวแทนและการคำนวณการอนุมานที่เพิ่มขึ้น ในขณะเดียวกันก็ทำให้งานของตัวแทนแต่ละคนและกระบวนการโดยรวมสามารถตรวจสอบได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Transparent scaling of test-time compute. Pursue capability gains from multi-agent coordination and increased inference compute while keeping each agent’s work and the overall process inspectable.",
+        "th": "การปรับขนาดการประมวลผลเวลาทดสอบอย่างโปร่งใส ติดตามความสามารถที่ได้รับจากการประสานงานหลายตัวแทนและการคำนวณการอนุมานที่เพิ่มขึ้น ในขณะเดียวกันก็ทำให้งานของตัวแทนแต่ละคนและกระบวนการโดยรวมสามารถตรวจสอบได้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning.",
+        "th": "การตีความและการตรวจสอบ ลงทุนในวิธีการตรวจสอบโมเดลภายในและตรวจจับความล้มเหลวที่ไม่ชัดเจนจากผลลัพธ์หรือการให้เหตุผลที่รายงานด้วยตนเอง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Interpretability and monitoring. Invest in methods for examining model internals and detecting failures that are not apparent from outputs or self-reported reasoning.",
+        "th": "การตีความและการตรวจสอบ ลงทุนในวิธีการตรวจสอบโมเดลภายในและตรวจจับความล้มเหลวที่ไม่ชัดเจนจากผลลัพธ์หรือการให้เหตุผลที่รายงานด้วยตนเอง"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Tools for research oversight. Improve internal tools for inspecting experiments, tracing results to supporting evidence, and reviewing model-proposed code and training configurations.",
+        "th": "เครื่องมือในการกำกับดูแลการวิจัย ปรับปรุงเครื่องมือภายในสำหรับการตรวจสอบการทดลอง ติดตามผลลัพธ์ไปยังหลักฐานสนับสนุน และตรวจสอบโค้ดที่เสนอแบบจำลองและการกำหนดค่าการฝึกอบรม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Tools for research oversight. Improve internal tools for inspecting experiments, tracing results to supporting evidence, and reviewing model-proposed code and training configurations.",
+        "th": "เครื่องมือในการกำกับดูแลการวิจัย ปรับปรุงเครื่องมือภายในสำหรับการตรวจสอบการทดลอง ติดตามผลลัพธ์ไปยังหลักฐานสนับสนุน และตรวจสอบโค้ดที่เสนอแบบจำลองและการกำหนดค่าการฝึกอบรม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The field needs benchmarks that measure the gap between what AI systems can produce and what humans can understand or reliably verify. These measurements should inform when further development must slow or pause, though how to translate them into concrete limits remains an open question.",
+        "th": "สาขานี้ต้องการเกณฑ์มาตรฐานที่วัดช่องว่างระหว่างสิ่งที่ระบบ AI สามารถสร้างขึ้นได้กับสิ่งที่มนุษย์สามารถเข้าใจหรือตรวจสอบได้อย่างน่าเชื่อถือ การวัดผลเหล่านี้ควรแจ้งเมื่อการพัฒนาเพิ่มเติมต้องชะลอหรือหยุดชั่วคราว แม้ว่าวิธีการแปลงเป็นขีดจำกัดที่เป็นรูปธรรมยังคงเป็นคำถามเปิดอยู่ก็ตาม"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "2. We are incentivizing understanding by maintaining human accountability",
+        "th": "2. เรากำลังสร้างแรงจูงใจให้เกิดความเข้าใจโดยการรักษาความรับผิดชอบของมนุษย์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Delegating more reasoning and decision-making to models will become increasingly tempting as they become faster and more capable. We need countervailing incentives for people to thoroughly scrutinize consequential model outputs and exercise independent judgement.",
+        "th": "การมอบเหตุผลและการตัดสินใจให้กับโมเดลต่างๆ มากขึ้นจะดึงดูดใจมากขึ้นเรื่อยๆ เมื่อโมเดลเหล่านั้นเร็วขึ้นและมีความสามารถมากขึ้น เราต้องการสิ่งจูงใจที่ตอบโต้เพื่อให้ผู้คนพิจารณาผลลัพธ์ของแบบจำลองที่ตามมาอย่างถี่ถ้วน และใช้วิจารณญาณอย่างเป็นอิสระ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "At OpenAI, we maintain these incentives through human authorship and explicit review of safety cases⁠. Owners must be able to explain why the evidence supports their assessment and what would change their minds. The precise wording may evolve, but at the time of writing, we ask workload owners to make the following attestation:",
+        "th": "ที่ OpenAI เรารักษาสิ่งจูงใจเหล่านี้ผ่านการประพันธ์โดยมนุษย์และการตรวจสอบกรณีด้านความปลอดภัยอย่างชัดเจน เจ้าของต้องสามารถอธิบายได้ว่าเหตุใดหลักฐานจึงสนับสนุนการประเมินของตน และสิ่งใดที่จะเปลี่ยนใจ ข้อความที่ชัดเจนอาจมีการเปลี่ยนแปลง แต่ในขณะที่เขียน เราขอให้เจ้าของภาระงานทำการรับรองดังต่อไปนี้:"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "I understand clearly the kinds of jobs that are covered by this safety case. I understand the protections mandated by this safety case. I believe that jobs running under this safety case as-described in good faith will not cause safety incidents, including sandbox escape. [...]",
+        "th": "ฉันเข้าใจอย่างชัดเจนถึงประเภทของงานที่ครอบคลุมโดยกรณีด้านความปลอดภัยนี้ ฉันเข้าใจการคุ้มครองที่กำหนดโดยกรณีด้านความปลอดภัยนี้ ฉันเชื่อว่างานที่ดำเนินการภายใต้กรณีด้านความปลอดภัยนี้ตามที่อธิบายไว้โดยสุจริตจะไม่ทำให้เกิดเหตุการณ์ด้านความปลอดภัย รวมถึงการหลบหนีจากแซนด์บ็อกซ์ [...]"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If an incident occurs, owners are responsible for investigating what went wrong and addressing deficiencies in the case.",
+        "th": "หากเกิดเหตุการณ์ขึ้น เจ้าของจะต้องรับผิดชอบในการสืบสวนสิ่งที่ผิดพลาดและแก้ไขข้อบกพร่องในกรณีนั้น"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "3. We intend to keep recursive self-improvement (RSI) under human direction",
+        "th": "3. เราตั้งใจที่จะพัฒนาตนเองแบบเรียกซ้ำ (RSI) ภายใต้การดูแลของมนุษย์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.",
+        "th": "การพัฒนาตนเองแบบเรียกซ้ำเต็มรูปแบบเป็นวงจรการพัฒนาแบบปิดที่ระบบ AI ออกแบบ ฝึกฝน และใช้แบบจำลองรุ่นต่อๆ ไป โดยไม่ต้องให้มนุษย์ประเมินการวิจัยและตัดสินใจว่าจะนำผลลัพธ์ใดไปใช้หรือปรับขนาด"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Automating experiments or synthetic-data generation within human-defined and reviewed limits does not by itself constitute full RSI, though it can still create significant risks and require pacing. Human involvement is necessary but not sufficient for meaningful control: even research we understand can rapidly produce systems that we cannot reliably evaluate, align, or safeguard.",
+        "th": "การทดลองอัตโนมัติหรือการสร้างข้อมูลสังเคราะห์ภายในขีดจำกัดที่มนุษย์กำหนดและตรวจสอบแล้วไม่ถือเป็น RSI เต็มรูปแบบ แม้ว่าจะยังคงสร้างความเสี่ยงที่สำคัญและต้องมีการกำหนดจังหวะก็ตาม การมีส่วนร่วมของมนุษย์เป็นสิ่งจำเป็นแต่ไม่เพียงพอสำหรับการควบคุมที่มีความหมาย แม้แต่การวิจัยที่เราเข้าใจก็สามารถสร้างระบบได้อย่างรวดเร็วซึ่งเราไม่สามารถประเมิน วางแนว หรือปกป้องได้อย่างน่าเชื่อถือ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We are not pursuing full recursive self-improvement2. Even at current levels of automation, maintaining human understanding of AI-assisted research doesn’t happen by default. Our goal is to preserve researchers’ ability to follow the research and make deliberate, informed decisions about advances in capability, even when doing so slows progress.",
+        "th": "เราไม่ได้ดำเนินการปรับปรุงตนเองแบบเรียกซ้ำเต็มรูปแบบ2 แม้แต่ในระดับของระบบอัตโนมัติในปัจจุบัน การรักษาความเข้าใจของมนุษย์เกี่ยวกับการวิจัยที่ได้รับความช่วยเหลือจาก AI จะไม่เกิดขึ้นตามค่าเริ่มต้น เป้าหมายของเราคือการรักษาความสามารถของนักวิจัยในการติดตามการวิจัยและทำการตัดสินใจโดยไตร่ตรองและมีข้อมูลรอบด้านเกี่ยวกับความก้าวหน้าในความสามารถ แม้ว่าการดำเนินการดังกล่าวจะทำให้ความคืบหน้าช้าลงก็ตาม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We want to train models that are capable of conducting large-scale experiments and proposing new approaches to AI development. But before incorporating a method into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise. Decisions to train or deploy the resulting systems must also be supported by safety cases⁠ critically reviewed by humans. To help assess how effective this oversight is in practice, we are developing quantitative metrics of researchers’ understanding and control of AI-assisted research.",
+        "th": "เราต้องการฝึกอบรมโมเดลที่สามารถทำการทดลองขนาดใหญ่และเสนอแนวทางใหม่ในการพัฒนา AI แต่ก่อนที่จะนำวิธีการไปปรับใช้ในการฝึกอบรมขนาดใหญ่ เจ้าของงานวิจัยที่เป็นมนุษย์ควรนำเสนอหลักฐานการทดลองและตอบคำถามจากนักวิจัยที่มีความเชี่ยวชาญที่เกี่ยวข้อง การตัดสินใจในการฝึกอบรมหรือปรับใช้ระบบผลลัพธ์จะต้องได้รับการสนับสนุนจากกรณีด้านความปลอดภัยซึ่งได้รับการตรวจสอบอย่างมีวิจารณญาณโดยมนุษย์ เพื่อช่วยประเมินว่าการกำกับดูแลนี้มีประสิทธิภาพเพียงใดในทางปฏิบัติ เรากำลังพัฒนาตัวชี้วัดเชิงปริมาณของความเข้าใจของนักวิจัยและการควบคุมการวิจัยที่ได้รับความช่วยเหลือจาก AI"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This is an area where we should move in lockstep as an industry, which is why we need shared standards across developers. We will continue to share measurements of our progress, as outlined in Perplexity and Intelligence⁠, and work towards shared rules on pacing development.",
+        "th": "นี่เป็นส่วนที่เราควรก้าวเข้าสู่ขั้นล็อคในฐานะอุตสาหกรรม ซึ่งเป็นเหตุผลว่าทำไมเราจึงต้องมีมาตรฐานร่วมกันระหว่างนักพัฒนา เราจะแบ่งปันการวัดความก้าวหน้าของเราต่อไป ดังที่ระบุไว้ใน Perplexity and Intelligence⁠ และทำงานไปสู่กฎเกณฑ์ที่ใช้ร่วมกันเกี่ยวกับการพัฒนาจังหวะ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Human understanding is both necessary for meaningful oversight and a goal in its own right. A comprehensible future can still be transformative. The approach outlined here is a starting point, combining research that expands our capacity for understanding with informed human judgment and accountability.",
+        "th": "ความเข้าใจของมนุษย์เป็นสิ่งจำเป็นสำหรับการกำกับดูแลที่มีความหมายและมีเป้าหมายในตัวมันเอง อนาคตที่เข้าใจได้ยังคงสามารถเปลี่ยนแปลงได้ แนวทางที่สรุปไว้ในที่นี้คือจุดเริ่มต้น โดยผสมผสานการวิจัยที่ขยายขีดความสามารถของเราในการทำความเข้าใจด้วยวิจารณญาณและความรับผิดชอบของมนุษย์ที่มีข้อมูลรอบรู้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "As we have said before⁠: we would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make.",
+        "th": "ดังที่เราได้กล่าวไว้ก่อนหน้านี้: เราไม่อยากสร้างสติปัญญาขั้นสูงมากกว่าสร้างมันขึ้นมาในลักษณะที่ยอมสละการควบคุมของมนุษยชาติเหนืออนาคตของมันเอง นี่คือความมุ่งมั่นที่ห้องปฏิบัติการชายแดนทุกแห่งควรเต็มใจทำ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Alignment",
+        "th": "Alignment"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Authors",
+        "th": "Authors"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Footnotes",
+        "th": "Footnotes"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "1Here, augmentation refers to tools and interfaces that support our existing cognitive abilities; it does not assume biological enhancement or brain-computer interfaces.",
+        "th": "1ในที่นี้ การเสริมหมายถึงเครื่องมือและอินเทอร์เฟซที่สนับสนุนความสามารถทางปัญญาที่มีอยู่ของเรา มันไม่ได้ถือว่ามีการเพิ่มประสิทธิภาพทางชีวภาพหรือการเชื่อมต่อระหว่างสมองและคอมพิวเตอร์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Here, augmentation refers to tools and interfaces that support our existing cognitive abilities; it does not assume biological enhancement or brain-computer interfaces.",
+        "th": "ในที่นี้ การเสริมหมายถึงเครื่องมือและอินเทอร์เฟซที่สนับสนุนความสามารถทางปัญญาที่มีอยู่ของเรา มันไม่ได้ถือว่ามีการเพิ่มประสิทธิภาพทางชีวภาพหรือการเชื่อมต่อระหว่างสมองและคอมพิวเตอร์"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2Naming one of our research teams “RSI” has created confusion about whether we intend for AI systems to build their successors without human direction or oversight. To clarify our focus, we are renaming that team Research Intelligence.",
+        "th": "2การตั้งชื่อทีมวิจัยทีมใดทีมหนึ่งของเราว่า “RSI” ทำให้เกิดความสับสนว่าเราตั้งใจให้ระบบ AI สร้างผู้สืบทอดโดยปราศจากการกำกับดูแลหรือการกำกับดูแลจากมนุษย์หรือไม่ เพื่อชี้แจงจุดมุ่งเน้นของเรา เรากำลังเปลี่ยนชื่อทีม Research Intelligence"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Naming one of our research teams “RSI” has created confusion about whether we intend for AI systems to build their successors without human direction or oversight. To clarify our focus, we are renaming that team Research Intelligence.",
+        "th": "การตั้งชื่อหนึ่งในทีมวิจัยของเราว่า “RSI” ทำให้เกิดความสับสนว่าเราตั้งใจให้ระบบ AI สร้างผู้สืบทอดโดยปราศจากการกำกับดูแลหรือการกำกับดูแลจากมนุษย์หรือไม่ เพื่อชี้แจงจุดมุ่งเน้นของเรา เรากำลังเปลี่ยนชื่อทีม Research Intelligence"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5kS3OG1Jfdja5xLmYcRwgr/f53b9dfe985df5969aff5dc41f2d1934/Art_Card__7_.png?w=3840&q=90&fm=webp",
+      "alt": "Research acceleration: The view inside OpenAI > Cover image"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchSep 6, 2026",
+        "th": "การวิจัย 6 ก.ย. 2569"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/59nry7GNOkiMyCfrmaFJw6/3dc84144a23b0d65fa06805ae13e6a53/perplexity-and-intelligence-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Perplexity and Intelligence — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchNov 22, 2026",
+        "th": "ResearchNov 22, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1XyYuz1U7KqnQDU3dz8Ig9/aea6b4ea875a8dd7ee89e57cd9c3caef/safetfy-cases-for-frontier-ai-training-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Safety cases for frontier AI training > Card image"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Safety and AlignmentSep 28, 2026",
+        "th": "ความปลอดภัยและการจัดตำแหน่ง 28 ก.ย. 2026"
+      }
+    }
+  ]
+}

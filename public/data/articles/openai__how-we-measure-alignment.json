@@ -79,62 +79,6 @@
       }
     },
     {
-      "type": "li",
-      "text": {
-        "en": "1. Measuring known risks: static evalsOur current suite of evalsExternal validity and eval-awareness",
-        "th": "1. Measuring known risks: static evalsOur current suite of evalsExternal validity and eval-awareness"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Our current suite of evals",
-        "th": "Our current suite of evals"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "External validity and eval-awareness",
-        "th": "External validity and eval-awareness"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "2. Understanding behavior during training and deploymentTraining monitoringInternal deployment monitoringDeployment simulation",
-        "th": "2. Understanding behavior during training and deploymentTraining monitoringInternal deployment monitoringDeployment simulation"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Training monitoring",
-        "th": "Training monitoring"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Internal deployment monitoring",
-        "th": "Internal deployment monitoring"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Deployment simulation",
-        "th": "Deployment simulation"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "3. Stress-testing alignment through adversarial auditing",
-        "th": "3. Stress-testing alignment through adversarial auditing"
-      }
-    },
-    {
       "type": "p",
       "text": {
         "en": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible environment—so we rely on proxies: evaluations and observations in more constrained settings. A central research question is how well these measurements generalize to unfamiliar situations.",
@@ -590,6 +534,18 @@
     },
     {
       "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/6x41Gq5nEqalSIqfiGZbhc/d1c815596afb4c26a2a2029a04441eb3/preserving-human-understanding-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Preserving human understanding in the age of superintelligence — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "CompanyDec 14, 2026",
+        "th": "บริษัท14ธ.ค.2569"
+      }
+    },
+    {
+      "type": "img",
       "src": "https://images.ctfassets.net/kftzwdyauwt9/4ZzQymMrbEcVHN0PpHXkwX/4c2298b6d298b099870334242908c740/violence-interventions-in-chatgpt-cover.png?w=3840&q=90&fm=webp",
       "alt": "Violence interventions in ChatGPT — cover"
     },
@@ -610,18 +566,6 @@
       "text": {
         "en": "ResearchNov 22, 2026",
         "th": "ResearchNov 22, 2026"
-      }
-    },
-    {
-      "type": "img",
-      "src": "https://cdn.openai.com/mdx-assets/ec712845-fc63-4359-a7d8-e2088e063904/research-acceleration-card.41531bc2.png",
-      "alt": "A softly textured blue and turquoise gradient."
-    },
-    {
-      "type": "p",
-      "text": {
-        "en": "ResearchNov 18, 2026",
-        "th": "ResearchNov 18, 2026"
       }
     }
   ]

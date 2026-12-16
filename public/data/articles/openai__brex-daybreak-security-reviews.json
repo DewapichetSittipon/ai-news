@@ -1,0 +1,174 @@
+{
+  "id": "openai__brex-daybreak-security-reviews",
+  "slug": "brex-daybreak-security-reviews",
+  "source": "openai",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "category": "News",
+  "date": "2026-12-16T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "How Brex is testing Daybreak to speed up security reviews",
+    "th": "How Brex is testing Daybreak to speed up security reviews"
+  },
+  "summary": {
+    "en": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+    "th": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 16, 2026",
+        "th": "December 16, 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations.",
+        "th": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Why Brex started with application security",
+        "th": "Why Brex started with application security"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Which alerts need an engineer’s attention?",
+        "th": "Which alerts need an engineer’s attention?"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Why Brex started with application security",
+        "th": "Why Brex started with application security"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Which alerts need an engineer’s attention?",
+        "th": "Which alerts need an engineer’s attention?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Tens of thousands of companies⁠(opens in a new window) use Brex to move money and manage their spending. For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them.",
+        "th": "Tens of thousands of companies⁠(opens in a new window) use Brex to move money and manage their spending. For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Why Brex started with application security",
+        "th": "Why Brex started with application security"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools. That’s where Filmus sees the widest gap between writing code and reviewing it. She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak.",
+        "th": "Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools. That’s where Filmus sees the widest gap between writing code and reviewing it. She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One proposed test would start with a known issue in a single code repository. A Brex engineer would use Daybreak’s findings to decide whether the code needed a fix, then check that the fix worked. As Filmus puts it, “The AI proposes, and a human decides.”",
+        "th": "One proposed test would start with a known issue in a single code repository. A Brex engineer would use Daybreak’s findings to decide whether the code needed a fix, then check that the fix worked. As Filmus puts it, “The AI proposes, and a human decides.”"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Which alerts need an engineer’s attention?",
+        "th": "Which alerts need an engineer’s attention?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "“Security teams have no shortage of tools, but they can only pay so much attention,” Filmus said. Filmus said she was surprised by the accuracy of the findings. With fewer false alarms to check, experienced engineers could spend more time on complex investigations. Brex’s goal with Daybreak is to catch and fix security flaws before they affect how customers pay bills or move money.",
+        "th": "“Security teams have no shortage of tools, but they can only pay so much attention,” Filmus said. Filmus said she was surprised by the accuracy of the findings. With fewer false alarms to check, experienced engineers could spend more time on complex investigations. Brex’s goal with Daybreak is to catch and fix security flaws before they affect how customers pay bills or move money."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Join the new era of work",
+        "th": "Join the new era of work"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Get OpenAI for Business updates",
+        "th": "Get OpenAI for Business updates"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Product updates, practical guides, upcoming events, and more.",
+        "th": "Product updates, practical guides, upcoming events, and more."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy⁠.",
+        "th": "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy⁠."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/308xaj1cUOdFWJ0ocK1iUh/14755ba96e13d68300a168d44843d681/mozilla-option-c.png?w=3840&q=90&fm=webp",
+      "alt": "Daybreak in action – Mozilla"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Dec 11, 2026",
+        "th": "Dec 11, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5q4VOt40pfrhHPZH1rJqGD/6aeaf059327df5697f8c0118b2256412/Intuit-NightFalcon-art-card.png?w=3840&q=90&fm=webp",
+      "alt": "Intuit NightFalcon — layered acrylic art card"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Dec 3, 2026",
+        "th": "Dec 3, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/6c20363e-30c0-486d-2e9bfa611583/b15f2e43a5a525763c966ab4562a31b2/stripe.jpg?w=3840&q=90&fm=webp",
+      "alt": "Stripe Docs"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Mar 14, 2023",
+        "th": "Mar 14, 2023"
+      }
+    }
+  ]
+}

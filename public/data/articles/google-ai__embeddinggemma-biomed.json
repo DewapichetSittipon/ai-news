@@ -1,0 +1,414 @@
+{
+  "id": "google-ai__embeddinggemma-biomed",
+  "slug": "embeddinggemma-biomed",
+  "source": "google-ai",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "category": "Google DeepMind",
+  "date": "2026-12-17T17:00:00.000Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+  "title": {
+    "en": "Introducing EmbeddingGemma for Biomedicine",
+    "th": "Introducing EmbeddingGemma for Biomedicine"
+  },
+  "summary": {
+    "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-",
+    "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-"
+  },
+  "body": [
+    {
+      "type": "li",
+      "text": {
+        "en": "Home",
+        "th": "บ้าน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Innovation & AI",
+        "th": "นวัตกรรมและเอไอ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Technology",
+        "th": "เทคโนโลยี"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Health",
+        "th": "Health"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Dec 17, 2026",
+        "th": "Dec 17, 2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "x.com",
+        "th": "x.com"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Facebook",
+        "th": "เฟสบุ๊ค"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "LinkedIn",
+        "th": "ลิงค์อิน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mail",
+        "th": "จดหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Copy link",
+        "th": "คัดลอกลิงก์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications.",
+        "th": "EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Pranav Palleti",
+        "th": "Pranav Palleti"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Research Product Manager, Google DeepMind",
+        "th": "Research Product Manager, Google DeepMind"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Shanfeng Zhang",
+        "th": "Shanfeng Zhang"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Engineering Manager, Google DeepMind",
+        "th": "Engineering Manager, Google DeepMind"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "x.com",
+        "th": "x.com"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Facebook",
+        "th": "เฟสบุ๊ค"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "LinkedIn",
+        "th": "ลิงค์อิน"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mail",
+        "th": "จดหมาย"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Copy link",
+        "th": "คัดลอกลิงก์"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embeddin.width-200.format-webp.webp",
+      "alt": "EmbeddingGemma for Biomedicine"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data. Paired with open models like MedGemma 2, it also enables on-premises retrieval-augmented generation (RAG) and agentic RAG workflows, grounding downstream reasoning in local multimodal data without sensitive records leaving an organization's environment.",
+        "th": "Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data. Paired with open models like MedGemma 2, it also enables on-premises retrieval-augmented generation (RAG) and agentic RAG workflows, grounding downstream reasoning in local multimodal data without sensitive records leaving an organization's environment."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Connecting different kinds of medical data",
+        "th": "Connecting different kinds of medical data"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Healthcare generates vast amounts of multimodal data. It ranges from whole-organ imaging like chest X-rays and mammograms down to microscopic pathology slides and single-cell gene expression profiles, along with corresponding clinical notes, laboratory data, and imaging reports.",
+        "th": "Healthcare generates vast amounts of multimodal data. It ranges from whole-organ imaging like chest X-rays and mammograms down to microscopic pathology slides and single-cell gene expression profiles, along with corresponding clinical notes, laboratory data, and imaging reports."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "General-purpose embedding models are trained mostly on web text and everyday photos, so they often don't capture important aspects of medical imaging or clinical notes, including medical terminology and clinical abbreviations. At the same time, strict privacy requirements mean sensitive patient data often needs to stay inside a hospital firewall or on a local device, creating a need for private, on-premises alternatives alongside cloud-hosted models.",
+        "th": "General-purpose embedding models are trained mostly on web text and everyday photos, so they often don't capture important aspects of medical imaging or clinical notes, including medical terminology and clinical abbreviations. At the same time, strict privacy requirements mean sensitive patient data often needs to stay inside a hospital firewall or on a local device, creating a need for private, on-premises alternatives alongside cloud-hosted models."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "EmbeddingGemma for Biomedicine was trained on a wide variety of modalities to support downstream tasks including search, retrieval, classification, clustering, and RAG.",
+        "th": "EmbeddingGemma for Biomedicine was trained on a wide variety of modalities to support downstream tasks including search, retrieval, classification, clustering, and RAG."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "A lightweight model to adapt for every clinical environment",
+        "th": "A lightweight model to adapt for every clinical environment"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud. Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval.",
+        "th": "We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud. Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Modular by design: Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space. Both come packaged in a 740-million-parameter unified checkpoint that retains EmbeddingGemma 2's 300-million-parameter audio encoder for tooling compatibility.",
+        "th": "Modular by design: Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space. Both come packaged in a 740-million-parameter unified checkpoint that retains EmbeddingGemma 2's 300-million-parameter audio encoder for tooling compatibility."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Long context window: An 8,192-token context window is large enough to embed a complete radiology report, a multi-resource FHIR patient summary, a full clinical guideline section, or a four-view screening mammogram in a single pass, preserving native aspect ratios across variable resolutions.",
+        "th": "Long context window: An 8,192-token context window is large enough to embed a complete radiology report, a multi-resource FHIR patient summary, a full clinical guideline section, or a four-view screening mammogram in a single pass, preserving native aspect ratios across variable resolutions."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Built for local and private deployments: With roughly 550 MB of model weight memory for text only and 880 MB for text and images, and compressed on-device versions starting under 200 MB via LiteRT-LM, the model is compact enough to embed, index, and search inside a hospital network, workstation, or smartphone without sending patient data to external servers.",
+        "th": "Built for local and private deployments: With roughly 550 MB of model weight memory for text only and 880 MB for text and images, and compressed on-device versions starting under 200 MB via LiteRT-LM, the model is compact enough to embed, index, and search inside a hospital network, workstation, or smartphone without sending patient data to external servers."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Capturing useful clinical and biomedical information",
+        "th": "Capturing useful clinical and biomedical information"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Across radiology, dermatology, ophthalmology, histopathology, clinical notes, and transcriptomics, EmbeddingGemma for Biomedicine outperforms baselines on 32 of 33 primary biomedical benchmarks in the model card, surpassing MedSigLIP (nearly twice its active image-and-text size) on 26 of 27 imaging and clinical text tasks, and leading across all six single-cell linear-probe benchmarks over specialized single-cell models like scFoundation and Geneformer.",
+        "th": "Across radiology, dermatology, ophthalmology, histopathology, clinical notes, and transcriptomics, EmbeddingGemma for Biomedicine outperforms baselines on 32 of 33 primary biomedical benchmarks in the model card, surpassing MedSigLIP (nearly twice its active image-and-text size) on 26 of 27 imaging and clinical text tasks, and leading across all six single-cell linear-probe benchmarks over specialized single-cell models like scFoundation and Geneformer."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Using Matryoshka Representation Learning, developers can also truncate embeddings from 768 down to 512 or 256 dimensions, cutting vector index storage by up to 3x with minimal quality loss.",
+        "th": "Using Matryoshka Representation Learning, developers can also truncate embeddings from 768 down to 512 or 256 dimensions, cutting vector index storage by up to 3x with minimal quality loss."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Find full evaluation metrics and protocols in the EmbeddingGemma for Biomedicine model card.",
+        "th": "Find full evaluation metrics and protocols in the EmbeddingGemma for Biomedicine model card."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EmbeddingGemma_BioMed_Blog-Table.width-1200.format-webp.webp",
+      "alt": "EmbeddingGemma for biomedicine evaluation metrics and protocols."
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Unlocking information retrieval across the world",
+        "th": "Unlocking information retrieval across the world"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A retrieval model is only as valuable as the clinical workflows it supports. When paired with MedGemma 2, EmbeddingGemma for Biomedicine acts as a verifiable retrieval layer. Every retrieved chart entry, guideline, or prior study stays traceable to its source document.",
+        "th": "A retrieval model is only as valuable as the clinical workflows it supports. When paired with MedGemma 2, EmbeddingGemma for Biomedicine acts as a verifiable retrieval layer. Every retrieved chart entry, guideline, or prior study stays traceable to its source document."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Across all 10 clinical and multimodal RAG benchmarks in the model card, retrieving with EmbeddingGemma for Biomedicine improved MedGemma 2 26B A4B over no retrieval. On our synthetic longitudinal health-record question-answering benchmark, MedGemma 2 reached 95.0% accuracy using only the top five records retrieved by EmbeddingGemma for Biomedicine, approaching the 97.4% upper bound achieved when providing all relevant records directly. It also boosted performance across medical imaging tasks, including ophthalmology and dermatology.",
+        "th": "Across all 10 clinical and multimodal RAG benchmarks in the model card, retrieving with EmbeddingGemma for Biomedicine improved MedGemma 2 26B A4B over no retrieval. On our synthetic longitudinal health-record question-answering benchmark, MedGemma 2 reached 95.0% accuracy using only the top five records retrieved by EmbeddingGemma for Biomedicine, approaching the 97.4% upper bound achieved when providing all relevant records directly. It also boosted performance across medical imaging tasks, including ophthalmology and dermatology."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ecosystem developers, like Crane AI Labs in Uganda, are building with EmbeddingGemma for Biomedicine to power offline, on-device retrieval, helping frontline health workers search national clinical guidelines, referral notes, and clinical imagery without an internet connection.",
+        "th": "Ecosystem developers, like Crane AI Labs in Uganda, are building with EmbeddingGemma for Biomedicine to power offline, on-device retrieval, helping frontline health workers search national clinical guidelines, referral notes, and clinical imagery without an internet connection."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "See it in action",
+        "th": "See it in action"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Illustrative chest X-ray classification demo built with EmbeddingGemma for Biomedicine, matching images to text prompts with real-time threshold tuning.",
+        "th": "Illustrative chest X-ray classification demo built with EmbeddingGemma for Biomedicine, matching images to text prompts with real-time threshold tuning."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To see how local search, retrieval, and classification work in practice, you can explore four interactive demos:",
+        "th": "To see how local search, retrieval, and classification work in practice, you can explore four interactive demos:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "CXR Classification: Explore an illustrative demo that matches chest X-rays to clinical text prompts or trains a lightweight classifier in the browser on EmbeddingGemma for Biomedicine embeddings.",
+        "th": "CXR Classification: Explore an illustrative demo that matches chest X-rays to clinical text prompts or trains a lightweight classifier in the browser on EmbeddingGemma for Biomedicine embeddings."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Similar Case Search: Search across chest X-ray, four-view mammography, and multi-photo dermatology archives using image or clinical text embeddings. Surface and compare visually and clinically similar cases side by side.",
+        "th": "Similar Case Search: Search across chest X-ray, four-view mammography, and multi-photo dermatology archives using image or clinical text embeddings. Surface and compare visually and clinically similar cases side by side."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Clinical Guideline Search: Explore semantic passage retrieval across hundreds of open-access clinical practice guidelines using preset clinical questions, with matched passages highlighted inside each guideline's full text.",
+        "th": "Clinical Guideline Search: Explore semantic passage retrieval across hundreds of open-access clinical practice guidelines using preset clinical questions, with matched passages highlighted inside each guideline's full text."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Digital Pathology: Explore outlier tissue detection and train a lightweight patch classifier in the browser on a whole-slide histopathology image using EmbeddingGemma for Biomedicine embeddings.",
+        "th": "Digital Pathology: Explore outlier tissue detection and train a lightweight patch classifier in the browser on a whole-slide histopathology image using EmbeddingGemma for Biomedicine embeddings."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Note: Demonstrations are for illustrative purposes only and do not represent finished or approved products.",
+        "th": "Note: Demonstrations are for illustrative purposes only and do not represent finished or approved products."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Ready to build?",
+        "th": "Ready to build?"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Download the model: Available today on Hugging Face, the Gemini platform, and Kaggle under the HAI-DEF Terms of Use, with on-device models available via LiteRT Community on Hugging Face.",
+        "th": "Download the model: Available today on Hugging Face, the Gemini platform, and Kaggle under the HAI-DEF Terms of Use, with on-device models available via LiteRT Community on Hugging Face."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Use your favorite development tools: Supported out of the box across Hugging Face Transformers, Sentence Transformers, LiteRT-LM, vLLM, SGLang, MLX, llama.cpp, and Ollama.",
+        "th": "Use your favorite development tools: Supported out of the box across Hugging Face Transformers, Sentence Transformers, LiteRT-LM, vLLM, SGLang, MLX, llama.cpp, and Ollama."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Read the docs and quickstarts: Visit the HAI-DEF developer site for the model card, documentation, code samples, and quickstart and fine-tuning notebooks.",
+        "th": "Read the docs and quickstarts: Visit the HAI-DEF developer site for the model card, documentation, code samples, and quickstart and fine-tuning notebooks."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Try it offline on your phone: Explore the illustrative Biosafety Docs RAG demo pairing EmbeddingGemma for Biomedicine with MedGemma 2 E4B in Google AI Edge Gallery on Android and iOS.",
+        "th": "Try it offline on your phone: Explore the illustrative Biosafety Docs RAG demo pairing EmbeddingGemma for Biomedicine with MedGemma 2 E4B in Google AI Edge Gallery on Android and iOS."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Google DeepMind",
+        "th": "Google Deep Mind"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "AI",
+        "th": "AI"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Developer tools",
+        "th": "เครื่องมือสำหรับนักพัฒนา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Health",
+        "th": "Health"
+      }
+    }
+  ]
+}

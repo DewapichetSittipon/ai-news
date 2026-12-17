@@ -51,27 +51,6 @@
       }
     },
     {
-      "type": "li",
-      "text": {
-        "en": "Turning contract terms into rules for AI conversations",
-        "th": "เปลี่ยนเงื่อนไขสัญญาให้เป็นกฎสำหรับการสนทนา AI"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Tracing a privacy issue and testing a fix in Codex",
-        "th": "ติดตามปัญหาความเป็นส่วนตัวและทดสอบการแก้ไขใน Codex"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Increasing accuracy with the Decisions API",
-        "th": "เพิ่มความแม่นยำด้วย Decisions API"
-      }
-    },
-    {
       "type": "p",
       "text": {
         "en": "In a healthcare demo from Ollive AI⁠(opens in a new window), someone calls member services. The AI agent answering the phone reads out a member ID without first verifying who’s on the line. Even if it gives the right number, it may be giving it to the wrong person.",

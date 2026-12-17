@@ -86,20 +86,6 @@
       }
     },
     {
-      "type": "li",
-      "text": {
-        "en": "Finding and verifying vulnerabilities with GPT-6 Cyber",
-        "th": "Finding and verifying vulnerabilities with GPT-6 Cyber"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Architectural hardening and variant scanning",
-        "th": "Architectural hardening and variant scanning"
-      }
-    },
-    {
       "type": "p",
       "text": {
         "en": "Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.",

@@ -1,183 +1,13 @@
 {
-  "generatedAt": "2026-12-17T07:57:46.352Z",
+  "generatedAt": "2026-12-17T14:51:48.529Z",
   "items": [
-    {
-      "id": "anthropic__joint-statement-cryptography",
-      "slug": "joint-statement-cryptography",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__risk-report-updates",
-      "slug": "risk-report-updates",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
-      "title": {
-        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "th": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
-      },
-      "summary": {
-        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-        "th": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
-      }
-    },
-    {
-      "id": "anthropic__features",
-      "slug": "features",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/features",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Features",
-        "th": "Features"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__model-hardware-standard-arm",
-      "slug": "model-hardware-standard-arm",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
-      "title": {
-        "en": "Advancing the Model Hardware Standard with Arm",
-        "th": "Advancing the Model Hardware Standard with Arm"
-      },
-      "summary": {
-        "en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-        "th": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
-      }
-    },
-    {
-      "id": "anthropic__disrupting-deceptive-recruitment-russia",
-      "slug": "disrupting-deceptive-recruitment-russia",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-      "title": {
-        "en": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-        "th": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
-      },
-      "summary": {
-        "en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-        "th": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-      }
-    },
-    {
-      "id": "anthropic__security",
-      "slug": "security",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/security",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Security",
-        "th": "Security"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__policy-principles-embedded-evaluators",
-      "slug": "policy-principles-embedded-evaluators",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
-      "title": {
-        "en": "Policy principles for embedding independent evaluators in frontier AI companies",
-        "th": "Policy principles for embedding independent evaluators in frontier AI companies"
-      },
-      "summary": {
-        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-        "th": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
-      }
-    },
-    {
-      "id": "anthropic__policy",
-      "slug": "policy",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/policy",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Policy",
-        "th": "Policy"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__joint-statement-post-quantum-cryptography",
-      "slug": "joint-statement-post-quantum-cryptography",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Joint statement on transition to post-quantum cryptography",
-        "th": "Joint statement on transition to post-quantum cryptography"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__ipo-close",
-      "slug": "ipo-close",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-        "th": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
-      },
-      "summary": {
-        "en": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-        "th": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
-      }
-    },
     {
       "id": "anthropic__anthropic-prices-initial-public-offering",
       "slug": "anthropic-prices-initial-public-offering",
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic prices initial public offering",
@@ -194,7 +24,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/roadshow-launch",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic launches roadshow for proposed initial public offering",
@@ -211,7 +41,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
       "title": {
         "en": "AI for Science expands to foundations and research institutions",
@@ -228,7 +58,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg",
       "title": {
         "en": "Expanding our partnership with GSA to bring Claude to all levels of government",
@@ -245,7 +75,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/partnerships",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Partnerships",
@@ -262,7 +92,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/s1-sec",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic files S-1 with the SEC for proposed initial public offering",
@@ -279,7 +109,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Donating Agent Skills to the Agentic AI Foundation",
@@ -296,7 +126,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/product",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Product",
@@ -313,7 +143,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
       "title": {
         "en": "Open call for guest investigators in the life sciences",
@@ -330,7 +160,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
@@ -347,7 +177,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/public-benefit-fund",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
       "title": {
         "en": "Investing in the public benefit",
@@ -364,7 +194,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
       "title": {
         "en": "An update on independent evaluators",
@@ -381,7 +211,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/2026-us-midterms",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
       "title": {
         "en": "Preparing for the 2026 US midterms",
@@ -398,7 +228,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/safeguards",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Safeguards",
@@ -415,7 +245,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/singapore-office-opening",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
@@ -432,7 +262,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/distillation-defenses",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/8c43ae859fe55c00a4b42a1c71e269ad55f95f99.jpg",
       "title": {
         "en": "Strengthening our defenses against distillation attacks",
@@ -449,7 +279,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg",
       "title": {
         "en": "Introducing the Anthropic Cyber Mission",
@@ -466,7 +296,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/2026-usage-policy-update",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "2026 Usage Policy update",
@@ -483,7 +313,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/genesis-mission-commitment",
       "category": "News",
-      "date": "2026-12-17T07:56:37.994Z",
+      "date": "2026-12-17T14:49:52.163Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Building on our commitment to American scientific discovery",
@@ -500,7 +330,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/announcements",
       "category": "News",
-      "date": "2026-12-17T07:56:37.993Z",
+      "date": "2026-12-17T14:49:52.162Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Announcements",
@@ -509,6 +339,210 @@
       "summary": {
         "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
         "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__joint-statement-cryptography",
+      "slug": "joint-statement-cryptography",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__risk-report-updates",
+      "slug": "risk-report-updates",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+      "title": {
+        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "th": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+      },
+      "summary": {
+        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "th": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+      }
+    },
+    {
+      "id": "anthropic__features",
+      "slug": "features",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/features",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Features",
+        "th": "Features"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__model-hardware-standard-arm",
+      "slug": "model-hardware-standard-arm",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "title": {
+        "en": "Advancing the Model Hardware Standard with Arm",
+        "th": "Advancing the Model Hardware Standard with Arm"
+      },
+      "summary": {
+        "en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+        "th": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+      }
+    },
+    {
+      "id": "anthropic__disrupting-deceptive-recruitment-russia",
+      "slug": "disrupting-deceptive-recruitment-russia",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+      "title": {
+        "en": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+        "th": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+      },
+      "summary": {
+        "en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+        "th": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+      }
+    },
+    {
+      "id": "anthropic__security",
+      "slug": "security",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/security",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Security",
+        "th": "Security"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__policy-principles-embedded-evaluators",
+      "slug": "policy-principles-embedded-evaluators",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+      "title": {
+        "en": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "th": "Policy principles for embedding independent evaluators in frontier AI companies"
+      },
+      "summary": {
+        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+        "th": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+      }
+    },
+    {
+      "id": "anthropic__policy",
+      "slug": "policy",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/policy",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Policy",
+        "th": "Policy"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__joint-statement-post-quantum-cryptography",
+      "slug": "joint-statement-post-quantum-cryptography",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Joint statement on transition to post-quantum cryptography",
+        "th": "Joint statement on transition to post-quantum cryptography"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__ipo-close",
+      "slug": "ipo-close",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "category": "News",
+      "date": "2026-12-17T14:49:52.162Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+        "th": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
+      },
+      "summary": {
+        "en": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+        "th": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
+      }
+    },
+    {
+      "id": "google-ai__ai-creativity-artists-lessons-2026",
+      "slug": "ai-creativity-artists-lessons-2026",
+      "source": "google-ai",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "category": "AI",
+      "date": "2026-12-17T14:00:00.000Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+      "title": {
+        "en": "What artists taught us about creative tools in 2026",
+        "th": "What artists taught us about creative tools in 2026"
+      },
+      "summary": {
+        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are",
+        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are"
+      }
+    },
+    {
+      "id": "openai__perfectted",
+      "slug": "perfectted",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "category": "News",
+      "date": "2026-12-17T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "PerfectTed is making AI everyone’s advantage",
+        "th": "PerfectTed is making AI everyone’s advantage"
+      },
+      "summary": {
+        "en": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+        "th": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
       }
     },
     {
@@ -665,23 +699,6 @@
       }
     },
     {
-      "id": "openai__dynamic-weird-machine-programming",
-      "slug": "dynamic-weird-machine-programming",
-      "source": "openai",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "category": "Research",
-      "date": "2026-12-15T18:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Dynamic Weird Machine Programming",
-        "th": "Dynamic Weird Machine Programming"
-      },
-      "summary": {
-        "en": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-        "th": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
-      }
-    },
-    {
       "id": "openai__the-judgement-bubble",
       "slug": "the-judgement-bubble",
       "source": "openai",
@@ -696,6 +713,23 @@
       "summary": {
         "en": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
         "th": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>"
+      }
+    },
+    {
+      "id": "openai__dynamic-weird-machine-programming",
+      "slug": "dynamic-weird-machine-programming",
+      "source": "openai",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "Research",
+      "date": "2026-12-15T18:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Dynamic Weird Machine Programming",
+        "th": "Dynamic Weird Machine Programming"
+      },
+      "summary": {
+        "en": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+        "th": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>"
       }
     },
     {
@@ -971,20 +1005,20 @@
       }
     },
     {
-      "id": "openai__ollive-ai-decisions-api",
-      "slug": "ollive-ai-decisions-api",
+      "id": "openai__coderabbit-design-production-codex",
+      "slug": "coderabbit-design-production-codex",
       "source": "openai",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "category": "News",
       "date": "2026-12-14T00:00:00.000Z",
       "image": null,
       "title": {
-        "en": "Ollive AI keeps agents in check with the Decisions API and Codex",
-        "th": "Ollive AI ช่วยให้เจ้าหน้าที่ตรวจสอบด้วย Decisions API และ Codex"
+        "en": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "th": "ที่ CodeRabbit นักออกแบบเปลี่ยนแนวคิดให้เป็นซอฟต์แวร์ด้วย Codex"
       },
       "summary": {
-        "en": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
-        "th": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
+        "en": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
+        "th": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>"
       }
     },
     {
@@ -1005,20 +1039,20 @@
       }
     },
     {
-      "id": "openai__coderabbit-design-production-codex",
-      "slug": "coderabbit-design-production-codex",
+      "id": "openai__ollive-ai-decisions-api",
+      "slug": "ollive-ai-decisions-api",
       "source": "openai",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "category": "News",
       "date": "2026-12-14T00:00:00.000Z",
       "image": null,
       "title": {
-        "en": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "th": "ที่ CodeRabbit นักออกแบบเปลี่ยนแนวคิดให้เป็นซอฟต์แวร์ด้วย Codex"
+        "en": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "th": "Ollive AI ช่วยให้เจ้าหน้าที่ตรวจสอบด้วย Decisions API และ Codex"
       },
       "summary": {
-        "en": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
-        "th": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>"
+        "en": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
+        "th": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
       }
     },
     {
@@ -1906,23 +1940,6 @@
       }
     },
     {
-      "id": "openai__momentic",
-      "slug": "momentic",
-      "source": "openai",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "category": "Startup",
-      "date": "2026-12-02T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Momentic builds software tests that adapt as products change",
-        "th": "Momentic builds software tests that adapt as products change"
-      },
-      "summary": {
-        "en": "<p>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</p>",
-        "th": "<p>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</p>"
-      }
-    },
-    {
       "id": "openai__bringing-dots-to-more-people-in-chatgpt",
       "slug": "bringing-dots-to-more-people-in-chatgpt",
       "source": "openai",
@@ -1937,6 +1954,23 @@
       "summary": {
         "en": "<p>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</p>",
         "th": "<p>Dots พร้อมให้บริการแล้วกับ ChatGPT Plus ทั่วโลก รับผู้ช่วยเชิงรุกที่จัดการงานในแต่ละวัน ทำงานในแอปของคุณ และช่วยเหลือที่บ้านและที่ทำงาน</p>"
+      }
+    },
+    {
+      "id": "openai__momentic",
+      "slug": "momentic",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "category": "Startup",
+      "date": "2026-12-02T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Momentic builds software tests that adapt as products change",
+        "th": "Momentic builds software tests that adapt as products change"
+      },
+      "summary": {
+        "en": "<p>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</p>",
+        "th": "<p>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</p>"
       }
     },
     {
@@ -2093,23 +2127,6 @@
       }
     },
     {
-      "id": "openai__netomi-2026",
-      "slug": "netomi-2026",
-      "source": "openai",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "category": "Startup",
-      "date": "2026-11-30T08:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Netomi unlocks the agentic web for the enterprise",
-        "th": "Netomi unlocks the agentic web for the enterprise"
-      },
-      "summary": {
-        "en": "<p>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</p>",
-        "th": "<p>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</p>"
-      }
-    },
-    {
       "id": "huggingface__agent-evals-on-the-hub",
       "slug": "agent-evals-on-the-hub",
       "source": "huggingface",
@@ -2192,23 +2209,6 @@
       "summary": {
         "en": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
         "th": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
-      }
-    },
-    {
-      "id": "google-ai__gemini-golden-state",
-      "slug": "gemini-golden-state",
-      "source": "google-ai",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "category": "Gemini",
-      "date": "2026-11-24T16:00:00.000Z",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-      "title": {
-        "en": "How Gemini is changing the game for Golden State's organization and fans.",
-        "th": "How Gemini is changing the game for Golden State's organization and fans."
-      },
-      "summary": {
-        "en": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\">Google Gemini partners with Golden State to power fan experiences and business operations for the Wa",
-        "th": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\">Google Gemini partners with Golden State to power fan experiences and business operations for the Wa"
       }
     },
     {

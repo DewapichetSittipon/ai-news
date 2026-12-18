@@ -1,0 +1,1211 @@
+{
+  "id": "openai__how-we-built-intelligent-ui",
+  "slug": "how-we-built-intelligent-ui",
+  "source": "openai",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "category": "Engineering",
+  "date": "2026-12-18T08:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "How we built Intelligent UI in ChatGPT",
+    "th": "How we built Intelligent UI in ChatGPT"
+  },
+  "summary": {
+    "en": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+    "th": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 18, 2026",
+        "th": "December 18, 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By Andrew Chen and Ethan Kay, Members of Technical Staff",
+        "th": "By Andrew Chen and Ethan Kay, Members of Technical Staff"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Moving beyond Markdown",
+        "th": "Moving beyond Markdown"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Creating a new response formatThe format supports highly expressive and interactive answersFamiliar syntax lets us focus training on judgmentGood defaults give the model fewer decisions to get rightRich answers can be token-efficientAnswers can be useful while incompleteHTML gives the model an escape hatch",
+        "th": "Creating a new response formatThe format supports highly expressive and interactive answersFamiliar syntax lets us focus training on judgmentGood defaults give the model fewer decisions to get rightRich answers can be token-efficientAnswers can be useful while incompleteHTML gives the model an escape hatch"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The format supports highly expressive and interactive answers",
+        "th": "The format supports highly expressive and interactive answers"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Familiar syntax lets us focus training on judgment",
+        "th": "Familiar syntax lets us focus training on judgment"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Good defaults give the model fewer decisions to get right",
+        "th": "Good defaults give the model fewer decisions to get right"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Rich answers can be token-efficient",
+        "th": "Rich answers can be token-efficient"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Answers can be useful while incomplete",
+        "th": "Answers can be useful while incomplete"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "HTML gives the model an escape hatch",
+        "th": "HTML gives the model an escape hatch"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "How ChatGPT renders an answerThe server-side compiler builds a program for each responseThe client runtime manages execution, state, and interactionPlatform-native renderers adapt the same answer to each platform",
+        "th": "How ChatGPT renders an answerThe server-side compiler builds a program for each responseThe client runtime manages execution, state, and interactionPlatform-native renderers adapt the same answer to each platform"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The server-side compiler builds a program for each response",
+        "th": "The server-side compiler builds a program for each response"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The client runtime manages execution, state, and interaction",
+        "th": "The client runtime manages execution, state, and interaction"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Platform-native renderers adapt the same answer to each platform",
+        "th": "Platform-native renderers adapt the same answer to each platform"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "A new vision for software",
+        "th": "A new vision for software"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action.",
+        "th": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch.",
+        "th": "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Why do star trails curve?",
+        "th": "Why do star trails curve?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Why do star trails curve?",
+        "th": "Why do star trails curve?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Star trails curve because Earth rotates.",
+        "th": "Star trails curve because Earth rotates."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Exposure time",
+        "th": "Exposure time"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "15 min",
+        "th": "15 min"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What changed in this draft?",
+        "th": "What changed in this draft?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "What changed in this draft?",
+        "th": "What changed in this draft?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Launch moves to Thursday, and Support now signs off.",
+        "th": "Launch moves to Thursday, and Support now signs off."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The beta opens Tuesday Thursday. Get approval from Design and Support before launch. Invite 50 teams.",
+        "th": "The beta opens Tuesday Thursday. Get approval from Design and Support before launch. Invite 50 teams."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams.",
+        "th": "The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams.",
+        "th": "The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Teach me to clap three against two.",
+        "th": "Teach me to clap three against two."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Teach me to clap three against two.",
+        "th": "Teach me to clap three against two."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We’ll use your left hand for 2 and right hand for 3.",
+        "th": "We’ll use your left hand for 2 and right hand for 3."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Left hand",
+        "th": "Left hand"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Right hand",
+        "th": "Right hand"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Scale my recipe from 3 bagels to 7.",
+        "th": "Scale my recipe from 3 bagels to 7."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Scale my recipe from 3 bagels to 7.",
+        "th": "Scale my recipe from 3 bagels to 7."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For 7 bagels, multiply the 3-bagel recipe by 7/3.",
+        "th": "For 7 bagels, multiply the 3-bagel recipe by 7/3."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Bread flour",
+        "th": "Bread flour"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Water",
+        "th": "Water"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Salt",
+        "th": "Salt"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "When are we both awake?",
+        "th": "When are we both awake?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "When are we both awake?",
+        "th": "When are we both awake?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "With 7 am–11 pm days, you overlap for 8 hours.",
+        "th": "With 7 am–11 pm days, you overlap for 8 hours."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "San Francisco · PDT",
+        "th": "San Francisco · PDT"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Awake",
+        "th": "Awake"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "London · BST",
+        "th": "London · BST"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Awake",
+        "th": "Awake"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "San Francisco",
+        "th": "San Francisco"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "London",
+        "th": "London"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Both awake",
+        "th": "Both awake"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Plot my last eight 5Ks.",
+        "th": "Plot my last eight 5Ks."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Plot my last eight 5Ks.",
+        "th": "Plot my last eight 5Ks."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "You’ve gone from 28:10 to 25:40.",
+        "th": "You’ve gone from 28:10 to 25:40."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Selected run",
+        "th": "Selected run"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Versus first run",
+        "th": "Versus first run"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "2:30 faster",
+        "th": "2:30 faster"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Moving beyond Markdown",
+        "th": "Moving beyond Markdown"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance.",
+        "th": "For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses:",
+        "th": "Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result.",
+        "th": "HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result.",
+        "th": "HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious.",
+        "th": "On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious.",
+        "th": "On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward.",
+        "th": "HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.",
+        "th": "Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Compare Sunday’s weather in Seattle and Portland",
+        "th": "Compare Sunday’s weather in Seattle and Portland"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Before · Prebuilt answer cards",
+        "th": "Before · Prebuilt answer cards"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Both cities look cool on Sunday, with Portland a few degrees warmer than Seattle.",
+        "th": "Both cities look cool on Sunday, with Portland a few degrees warmer than Seattle."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "53°",
+        "th": "53°"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Patchy Fog then Partly Sunny",
+        "th": "Patchy Fog then Partly Sunny"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-MbEFtYT6lvV81ojeSIJsA/0786b89013e16228eda1c66316bc473e/weather-0.png",
+      "alt": "Partly Sunny"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-MbEFtYT6lvV81ojeSIJsA/0786b89013e16228eda1c66316bc473e/weather-0.png",
+      "alt": "Patchy Fog then Partly Sunny"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-4GtMOmHjuErDTVAQptyyPy/15e367ebdfafe759f791331d377a796f/weather-1.png",
+      "alt": "Mostly Cloudy"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-4GtMOmHjuErDTVAQptyyPy/15e367ebdfafe759f791331d377a796f/weather-1.png",
+      "alt": "Mostly Cloudy"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-7atAzXSfqcSJxCion0BnXH/1925c2f980b2c97645ccfb4b18a1a5c1/weather-2.png",
+      "alt": "Chance Light Rain"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-7atAzXSfqcSJxCion0BnXH/1925c2f980b2c97645ccfb4b18a1a5c1/weather-2.png",
+      "alt": "Chance Light Rain"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-7atAzXSfqcSJxCion0BnXH/1925c2f980b2c97645ccfb4b18a1a5c1/weather-2.png",
+      "alt": "Light Rain Likely"
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "56°",
+        "th": "56°"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Areas Of Fog then Mostly Sunny",
+        "th": "Areas Of Fog then Mostly Sunny"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-MbEFtYT6lvV81ojeSIJsA/0786b89013e16228eda1c66316bc473e/weather-0.png",
+      "alt": "Partly Sunny"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-MbEFtYT6lvV81ojeSIJsA/0786b89013e16228eda1c66316bc473e/weather-0.png",
+      "alt": "Areas Of Fog then Mostly Sunny"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-4GtMOmHjuErDTVAQptyyPy/15e367ebdfafe759f791331d377a796f/weather-1.png",
+      "alt": "Patchy Fog then Cloudy"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-4GtMOmHjuErDTVAQptyyPy/15e367ebdfafe759f791331d377a796f/weather-1.png",
+      "alt": "Mostly Cloudy"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-7atAzXSfqcSJxCion0BnXH/1925c2f980b2c97645ccfb4b18a1a5c1/weather-2.png",
+      "alt": "Partly Sunny then Chance Light Rain"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-7atAzXSfqcSJxCion0BnXH/1925c2f980b2c97645ccfb4b18a1a5c1/weather-2.png",
+      "alt": "Chance Light Rain"
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/iui-7atAzXSfqcSJxCion0BnXH/1925c2f980b2c97645ccfb4b18a1a5c1/weather-2.png",
+      "alt": "Light Rain Likely"
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "After · Intelligent UI",
+        "th": "After · Intelligent UI"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For Sunday, both Seattle and Portland are looking pleasantly dry, with sunshine developing through the day. Portland will be slightly warmer and sunnier earlier.",
+        "th": "For Sunday, both Seattle and Portland are looking pleasantly dry, with sunshine developing through the day. Portland will be slightly warmer and sunnier earlier."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Seattle, WA",
+        "th": "Seattle, WA"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Fog → Sun",
+        "th": "Fog → Sun"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Low: 38°F",
+        "th": "Low: 38°F"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Rain chance",
+        "th": "Rain chance"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "2%",
+        "th": "2%"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Best sunshine",
+        "th": "Best sunshine"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "1–5 PM",
+        "th": "1–5 PM"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Portland, OR",
+        "th": "Portland, OR"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Mostly sunny",
+        "th": "Mostly sunny"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Low: 39°F",
+        "th": "Low: 39°F"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Rain chance",
+        "th": "Rain chance"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "3%",
+        "th": "3%"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Best sunshine",
+        "th": "Best sunshine"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "9 AM–5 PM",
+        "th": "9 AM–5 PM"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Winner: Portland",
+        "th": "Winner: Portland"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Warmer: Portland by about 3°F.",
+        "th": "Warmer: Portland by about 3°F."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "More sunshine: Portland, especially in the morning.",
+        "th": "More sunshine: Portland, especially in the morning."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Drier: Both are essentially rain-free.",
+        "th": "Drier: Both are essentially rain-free."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Cooler mornings: Seattle has more persistent fog.",
+        "th": "Cooler mornings: Seattle has more persistent fog."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If you’re planning outdoor activities, Portland has the edge. It’s a better bet for morning walks, brunch patios, and exploring outdoors.",
+        "th": "If you’re planning outdoor activities, Portland has the edge. It’s a better bet for morning walks, brunch patios, and exploring outdoors."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Seattle should be lovely too, but I’d plan outdoor activities for the afternoon once the fog clears.",
+        "th": "Seattle should be lovely too, but I’d plan outdoor activities for the afternoon once the fog clears."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Bottom line: Bring a light jacket in either city. Expect crisp mornings, comfortable afternoons, and very little chance of rain.",
+        "th": "Bottom line: Bring a light jacket in either city. Expect crisp mornings, comfortable afternoons, and very little chance of rain."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our experience trying to build richer answers with Markdown, HTML, and answer cards clarified what we wanted in ChatGPT’s responses:",
+        "th": "Our experience trying to build richer answers with Markdown, HTML, and answer cards clarified what we wanted in ChatGPT’s responses:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The expressive range of HTML to create the right interface for each answer.",
+        "th": "The expressive range of HTML to create the right interface for each answer."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The expressive range of HTML to create the right interface for each answer.",
+        "th": "The expressive range of HTML to create the right interface for each answer."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The polish of answer cards so that even an interface we never anticipated would feel at home in ChatGPT on each platform.",
+        "th": "The polish of answer cards so that even an interface we never anticipated would feel at home in ChatGPT on each platform."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The polish of answer cards so that even an interface we never anticipated would feel at home in ChatGPT on each platform.",
+        "th": "The polish of answer cards so that even an interface we never anticipated would feel at home in ChatGPT on each platform."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "The responsiveness of everyday chat to give users rich answers at the speed they’ve come to expect.",
+        "th": "The responsiveness of everyday chat to give users rich answers at the speed they’ve come to expect."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The responsiveness of everyday chat to give users rich answers at the speed they’ve come to expect.",
+        "th": "The responsiveness of everyday chat to give users rich answers at the speed they’ve come to expect."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our bet with Intelligent UI was that we could do all three: keep the power of HTML and still make it feel fast and polished on every platform, like it was always part of ChatGPT.",
+        "th": "Our bet with Intelligent UI was that we could do all three: keep the power of HTML and still make it feel fast and polished on every platform, like it was always part of ChatGPT."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Creating a new response format",
+        "th": "Creating a new response format"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We kept a few principles in mind when considering our model’s new response format, leading us to a combination of choices that allowed us to balance across multiple independent priorities—factors like expressivity, speed, polish, native feel, familiar syntax, and token efficiency. The result is a format that communicates model intelligence in rich and novel ways.",
+        "th": "We kept a few principles in mind when considering our model’s new response format, leading us to a combination of choices that allowed us to balance across multiple independent priorities—factors like expressivity, speed, polish, native feel, familiar syntax, and token efficiency. The result is a format that communicates model intelligence in rich and novel ways."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Bake sale",
+        "th": "Bake sale"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "The format supports highly expressive and interactive answers",
+        "th": "The format supports highly expressive and interactive answers"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our north star was the expressivity of HTML when needed, with defaults that made even a complex interface look and feel like a natural part of ChatGPT. Simple conversational prompts might call for a text response, while an information-seeking query might call for images, comparisons, diagrams, or a quiz. We needed our response format to have the range to support all of these use cases.",
+        "th": "Our north star was the expressivity of HTML when needed, with defaults that made even a complex interface look and feel like a natural part of ChatGPT. Simple conversational prompts might call for a text response, while an information-seeking query might call for images, comparisons, diagrams, or a quiz. We needed our response format to have the range to support all of these use cases."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Can you show me how the main dimensions of a wristwatch are measured?",
+        "th": "Can you show me how the main dimensions of a wristwatch are measured?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The four main dimensions of a wristwatch are case diameter, lug-to-lug length, case thickness, and lug width. Together, they determine how large a watch looks and how comfortably it fits your wrist.",
+        "th": "The four main dimensions of a wristwatch are case diameter, lug-to-lug length, case thickness, and lug width. Together, they determine how large a watch looks and how comfortably it fits your wrist."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/gpt-6/intelligent-ui/watch-sunset-0d4ab09c35b5/36.jpg",
+      "alt": "Vaer C1 Ceremony"
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/gpt-6/intelligent-ui/watch-sunset-0d4ab09c35b5/40.jpg",
+      "alt": "Fears Brunswick 40 Odyssey Edition"
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/gpt-6/intelligent-ui/watch-sunset-0d4ab09c35b5/44.jpg",
+      "alt": "LIV GX-Diver"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Lug-to-lug length is arguably the most important measurement for fit. Ideally, the lugs should not extend beyond the edges of your wrist. A 42 mm watch with short lugs can actually fit better than a 40 mm watch with long lugs.",
+        "th": "Lug-to-lug length is arguably the most important measurement for fit. Ideally, the lugs should not extend beyond the edges of your wrist. A 42 mm watch with short lugs can actually fit better than a 40 mm watch with long lugs."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Explain to me why the sun appears to set in a different location when I am on the coast in the middle of the year versus the end of the year.",
+        "th": "Explain to me why the sun appears to set in a different location when I am on the coast in the middle of the year versus the end of the year."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The Sun appears to set in different locations throughout the year because of Earth’s 23.4° axial tilt. In the Northern Hemisphere, the Sun sets farther northwest in summer and farther southwest in winter. It sets almost directly west during the spring and autumn equinoxes.",
+        "th": "The Sun appears to set in different locations throughout the year because of Earth’s 23.4° axial tilt. In the Northern Hemisphere, the Sun sets farther northwest in summer and farther southwest in winter. It sets almost directly west during the spring and autumn equinoxes."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Summer: The Northern Hemisphere tilts toward the Sun. The Sun travels a longer, higher path across the sky and sets farther north.",
+        "th": "Summer: The Northern Hemisphere tilts toward the Sun. The Sun travels a longer, higher path across the sky and sets farther north."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Winter: The Northern Hemisphere tilts away from the Sun. The Sun follows a shorter, lower path and sets farther south.",
+        "th": "Winter: The Northern Hemisphere tilts away from the Sun. The Sun follows a shorter, lower path and sets farther south."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Spring and autumn: Neither hemisphere tilts toward the Sun, so it sets approximately due west.",
+        "th": "Spring and autumn: Neither hemisphere tilts toward the Sun, so it sets approximately due west."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Along the San Francisco Bay Area coast, the sunset direction changes by approximately 60° over the course of a year.",
+        "th": "Along the San Francisco Bay Area coast, the sunset direction changes by approximately 60° over the course of a year."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The effect is particularly noticeable on the coast because you have an unobstructed horizon and fixed landmarks against which to compare the Sun’s position each evening.",
+        "th": "The effect is particularly noticeable on the coast because you have an unobstructed horizon and fixed landmarks against which to compare the Sun’s position each evening."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Intelligent UI accomplishes this range of expression by letting the model compose its interfaces with a set of low-level primitive components in JSX syntax, with interactivity through JavaScript. If you squint, this looks like HTML, though instead of HTML’s div and span, you’ll see a set of components we created, such as box and text. Choosing the components’ granularity was consequential—they must be low-level enough that the model can compose an interface we haven’t anticipated, yet abstracted enough that the model doesn’t have to rebuild every detail of a full UI system every time. For interactivity, the model can author JavaScript with familiar React concepts like state, bindings, and callbacks. Here, again, granularity is important. We need fully featured JavaScript with sufficiently powerful state primitives that are appropriate and safe for all platforms.",
+        "th": "Intelligent UI accomplishes this range of expression by letting the model compose its interfaces with a set of low-level primitive components in JSX syntax, with interactivity through JavaScript. If you squint, this looks like HTML, though instead of HTML’s div and span, you’ll see a set of components we created, such as box and text. Choosing the components’ granularity was consequential—they must be low-level enough that the model can compose an interface we haven’t anticipated, yet abstracted enough that the model doesn’t have to rebuild every detail of a full UI system every time. For interactivity, the model can author JavaScript with familiar React concepts like state, bindings, and callbacks. Here, again, granularity is important. We need fully featured JavaScript with sufficiently powerful state primitives that are appropriate and safe for all platforms."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Familiar syntax lets us focus training on judgment",
+        "th": "Familiar syntax lets us focus training on judgment"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It was important for us to build on syntax and programming constructs our models already knew well from pretraining (their broad initial training on text and code). This meant that as we trained each model for Intelligent UI, it could lean more on familiar knowledge and allow us to spend our time teaching it taste and judgment instead of a new syntax. We experimented with many approaches, like more bespoke languages, before leaning heavily into existing standards: Markdown, JSX, and JavaScript, with any deviations carefully restricted to security or latency requirements. Our resulting format is MDX-like but uses our own component library.",
+        "th": "It was important for us to build on syntax and programming constructs our models already knew well from pretraining (their broad initial training on text and code). This meant that as we trained each model for Intelligent UI, it could lean more on familiar knowledge and allow us to spend our time teaching it taste and judgment instead of a new syntax. We experimented with many approaches, like more bespoke languages, before leaning heavily into existing standards: Markdown, JSX, and JavaScript, with any deviations carefully restricted to security or latency requirements. Our resulting format is MDX-like but uses our own component library."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Good defaults give the model fewer decisions to get right",
+        "th": "Good defaults give the model fewer decisions to get right"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We wanted the model to have considerable freedom over how it laid out an answer while keeping the result recognizably ChatGPT. Some visual coherence came from post-training, but we built much of ChatGPT’s style into the components’ defaults. Every component had to look good with no properties set, both on its own and in combination with the other components in an answer.",
+        "th": "We wanted the model to have considerable freedom over how it laid out an answer while keeping the result recognizably ChatGPT. Some visual coherence came from post-training, but we built much of ChatGPT’s style into the components’ defaults. Every component had to look good with no properties set, both on its own and in combination with the other components in an answer."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "These defaults are important in a product that needs to be as fast and polished as ChatGPT. When an engineer builds an interface, they can run it, notice that the spacing looks off, and fix it before shipping. A model building an artifact through a tool loop can do much the same. But an everyday ChatGPT answer starts streaming within seconds, and our users see the interface while the model is still writing it. The more layout, styling, and behavior each component supplies by default, the fewer decisions the model has to get right on that single pass and fewer tokens it has to spend on the details.",
+        "th": "These defaults are important in a product that needs to be as fast and polished as ChatGPT. When an engineer builds an interface, they can run it, notice that the spacing looks off, and fix it before shipping. A model building an artifact through a tool loop can do much the same. But an everyday ChatGPT answer starts streaming within seconds, and our users see the interface while the model is still writing it. The more layout, styling, and behavior each component supplies by default, the fewer decisions the model has to get right on that single pass and fewer tokens it has to spend on the details."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Rich answers can be token-efficient",
+        "th": "Rich answers can be token-efficient"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Both latency and compute cost scale with the number of tokens the model generates, so we had an incentive to make the format token-efficient for both our users and for the infrastructure serving them. For example, both Markdown and component defaults serve dual purposes. Our models are already pretrained on Markdown and Markdown is quite token efficient; strong component defaults ensure good UI style and require fewer tokens to build the interface. Saving tokens here allowed us to spend more tokens where it counted most, on unique layout or interactivity, and made more common answers and layouts fast.",
+        "th": "Both latency and compute cost scale with the number of tokens the model generates, so we had an incentive to make the format token-efficient for both our users and for the infrastructure serving them. For example, both Markdown and component defaults serve dual purposes. Our models are already pretrained on Markdown and Markdown is quite token efficient; strong component defaults ensure good UI style and require fewer tokens to build the interface. Saving tokens here allowed us to spend more tokens where it counted most, on unique layout or interactivity, and made more common answers and layouts fast."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Answers can be useful while incomplete",
+        "th": "Answers can be useful while incomplete"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To ensure that the response is streamable, we auto-close JSX tags and Markdown, allowing us to deliver the content in small chunks and make the response more fluid. This allows components and layout to stream even while they’re only partially written by the model.",
+        "th": "To ensure that the response is streamable, we auto-close JSX tags and Markdown, allowing us to deliver the content in small chunks and make the response more fluid. This allows components and layout to stream even while they’re only partially written by the model."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In model-written HTML responses, any interactivity is often delayed until the JavaScript is written at the end of the response. Users have to wait for that code before they can interact with the answer. In Intelligent UI, we let the model write special delimiters around blocks of JavaScript, so the model can write the minimal code for a control just before the control appears. That lets users interact with one part of the answer while the rest is still streaming.",
+        "th": "In model-written HTML responses, any interactivity is often delayed until the JavaScript is written at the end of the response. Users have to wait for that code before they can interact with the answer. In Intelligent UI, we let the model write special delimiters around blocks of JavaScript, so the model can write the minimal code for a control just before the control appears. That lets users interact with one part of the answer while the rest is still streaming."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "HTML gives the model an escape hatch",
+        "th": "HTML gives the model an escape hatch"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Finally, we knew that some answers would call for capabilities beyond the format we’d designed. For example, a complex game may want a full-featured 3D library, or a chord explorer might benefit from the Web Audio API. For those cases, we let the model write HTML inline, and we pass in ChatGPT’s shared styles so it feels like part of the same answer.",
+        "th": "Finally, we knew that some answers would call for capabilities beyond the format we’d designed. For example, a complex game may want a full-featured 3D library, or a chord explorer might benefit from the Web Audio API. For those cases, we let the model write HTML inline, and we pass in ChatGPT’s shared styles so it feels like part of the same answer."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "How ChatGPT renders an answer",
+        "th": "How ChatGPT renders an answer"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Intelligent UI introduced three new components to the ChatGPT response stack: a server-side compiler that turns the model’s response into a JavaScript program, a client runtime that executes the program and handles user interactions, and platform-native renderers that turn the program’s output into the interface users see and use.",
+        "th": "Intelligent UI introduced three new components to the ChatGPT response stack: a server-side compiler that turns the model’s response into a JavaScript program, a client runtime that executes the program and handles user interactions, and platform-native renderers that turn the program’s output into the interface users see and use."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "The server-side compiler builds a program for each response",
+        "th": "The server-side compiler builds a program for each response"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To support the new level of expressivity afforded to the model, our server compiles the model’s response into a JavaScript program that can be run on each of our clients to display the output.",
+        "th": "To support the new level of expressivity afforded to the model, our server compiles the model’s response into a JavaScript program that can be run on each of our clients to display the output."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The compiler helps answers display faster and feel responsive as they stream. For example, once a JSX start tag is complete, the compiler supplies an implicit end tag so the client can display the component while the model is still writing its children. Compiling on the server also lets us start asynchronous server-side work, like image fetching, as soon as the model requests it. If the model wants to show an image of the Eiffel Tower, it can write a search query where the image belongs in the answer. As soon as that tag is complete, we start the image search while the model continues writing, then patch the result into place when it’s ready.",
+        "th": "The compiler helps answers display faster and feel responsive as they stream. For example, once a JSX start tag is complete, the compiler supplies an implicit end tag so the client can display the component while the model is still writing its children. Compiling on the server also lets us start asynchronous server-side work, like image fetching, as soon as the model requests it. If the model wants to show an image of the Eiffel Tower, it can write a search query where the image belongs in the answer. As soon as that tag is complete, we start the image search while the model continues writing, then patch the result into place when it’s ready."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "The client runtime manages execution, state, and interaction",
+        "th": "The client runtime manages execution, state, and interaction"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Once the compiler sends a program to the client, we need a place to run it. Each client ships with a JavaScript runtime to execute the compiled program, keep track of the answer’s local state, and handle interactions from the user. When the program or state changes, the runtime’s custom reconciler figures out which parts of the interface changed and sends those updates to the renderer to draw.",
+        "th": "Once the compiler sends a program to the client, we need a place to run it. Each client ships with a JavaScript runtime to execute the compiled program, keep track of the answer’s local state, and handle interactions from the user. When the program or state changes, the runtime’s custom reconciler figures out which parts of the interface changed and sends those updates to the renderer to draw."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Because the runtime executes model-authored code, it runs in an isolated sandbox. Running the code directly on chatgpt.com⁠(opens in a new window) would give it the privileges of the page itself, including the ability to change content outside its own answer. The code runs in the sandbox and sends safe UI updates through the runtime to the renderer, which applies them to the answer. The code can also perform actions through a limited API.",
+        "th": "Because the runtime executes model-authored code, it runs in an isolated sandbox. Running the code directly on chatgpt.com⁠(opens in a new window) would give it the privileges of the page itself, including the ability to change content outside its own answer. The code runs in the sandbox and sends safe UI updates through the runtime to the renderer, which applies them to the answer. The code can also perform actions through a limited API."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "As the model streams the program, the user may already be changing its state, and those changes should persist as the rest of the response arrives. For example, if the user moves a slider while the answer is still streaming, the next version of the program shouldn’t send the slider snapping back to its initial value. To preserve this interactivity while streaming, the runtime preserves component identity and state across these updates, so the slider stays where our user left it as the rest of the interface arrives.",
+        "th": "As the model streams the program, the user may already be changing its state, and those changes should persist as the rest of the response arrives. For example, if the user moves a slider while the answer is still streaming, the next version of the program shouldn’t send the slider snapping back to its initial value. To preserve this interactivity while streaming, the runtime preserves component identity and state across these updates, so the slider stays where our user left it as the rest of the interface arrives."
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Platform-native renderers adapt the same answer to each platform",
+        "th": "Platform-native renderers adapt the same answer to each platform"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The majority of ChatGPT conversations start on mobile, and our users expect a high level of polish in a response. We needed to continue meeting that bar with Intelligent UI. This is why for mobile clients, the components are rendered as native views for seamless integration with platform gestures, animations, navigation patterns, overlays, maps, image viewers, and other system-level experiences. Each client takes the updates from the runtime and renders the interface directly within the conversation.",
+        "th": "The majority of ChatGPT conversations start on mobile, and our users expect a high level of polish in a response. We needed to continue meeting that bar with Intelligent UI. This is why for mobile clients, the components are rendered as native views for seamless integration with platform gestures, animations, navigation patterns, overlays, maps, image viewers, and other system-level experiences. Each client takes the updates from the runtime and renders the interface directly within the conversation."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Native rendering also raised a practical question while building Intelligent UI: what happens when we update a component after the app has shipped? When we ship an improved or new component, we want all of our users to be able to benefit from it as soon as possible. We built a system that supports over-the-air updates to our component library, allowing us to deliver new and improved visual experiences to users faster, without requiring a full app update for every change.",
+        "th": "Native rendering also raised a practical question while building Intelligent UI: what happens when we update a component after the app has shipped? When we ship an improved or new component, we want all of our users to be able to benefit from it as soon as possible. We built a system that supports over-the-air updates to our component library, allowing us to deliver new and improved visual experiences to users faster, without requiring a full app update for every change."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Executing model-written code via the runtime and renderer also gave us new security boundaries to defend. For example, letting the model fetch from the runtime could let the model send data outside of ChatGPT. To harden the system, we ran our Daybreak⁠-enabled models in mass automated red-teaming exercises, including attempts to get synthetic data to a honeypot (decoy) endpoint we controlled. Any successful attempts were then hardened until our most sophisticated models could no longer succeed. By virtue of our models’ cyberdefense capabilities and persistence, Intelligent UI is now one of our most tested codebases, despite its increased capability surface area.",
+        "th": "Executing model-written code via the runtime and renderer also gave us new security boundaries to defend. For example, letting the model fetch from the runtime could let the model send data outside of ChatGPT. To harden the system, we ran our Daybreak⁠-enabled models in mass automated red-teaming exercises, including attempts to get synthetic data to a honeypot (decoy) endpoint we controlled. Any successful attempts were then hardened until our most sophisticated models could no longer succeed. By virtue of our models’ cyberdefense capabilities and persistence, Intelligent UI is now one of our most tested codebases, despite its increased capability surface area."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We also used Codex to optimize the performance of this new response stack. Intelligent UI required adding a compiler, runtime, and renderer in the critical path of every ChatGPT request, but in early load tests, turning these on more than doubled server CPU usage on every workload we tried. With Codex agents profiling different parts of the stack in parallel, our engineers landed dozens of sometimes quite subtle optimizations in a few days. By launch, we had reduced the incremental CPU cost to a low single-digit percentage.",
+        "th": "We also used Codex to optimize the performance of this new response stack. Intelligent UI required adding a compiler, runtime, and renderer in the critical path of every ChatGPT request, but in early load tests, turning these on more than doubled server CPU usage on every workload we tried. With Codex agents profiling different parts of the stack in parallel, our engineers landed dozens of sometimes quite subtle optimizations in a few days. By launch, we had reduced the incremental CPU cost to a low single-digit percentage."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "A new vision for software",
+        "th": "A new vision for software"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Intelligent UI opens up the possibility of software that adapts to users in the moment. ChatGPT can create interfaces personalized to each user, tailored to the task at hand, and responsive to how they choose to interact—through text, voice, or touch.",
+        "th": "Intelligent UI opens up the possibility of software that adapts to users in the moment. ChatGPT can create interfaces personalized to each user, tailored to the task at hand, and responsive to how they choose to interact—through text, voice, or touch."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This technology is also changing how we approach product development at OpenAI. Previously, our teams designed, built, and refined sets of interfaces that the model could choose from. With Intelligent UI, the model can design its own interfaces once it understands what you’re trying to do. This fundamentally changes where we invest our product efforts. Now, we build and shape the system that creates these interfaces, teaching models the principles of good design and engineering so they can apply them in situations we never anticipated.",
+        "th": "This technology is also changing how we approach product development at OpenAI. Previously, our teams designed, built, and refined sets of interfaces that the model could choose from. With Intelligent UI, the model can design its own interfaces once it understands what you’re trying to do. This fundamentally changes where we invest our product efforts. Now, we build and shape the system that creates these interfaces, teaching models the principles of good design and engineering so they can apply them in situations we never anticipated."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Looking ahead, as models improve, the interfaces they create can improve with them. Over time, our models will discover more personal and effective ways to communicate with users than we could ever design manually. Intelligent UI is the first step toward this interface to AGI, enabling us to better express the full extent of our models’ intelligence in ChatGPT.",
+        "th": "Looking ahead, as models improve, the interfaces they create can improve with them. Over time, our models will discover more personal and effective ways to communicate with users than we could ever design manually. Intelligent UI is the first step toward this interface to AGI, enabling us to better express the full extent of our models’ intelligence in ChatGPT."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "ChatGPT",
+        "th": "ChatGPT"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Authors",
+        "th": "Authors"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/3PyfDzfjOozLbJnaZIkRLD/6aef080bb4e7d6a6b8a6dc23436848db/gpt-live-art-card.png?w=3840&q=90&fm=webp",
+      "alt": "Continuous voice interaction with GPT Live - art card"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "EngineeringAug 3, 2026",
+        "th": "EngineeringAug 3, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2X23NOb0P4V1KDzUBkeNpl/888204b45a1c84ddfa24c9ed31111a9c/OAI_HabitatPT1_Art_Card_1x1.png?w=3840&q=90&fm=webp",
+      "alt": "Scaling Storage for 1 Billion ChatGPT Users (Part I) card image"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "EngineeringSep 11, 2026",
+        "th": "EngineeringSep 11, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/6ZvTl8ZL23BOhoI6jz0EmR/49d6038b9f92773d4f866f4bfacabdbf/Art_Card__5_.png?w=3840&q=90&fm=webp",
+      "alt": "codex windows > art card"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "EngineeringMay 13, 2026",
+        "th": "EngineeringMay 13, 2026"
+      }
+    }
+  ]
+}

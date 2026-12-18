@@ -325,6 +325,32 @@
       }
     },
     {
+      "type": "img",
+      "src": "https://cdn-avatars.huggingface.co/v1/production/uploads/631bbafc5b628ccf3ceb967c/epoTDcdEnBtLHw6J_iCH0.jpeg",
+      "alt": ""
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A workload I’d like to see on gfx1201: a fixed prompt with an answer check and client-side time to completion, alongside PP512 and TG128.",
+        "th": "A workload I’d like to see on gfx1201: a fixed prompt with an answer check and client-side time to completion, alongside PP512 and TG128."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "I replayed one Spark-X2.6-4B Q4_K_M workload on the R9700 (Vulkan) and compared it with the RTX 5070 (CUDA) baseline. Same GGUF and llama.cpp b12556, 3,867 prompt tokens, zero reused prompt tokens, three repeats per setup. Median decode was 119.69 vs. 105.61 tok/s, but median time to completion was 1.490 vs. 1.462 s. All six answers matched. Different hosts, backends, and output lengths make this a workload comparison, not a GPU ranking.",
+        "th": "I replayed one Spark-X2.6-4B Q4_K_M workload on the R9700 (Vulkan) and compared it with the RTX 5070 (CUDA) baseline. Same GGUF and llama.cpp b12556, 3,867 prompt tokens, zero reused prompt tokens, three repeats per setup. Median decode was 119.69 vs. 105.61 tok/s, but median time to completion was 1.490 vs. 1.462 s. All six answers matched. Different hosts, backends, and output lengths make this a workload comparison, not a GPU ranking."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "That’s why I’d find the completion-time column useful: the faster decode didn’t translate into a faster answer here. Full settings and results: https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF/discussions/21",
+        "th": "That’s why I’d find the completion-time column useful: the faster decode didn’t translate into a faster answer here. Full settings and results: https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF/discussions/21"
+      }
+    },
+    {
       "type": "p",
       "text": {
         "en": "· Sign up or log in to comment",

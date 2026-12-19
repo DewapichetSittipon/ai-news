@@ -1097,13 +1097,6 @@
     {
       "type": "p",
       "text": {
-        "en": "Native rendering also raised a practical question while building Intelligent UI: what happens when we update a component after the app has shipped? When we ship an improved or new component, we want all of our users to be able to benefit from it as soon as possible. We built a system that supports over-the-air updates to our component library, allowing us to deliver new and improved visual experiences to users faster, without requiring a full app update for every change.",
-        "th": "Native rendering also raised a practical question while building Intelligent UI: what happens when we update a component after the app has shipped? When we ship an improved or new component, we want all of our users to be able to benefit from it as soon as possible. We built a system that supports over-the-air updates to our component library, allowing us to deliver new and improved visual experiences to users faster, without requiring a full app update for every change."
-      }
-    },
-    {
-      "type": "p",
-      "text": {
         "en": "Executing model-written code via the runtime and renderer also gave us new security boundaries to defend. For example, letting the model fetch from the runtime could let the model send data outside of ChatGPT. To harden the system, we ran our Daybreak⁠-enabled models in mass automated red-teaming exercises, including attempts to get synthetic data to a honeypot (decoy) endpoint we controlled. Any successful attempts were then hardened until our most sophisticated models could no longer succeed. By virtue of our models’ cyberdefense capabilities and persistence, Intelligent UI is now one of our most tested codebases, despite its increased capability surface area.",
         "th": "Executing model-written code via the runtime and renderer also gave us new security boundaries to defend. For example, letting the model fetch from the runtime could let the model send data outside of ChatGPT. To harden the system, we ran our Daybreak⁠-enabled models in mass automated red-teaming exercises, including attempts to get synthetic data to a honeypot (decoy) endpoint we controlled. Any successful attempts were then hardened until our most sophisticated models could no longer succeed. By virtue of our models’ cyberdefense capabilities and persistence, Intelligent UI is now one of our most tested codebases, despite its increased capability surface area."
       }

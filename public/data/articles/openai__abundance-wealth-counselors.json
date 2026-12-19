@@ -1,0 +1,361 @@
+{
+  "id": "openai__abundance-wealth-counselors",
+  "slug": "abundance-wealth-counselors",
+  "source": "openai",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "category": "News",
+  "date": "2026-12-18T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "th": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+  },
+  "summary": {
+    "en": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+    "th": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 18, 2026",
+        "th": "December 18, 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "th": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/20Fc8jtshi3xDix8DkIKFh/82a40d90bf56b3eb8c2d2cd7ada354ae/abundance-wealth-counselors-cover.png?w=3840&q=90&fm=webp",
+      "alt": "The Abundance wordmark in white over green and ivory sheets of ruled paper."
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Automating everyday tasks with ChatGPT",
+        "th": "Automating everyday tasks with ChatGPT"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Catching issues proactively with dots",
+        "th": "Catching issues proactively with dots"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Managing schedules and tasks with dots",
+        "th": "Managing schedules and tasks with dots"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Building tools the team can use with Codex",
+        "th": "Building tools the team can use with Codex"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Giving advisers more time to focus on clients",
+        "th": "Giving advisers more time to focus on clients"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors⁠(opens in a new window) aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values.",
+        "th": "A person may have an accountant, an attorney, and an investment adviser but still lack a financial plan. Abundance Wealth Counselors⁠(opens in a new window) aims to bring all that advice together and help clients make a plan for building and protecting their wealth in line with their values."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.",
+        "th": "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT⁠(opens in a new window) and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all.",
+        "th": "To manage that workload, Ryan has helped the firm adopt AI, starting with administrative tasks in ChatGPT⁠(opens in a new window) and expanding access as team members found more uses. Today, his team also builds tools with Codex, while his dot, Cayde, helps him stay on top of it all."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Automating everyday tasks with ChatGPT",
+        "th": "Automating everyday tasks with ChatGPT"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork.",
+        "th": "One of the team’s first ChatGPT automations split PDFs containing K-1 tax forms into separate files and named them according to the firm’s naming convention. The team also used ChatGPT to transfer information from retirement-plan administrators’ emails into forms for a custodian, freeing staff from repeatedly copying and pasting between emails and paperwork."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Keeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run.",
+        "th": "Keeping a record of client communications, including who received them, was another task the team used ChatGPT to automate. The firm built a workflow that gathered sent campaigns and recipient information from Mailchimp, packaged the records with Excel templates, and saved them to Box. Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview.",
+        "th": "Ryan’s responsibilities at the firm include producing market update videos for clients in which he interviews portfolio managers about their funds’ performance and investments. He built a set of skills in ChatGPT to help him prepare for each interview."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently.",
+        "th": "Ryan starts by telling ChatGPT who he’s interviewing, who the video is for, and what he wants viewers to take away. He provides background on new guests and specifies any topics he wants to avoid, such as politics or subjects he’s covered recently."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "“Then a team of agents springs to life to put together a comprehensive packet,” Ryan said.",
+        "th": "“Then a team of agents springs to life to put together a comprehensive packet,” Ryan said."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review.",
+        "th": "The packet includes two versions of an interview guide that Ryan shares with his guest. One gives a brief overview of the conversation, while the other includes excerpts from the portfolio manager’s materials and specific talking points. Ryan also gets a packet for his video producer, who uses his own ChatGPT skills to assemble the final video for compliance review."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records.",
+        "th": "A person always reviews AI output, and client-facing material must be checked by a second person before it goes out. The firm also discloses AI use and retains the associated context in client records."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Catching issues proactively with dots",
+        "th": "Catching issues proactively with dots"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts.",
+        "th": "Ryan’s dot, Cayde, operates in the background, viewing incoming messages and flagging what needs his attention. “My dot flagged a time-sensitive email, reviewed the attached spreadsheet, and caught a formula error before it became a problem. I didn’t even have to ask,” Ryan said. He finds Cayde so helpful that he lets its notifications through on his phone and watch, even though he silences most alerts."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "During the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning.",
+        "th": "During the firm’s move to a new custodian, the institution that holds clients’ assets, Cayde helped Ryan follow a stream of emails about forms, signatures, and timing. Ryan wanted to know when batches of documents were ready to go out because other parts of the process depended on them. Cayde surfaced an update that 15 DocuSign envelopes were scheduled to go out the next morning."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation.",
+        "th": "In another case, Ryan had contacted someone to discuss an urgent issue and was awaiting a reply. Cayde spotted an out-of-office response with no backup contact and let Ryan know right away. Cayde then pointed Ryan to another email he could answer to arrange the conversation."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Managing schedules and tasks with dots",
+        "th": "Managing schedules and tasks with dots"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself.",
+        "th": "Ryan needed to set up a group meeting and sent an email with proposed dates. Cayde monitored the replies and proactively pulled the answers into an availability table. Ryan could compare everyone’s availability status without having to reconcile the replies himself."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "When Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date.",
+        "th": "When Ryan has a new task in mind away from his desk, he can also call or text Cayde the details from his phone. Cayde adds the task to the right project in Microsoft Planner, assigns it to Ryan, and includes a checklist, status, and due date."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities.",
+        "th": "Ryan also uses ChatGPT to manage his task list in Microsoft To Do and his inbox and calendar in Outlook. In Obsidian, his note-taking app, ChatGPT can read and update the notes he keeps on meetings he leads and on his own goals and priorities."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed.",
+        "th": "Ryan connects Cayde to his work and personal email and calendars. As treasurer of the Nittany Lion Aquatic Club, a USA Swimming club, he uses his dot to surface time-sensitive questions, including ones that affect payroll. Cayde also tracks returns, warranty credits, and certified mail; for one return, it distinguished delivery from refund processing and notified him when the full refund had been processed."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Driving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week.",
+        "th": "Driving home with his kids after his son’s flag football game, Ryan called Cayde to explain an NFL knockout pool they wanted to play and asked Cayde to set it up. Before they got home, Cayde had emailed Ryan a PDF with the matchups for the rest of the season. Ryan and his son have been filling in their picks each week."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Building tools the team can use with Codex",
+        "th": "Building tools the team can use with Codex"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background.",
+        "th": "Ryan’s first Codex app also grew out of a family project: a spinning wheel to help his son and friends choose birthday-party activities. He transcribed their recorded ideas with ChatGPT and built the app with Codex, showing him he could create software himself without a full-stack development background."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone.",
+        "th": "Ryan now uses Codex at work to bring together notes from reading, conferences, and OneNote for weekly planning. He shares his values and priorities to help distinguish urgent from important work, asks for summaries or next steps, and returns to ongoing sessions from his phone."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts. A Codex skill summarizes those contributions and distributions using transaction data from Tamarac, the firm’s portfolio management platform.",
+        "th": "Codex also helps Abundance’s advisers prepare for client meetings. When reviewing a client’s spending plan, for example, an adviser needs to know how much money has gone into and out of the client’s accounts. A Codex skill summarizes those contributions and distributions using transaction data from Tamarac, the firm’s portfolio management platform."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Through The Abundance Experience, the firm’s internship program, three students known as Catalysts are replacing a tedious onboarding PDF with a redesigned bespoke onboarding experience delivered through an online platform they are building entirely in Codex.",
+        "th": "Through The Abundance Experience, the firm’s internship program, three students known as Catalysts are replacing a tedious onboarding PDF with a redesigned bespoke onboarding experience delivered through an online platform they are building entirely in Codex."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Giving advisers more time to focus on clients",
+        "th": "Giving advisers more time to focus on clients"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Ryan sees another opportunity for AI in the work that happens between client meetings.",
+        "th": "Ryan sees another opportunity for AI in the work that happens between client meetings."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "At Abundance, advisers capture the details of a client conversation or an idea they want the team to act on in what they call a “dictation.” Ryan wants to use AI to make those dictations useful throughout the client relationship.",
+        "th": "At Abundance, advisers capture the details of a client conversation or an idea they want the team to act on in what they call a “dictation.” Ryan wants to use AI to make those dictations useful throughout the client relationship."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare.",
+        "th": "The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For Ryan, it comes back to the same quality he values in his dot. Continuity is part of how Abundance earns its clients’ trust. His goal is to give his small team more time to focus on the relationships behind that work.",
+        "th": "For Ryan, it comes back to the same quality he values in his dot. Continuity is part of how Abundance earns its clients’ trust. His goal is to give his small team more time to focus on the relationships behind that work."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Join the new era of work",
+        "th": "Join the new era of work"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Get OpenAI for Business updates",
+        "th": "Get OpenAI for Business updates"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Product updates, practical guides, upcoming events, and more.",
+        "th": "Product updates, practical guides, upcoming events, and more."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy⁠.",
+        "th": "By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy⁠."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/01pb50tQohDn4kZa58YtWh/2a35d510aa9cfcaae9cec634428e8230/chatham-financial-art-card-getty-texture.png?w=3840&q=90&fm=webp",
+      "alt": "Chatham Financial — Art card, Getty texture"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Oct 2, 2026",
+        "th": "Oct 2, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/4z6thUXYDDAQfggvMdsr6v/bbc20a49d11c5f7b3216fec648214cef/oai_SingularBank_1x1.png?w=3840&q=90&fm=webp",
+      "alt": "Singular Bank 1x1"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "May 6, 2026",
+        "th": "May 6, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/3TRqSWb8TVXtZ9OKYfWKwq/0978d8e0dbb6222294d76c3a12434a53/smart-biz-it-dots-cover-shadow.png?w=3840&q=90&fm=webp",
+      "alt": "Smart Biz iT — Customer story cover with soft shadow"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Nov 30, 2026",
+        "th": "Nov 30, 2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "id": "openai__next-generation-game-development",
+  "slug": "next-generation-game-development",
+  "source": "openai",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "category": "Publication",
+  "date": "2026-12-21T05:44:00.000Z",
+  "image": null,
+  "title": {
+    "en": "The next generation of game development",
+    "th": "การพัฒนาเกมรุ่นต่อไป"
+  },
+  "summary": {
+    "en": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+    "th": "<p>OpenAI ใช้ GPT-Ada เพื่อสร้างเกม 2 เกมในสองสัปดาห์ เราดัดแปลง CRITTERZ ร่วมกับทีมผู้สร้างและสร้าง Bite Size Town ตั้งแต่เริ่มต้น</p>"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 21, 2026",
+        "th": "21 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/ctf-cdn/86171526-9d1e-4a03-b9ec-04ba2f110df8/2c4f55e5-d4ae-4f9e-97c3-9eb4c22f615a.webp",
+      "alt": "Skye, a little monster with shaggy cream fur, curved horns, and bright blue eyes."
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Bringing an animation to life as a gameSkye and the islandTurning the island into a game",
+        "th": "นำแอนิเมชั่นมาสู่ชีวิตในเกมSkye และเกาะเปลี่ยนเกาะให้กลายเป็นเกม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Skye and the island",
+        "th": "สกายและเกาะ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Turning the island into a game",
+        "th": "เปลี่ยนเกาะให้เป็นเกม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Building an original game in Unreal EngineGame ideationAsset creation, scaling, and physics",
+        "th": "การสร้างเกมต้นฉบับใน Unreal Engine แนวคิดของเกม การสร้างสินทรัพย์ การปรับขนาด และฟิสิกส์"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Game ideation",
+        "th": "ความคิดของเกม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Asset creation, scaling, and physics",
+        "th": "การสร้างสินทรัพย์ การปรับขนาด และฟิสิกส์"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "From concept art to animated characters3D charactersAnimationsVisual effects",
+        "th": "จากแนวคิดศิลปะไปจนถึงตัวละครที่เคลื่อนไหวได้ ตัวละคร 3 มิติแอนิเมชั่นเอฟเฟกต์ภาพ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "3D characters",
+        "th": "ตัวละคร 3 มิติ"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Animations",
+        "th": "ภาพเคลื่อนไหว"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Visual effects",
+        "th": "เอฟเฟ็กต์ภาพ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.",
+        "th": "เวลาและค่าใช้จ่ายในการสร้างเกมมักจะเป็นตัวกำหนดว่าแนวคิดใดที่จะได้รับการสำรวจและคุณสมบัติใดจะได้รับการพัฒนา ด้วยโมเดล AI ล่าสุดของเรา นักพัฒนาเกมสามารถทดสอบแนวคิดได้มากขึ้นโดยใช้เวลาน้อยลง ดำเนินโครงการที่มีความทะเยอทะยานมากขึ้น และใช้เวลามากขึ้นในการปรับแต่งสิ่งที่ทำให้เกมน่าเล่น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Through OpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.",
+        "th": "เราช่วยให้บริษัทและองค์กรวิจัยที่ได้รับการคัดเลือกเข้าถึงความสามารถ AI ขั้นสูงสุดของเราได้ผ่าน OpenAI Voyager⁠ แบบจำลองแรกที่เรากำลังเผยแพร่ผ่านโปรแกรม Voyager GPT‑Ada สามารถสร้างโลก 3 มิติที่สมจริงและแก้ไขได้อย่างเต็มที่มากขึ้น พวกเขาสามารถจัดการงานด้านเทคนิคส่วนใหญ่ที่เกี่ยวข้องกับการสร้างโลกเหล่านั้นได้ ในขณะเดียวกันก็ให้ศิลปินควบคุมทุกสิ่งทุกอย่างได้อย่างแม่นยำ ตั้งแต่การเคลื่อนที่ของตัวละครไปจนถึงแสงที่ส่องผ่านห้อง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.",
+        "th": "เพื่อสำรวจว่าความสามารถเหล่านี้มีความหมายต่อนักพัฒนาเกมและสตูดิโอแอนิเมชันอย่างไร เราใช้ GPT‑Ada เพื่อสร้างเกมสองเกม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Alongside filmmakers at Native Foreign⁠(opens in a new window) and Amersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.",
+        "th": "นอกจากผู้สร้างภาพยนตร์ที่ Native Foreign⁠(opens in a new window) และ Amersia⁠(opens in a new window) แล้ว เราก็ได้เปลี่ยนโลกของภาพยนตร์แอนิเมชั่น CRITTERZ ที่กำลังจะเข้าฉายของพวกเขาให้กลายเป็นเกมที่สามารถเล่นได้ GPT‑Ada ใช้ฟุตเทจและคอนเซ็ปอาร์ตจากการผลิตสร้างตัวละครและสภาพแวดล้อมของภาพยนตร์ขึ้นมาใหม่ และทำให้พวกเขาเคลื่อนไหวในสถานการณ์ใหม่"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Alongside filmmakers at Native Foreign⁠(opens in a new window) and Amersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.",
+        "th": "นอกจากผู้สร้างภาพยนตร์ที่ Native Foreign⁠(opens in a new window) และ Amersia⁠(opens in a new window) แล้ว เราก็ได้เปลี่ยนโลกของภาพยนตร์แอนิเมชั่น CRITTERZ ที่กำลังจะเข้าฉายของพวกเขาให้กลายเป็นเกมที่สามารถเล่นได้ GPT‑Ada ใช้ฟุตเทจและคอนเซ็ปอาร์ตจากการผลิตสร้างตัวละครและสภาพแวดล้อมของภาพยนตร์ขึ้นมาใหม่ และทำให้พวกเขาเคลื่อนไหวในสถานการณ์ใหม่"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "At OpenAI, a small team built an original game from scratch in Unreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.",
+        "th": "ที่ OpenAI ทีมเล็กๆ ได้สร้างเกมต้นฉบับตั้งแต่เริ่มต้นใน Unreal Engine (เปิดในหน้าต่างใหม่) โดยอาศัยสิ่งที่เราเรียนรู้จากผู้เชี่ยวชาญของ Epic Games ทีมงานได้ทดสอบต้นแบบหลายสิบชิ้นด้วย GPT‑Ada และสร้างโลกที่ผู้เล่นสามารถแยกชิ้นส่วนที่จำลองขึ้นเป็นชิ้นๆ ได้หลายร้อยชิ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "At OpenAI, a small team built an original game from scratch in Unreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.",
+        "th": "ที่ OpenAI ทีมเล็กๆ ได้สร้างเกมต้นฉบับตั้งแต่เริ่มต้นใน Unreal Engine (เปิดในหน้าต่างใหม่) โดยอาศัยสิ่งที่เราเรียนรู้จากผู้เชี่ยวชาญของ Epic Games ทีมงานได้ทดสอบต้นแบบหลายสิบชิ้นด้วย GPT‑Ada และสร้างโลกที่ผู้เล่นสามารถแยกชิ้นส่วนที่จำลองขึ้นเป็นชิ้นๆ ได้หลายร้อยชิ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.",
+        "th": "สำหรับสตูดิโอเกม การสร้างต้นแบบที่รวดเร็วยิ่งขึ้นช่วยให้นักพัฒนามีอิสระในการสร้างสรรค์มากขึ้นในการสำรวจแนวคิดไปพร้อมๆ กัน สำหรับผู้สร้างภาพยนตร์ มันสามารถทำให้การพัฒนาเกมควบคู่ไปกับภาพยนตร์เป็นไปได้ในทางปฏิบัติ โดยแต่ละคนจะแจ้งให้อีกฝ่ายทราบเมื่อเรื่องราวพัฒนาขึ้น"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Here’s what we learned while building two games in two weeks.",
+        "th": "นี่คือสิ่งที่เราเรียนรู้ขณะสร้างเกมสองเกมในสองสัปดาห์"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Bringing an animation to life as a game",
+        "th": "นำแอนิเมชั่นมาสู่ชีวิตในรูปแบบเกม"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Download CRITTERZ for Mac(opens in a new window)",
+        "th": "ดาวน์โหลด CRITTERZ สำหรับ Mac(เปิดในหน้าต่างใหม่)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Download CRITTERZ for Windows(opens in a new window)",
+        "th": "ดาวน์โหลด CRITTERZ สำหรับ Windows(เปิดในหน้าต่างใหม่)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.",
+        "th": "หมายเหตุ: เกม CRITTERZ เป็นเพียงตัวอย่างการวิจัย ประสิทธิภาพอาจแตกต่างกันไป และเกมอาจไม่ทำงานบนอุปกรณ์ทั้งหมด ขนาดไฟล์ประมาณ 1.8 GB"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.",
+        "th": "Native Foreign สตูดิโอเบื้องหลังแอนิเมชันขนาดสั้น CRITTERZ กำลังพัฒนาแอนิเมชันขนาดยาวร่วมกับ Amersia ในความร่วมมือกับผู้สร้างภาพยนตร์ ทีมเล็กๆ ของ OpenAI ใช้ฟุตเทจและคอนเซ็ปอาร์ตจากการผลิตเพื่อสร้างเกาะของภาพยนตร์ขึ้นมาใหม่ใน Unreal Engine โดยใช้ GPT‑Ada"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.",
+        "th": "การนำภาพยนตร์แอนิเมชั่นมาปรับใช้ในเกมจำเป็นต้องสร้างโลกที่ผู้เล่นสามารถสำรวจได้จากทุกมุมและตัวละครที่สามารถตอบสนองต่อสถานการณ์ที่ผู้สร้างภาพยนตร์ไม่เคยสร้างเป็นภาพเคลื่อนไหวได้ ความก้าวหน้าของ GPT‑Ada ในการทำความเข้าใจวิดีโอ การสร้างแบบจำลอง 3 มิติ และแอนิเมชันช่วยให้เราทำเช่นนี้ได้ ในขณะเดียวกันก็รักษาสไตล์ภาพและบุคลิกของภาพยนตร์ต้นฉบับไว้"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Skye and the island",
+        "th": "สกายและเกาะ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We wanted players to recognize Skye, the film’s main character, from her first few steps.",
+        "th": "เราต้องการให้ผู้เล่นจดจำ Skye ซึ่งเป็นตัวละครหลักของภาพยนตร์ตั้งแต่ก้าวแรกๆ ของเธอ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves.",
+        "th": "จากคลิปจากภาพยนตร์และคอนเซ็ปต์อาร์ต 2 มิติ GPT‑Ada ระบุจังหวะการเคลื่อนไหวของ Skye และความละเอียดอ่อนของท่าทางของเธอ บริษัทใช้ความเข้าใจนั้นเพื่อสร้างตัวละคร 3 มิติที่สามารถเล่นได้ โดยสร้างรูปทรงเรขาคณิต พื้นผิว วัสดุ และแอนิเมชันที่กำหนดลักษณะและการเคลื่อนไหวของเธอ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen.",
+        "th": "จากนั้น GPT‑Ada ก็สามารถดึงเอาการเคลื่อนไหวเหล่านั้นมาสร้างแอนิเมชันให้ Skye ในสถานการณ์ที่ไม่เคยปรากฏอยู่ในภาพยนตร์ได้ ตัวอย่างเช่น เมื่อสกายปีนขึ้นจากสระน้ำ เธอก็สะบัดตัวให้แห้งในลักษณะที่สอดคล้องกับการเคลื่อนไหวของเธอบนหน้าจอ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression.",
+        "th": "เพื่อให้ศิลปินควบคุมการแสดงออกของ Skye ได้ละเอียดยิ่งขึ้น เราใช้ Codex เพื่อสร้างเครื่องมือแบบกำหนดเองที่เรียกว่า Character Studio ศิลปินสามารถปรับคิ้ว เปลือกตา และปากของ Skye ได้อย่างอิสระ จากนั้นทดลองใช้การแสดงออกแบบเดียวกันในเวอร์ชันต่างๆ"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg?w=3840&q=50&fm=webp",
+      "alt": "Game development > Character Studio poster"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "00:00",
+        "th": "00:00"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it.",
+        "th": "GPT‑Ada ยังสร้างภูมิทัศน์ของเกาะและระบบที่ควบคุมวิธีที่ผู้เล่นโต้ตอบกับเกาะด้วย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds.",
+        "th": "มันแกะสลักสันเขา สร้างรากต้นไม้ที่คดเคี้ยว และเฟิร์นกระจัดกระจายไปตามเส้นทาง มันสร้างตาข่ายและพื้นผิวสำหรับทิวทัศน์ เฉดสีที่ทำให้หญ้าโค้งงอเมื่อสกายผ่านไป และเงาสะท้อนที่กระเพื่อมข้ามทะเลสาบ นอกจากนี้ยังใช้ฟิสิกส์ที่ควบคุมเครื่องร่อนของ Skye โดยคำนึงถึงว่าลมและแรงโน้มถ่วงส่งผลต่อการบินของเธอด้วยความเร็วที่แตกต่างกันอย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her.",
+        "th": "ความสามารถของ GPT‑Ada ในการทำงานข้ามสาขาวิชาเหล่านี้ไปพร้อมๆ กันทำให้ทีมสามารถทดลองเล่นเกมได้ในขณะที่เกาะยังคงเป็นรูปเป็นร่าง ขณะที่เราปรับแต่งภูมิทัศน์ เราก็สามารถทดสอบได้ว่า Skye เคลื่อนตัวผ่านภูมิทัศน์นั้นอย่างไร และสภาพแวดล้อมตอบสนองต่อเธออย่างไร"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Turning the island into a game",
+        "th": "เปลี่ยนเกาะให้เป็นเกม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.",
+        "th": "เมื่อเรามีตัวละครและโลกแล้ว เราก็หันไปที่เรื่องราว ตลอดภารกิจหลัก Skye จำเป็นต้องสำรวจชานชาลาที่แตกหักหลังน้ำตก นำทางในถ้ำแมงมุม และไต่ระดับกำแพงราก"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest.",
+        "th": "เราใช้ GPT‑Ada ใน Codex เพื่อสร้างเครื่องมือแบบกำหนดเองอีกตัวที่ให้เราวางพล็อตการผจญภัยของ Skye บนแผนที่ 3 มิติ วางตัวละคร เขียนบทสนทนา และติดตามเส้นทางจากความท้าทายหนึ่งไปยังอีกความท้าทายหนึ่ง โมเดลได้เปลี่ยนคำแนะนำเหล่านั้นให้เป็นภารกิจที่เล่นได้ หนึ่งชั่วโมงหลังจากให้แผนที่และรายละเอียดเพิ่มเติม เรากำลังเล่นภารกิจกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve.",
+        "th": "ทีมเล็กๆ ของ OpenAI ได้สร้างเกมต้นแบบภายในเวลาประมาณสองสัปดาห์ โดยทำงานร่วมกับผู้สร้างภาพยนตร์ สำหรับสตูดิโอภาพยนตร์ สิ่งนี้ชี้ให้เห็นถึงความเป็นไปได้ใหม่: การพัฒนาเกมควบคู่ไปกับภาพยนตร์ แทนที่จะดัดแปลงหลังจากภาพยนตร์เสร็จสิ้นเท่านั้น ทั้งสองโปรเจ็กต์สามารถให้ข้อมูลกันและกันเมื่อตัวละคร เรื่องราว และโลกของพวกเขาพัฒนาขึ้น"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Building an original game in Unreal Engine",
+        "th": "การสร้างเกมต้นฉบับด้วย Unreal Engine"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg?w=3840&q=50&fm=webp",
+      "alt": "Sunlit attic in Bite Size Town"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "00:00",
+        "th": "00:00"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Mac coming soon",
+        "th": "แม็กจะมาเร็วๆ นี้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Windows coming soon",
+        "th": "วินโดวส์จะมาเร็วๆ นี้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.",
+        "th": "หมายเหตุ: Bite Size Town เป็นตัวอย่างการวิจัย ประสิทธิภาพอาจแตกต่างกันไป และเกมอาจไม่ทำงานบนอุปกรณ์ทั้งหมด คาดว่าจะทำงานบน Windows 11 และ macOS 14 หรือใหม่กว่า"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.",
+        "th": "สำหรับโปรเจ็กต์ที่สองของเรา เราต้องการดูว่า GPT‑Ada สามารถพาทีมเล็กๆ ในการสร้างเกมตั้งแต่เริ่มต้นใน Unreal Engine 5.9 ซึ่งเป็นซอฟต์แวร์ 3 มิติแบบเรียลไทม์ที่สร้างโดย Epic Games ได้ไกลแค่ไหน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development.",
+        "th": "เพื่อให้เข้าใจถึงความท้าทายทางเทคนิคและความคิดสร้างสรรค์ในการพัฒนาเกม AAA ได้ดียิ่งขึ้น เราจึงหันไปหาทีมงานที่ Epic ผู้เชี่ยวชาญด้านศิลปะ การออกแบบทางเทคนิค เกมเพลย์ การจัดแสง ฟิสิกส์ และการเรนเดอร์ แบ่งปันวิธีที่พวกเขาจัดการกับความท้าทายเหล่านี้ และจุดที่พวกเขาใช้ AI ในการทำงานอยู่แล้ว สิ่งที่เราเรียนรู้ช่วยเราปรับปรุงความสามารถของโมเดลในการพัฒนาเกม"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Game ideation",
+        "th": "ความคิดของเกม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6.",
+        "th": "เมื่อเราเริ่มต้น เราไม่มีเรื่องราว ตัวละคร หรือแม้แต่แนวเพลงอยู่ในใจเลย เราถือว่าสัปดาห์แรกเป็นเหมือนเกมติดขัด ร่างแนวคิดและสร้างคอนเซ็ปอาร์ตในช่วงแรกด้วย ChatGPT Images 2.6"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon.",
+        "th": "ก่อนหน้านี้ หากมีแนวคิดดีๆ สองแนวคิดเกิดขึ้นจากการระดมความคิด เราอาจใช้เวลาหลายสัปดาห์ในการสร้างต้นแบบขึ้นมาก่อนที่จะรู้ว่าการเล่นนั้นสนุกหรือไม่ ด้วย GPT‑Ada ใน Codex เราสามารถเล่นทั้งสองเวอร์ชันแรกๆ ได้ในช่วงบ่ายวันเดียว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws.",
+        "th": "หลังจากทดสอบต้นแบบหลายสิบตัว เราก็มาถึงเกมชื่อ Bite Size Town คุณเริ่มต้นจากการเย็บกระดาษ ซึ่งมีขนาดเล็กพอที่จะกัดแอปเปิ้ลชิ้นหนึ่ง และคุณจะเติบโตจนกระทั่งบ้านที่คุณสำรวจมาพอดีกับขากรรไกรของคุณ"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Asset creation, scaling, and physics",
+        "th": "การสร้างสินทรัพย์ การปรับขนาด และฟิสิกส์"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two.",
+        "th": "ความท้าทายหลักใน Bite Size Town คือการทำให้แต่ละคำรู้สึกน่าเชื่อถือเมื่อผู้เล่นเติบโตขึ้น นั่นหมายถึงการสร้างสิ่งของหลายร้อยชิ้นที่สามารถแตกหักได้ในขนาดที่แตกต่างกัน ตั้งแต่เศษไม้ชิ้นเล็กๆ ไปจนถึงบ้านทั้งหลังที่แตกออกเป็นสองส่วน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Take the wooden helmet and duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.",
+        "th": "สวมหมวกไม้และเป็ดตามตัวอย่างด้านล่าง โดยทั่วไปแล้ว การสร้างวัตถุที่มีรายละเอียดระดับนี้อาจต้องใช้เวลาหลายวัน ด้วยการทำงานร่วมกับ GPT‑Ada ใน Codex เราจึงสร้างและสร้างภาพเคลื่อนไหวได้ภายในสี่ชั่วโมง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To simulate how a wooden object breaks apart, GPT‑Ada had to reason about its internal structure. Each fragment needs to have the right shape, texture, and material properties, including on surfaces that are invisible until the object breaks apart.",
+        "th": "เพื่อจำลองการที่วัตถุไม้แตกออกจากกัน GPT‑Ada ต้องให้เหตุผลเกี่ยวกับโครงสร้างภายในของมัน ชิ้นส่วนแต่ละชิ้นจะต้องมีรูปทรง พื้นผิว และคุณสมบัติของวัสดุที่เหมาะสม รวมถึงบนพื้นผิวที่มองไม่เห็นจนกว่าวัตถุจะแตกออกจากกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Given design references, GPT‑Ada created a 3D model of the duck, along with 16 larger chunks and 37 smaller fragments. It generated the mesh and textures for each piece, determined how to apply them to the underlying geometry, and inspected its work to correct inconsistencies.",
+        "th": "จากการอ้างอิงการออกแบบ GPT‑Ada ได้สร้างแบบจำลอง 3 มิติของเป็ด พร้อมด้วยชิ้นใหญ่ 16 ชิ้นและชิ้นส่วนเล็ก 37 ชิ้น มันสร้างตาข่ายและพื้นผิวสำหรับแต่ละชิ้น กำหนดวิธีนำไปใช้กับเรขาคณิตพื้นฐาน และตรวจสอบงานเพื่อแก้ไขความไม่สอดคล้องกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next. It also accounted for how light would reflect differently off two surfaces of the same fragment. As the pieces separate, you can see how the fragments appear to have come from the same block of wood.",
+        "th": "GPT‑Ada เชื่อมโยงลายไม้กับชิ้นส่วนที่จำลองขึ้นหลายสิบชิ้น เพื่อให้ลวดลายบนชิ้นส่วนหนึ่งดำเนินต่อไปจากจุดที่เหลือในชิ้นถัดไป นอกจากนี้ยังคำนึงถึงว่าแสงจะสะท้อนแตกต่างกันอย่างไรจากพื้นผิวทั้งสองของชิ้นส่วนเดียวกัน เมื่อแต่ละชิ้นแยกออกจากกัน คุณจะเห็นได้ว่าชิ้นส่วนนั้นดูเหมือนมาจากบล็อกไม้เดียวกันอย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑Ada assembled the pieces into a Geometry Collection, grouping smaller fragments into larger chunks so Unreal Engine’s Chaos Physics system could simulate how the object breaks apart. It also created efficient collision shapes for the pieces so they could interact realistically with other objects, and animated the duck’s chomping motion.",
+        "th": "GPT‑Ada ประกอบชิ้นส่วนต่างๆ เข้าด้วยกันเป็นคอลเลกชั่นเรขาคณิต โดยจัดกลุ่มชิ้นส่วนเล็กๆ ให้เป็นชิ้นใหญ่ขึ้น ดังนั้นระบบ Chaos Physics ของ Unreal Engine จึงสามารถจำลองการที่วัตถุแตกออกจากกันได้ มันยังสร้างรูปทรงการชนกันที่มีประสิทธิภาพสำหรับชิ้นส่วนต่างๆ เพื่อให้พวกมันสามารถโต้ตอบกับวัตถุอื่นๆ ได้สมจริง และทำให้การเคลื่อนไหวของเป็ดเคลื่อนไหวได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Creating a single asset with this level of detail might ordinarily take an artist a full week. We gave GPT‑Ada in Codex design references and worked with it to refine the fracture pattern. In four hours, it had created the geometry and textures, set up the nested geometry collection for Chaos Physics, and animated the duck. We then brought this level of detail to approximately 600 more distinct objects in the game, each with their own fracture patterns.",
+        "th": "โดยทั่วไปแล้ว การสร้างเนื้อหาชิ้นเดียวที่มีรายละเอียดระดับนี้อาจต้องใช้เวลาถึงหนึ่งสัปดาห์เต็ม เราได้ให้ GPT‑Ada ในการอ้างอิงการออกแบบ Codex และทำงานร่วมกับมันเพื่อปรับปรุงรูปแบบการแตกหัก ภายในสี่ชั่วโมง มันได้สร้างรูปทรงเรขาคณิตและพื้นผิว ตั้งค่าคอลเลกชันเรขาคณิตที่ซ้อนกันสำหรับ Chaos Physics และทำให้เป็ดเคลื่อนไหวได้ จากนั้นเราได้นำรายละเอียดระดับนี้มาสู่วัตถุที่แตกต่างกันประมาณ 600 ชิ้นในเกม โดยแต่ละชิ้นมีรูปแบบการแตกหักของตัวเอง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Destruction is a central part of many games, but creating detailed fracture patterns for every object in a world has traditionally required considerable time and effort. GPT‑Ada makes it more practical for developers to build environments where players can interact with and reshape more of the world around them.",
+        "th": "การทำลายล้างเป็นส่วนสำคัญของหลาย ๆ เกม แต่การสร้างรูปแบบการแตกหักที่มีรายละเอียดสำหรับวัตถุทุกชิ้นในโลกนั้นตามธรรมเนียมแล้วต้องใช้เวลาและความพยายามอย่างมาก GPT‑Ada ทำให้นักพัฒนาสามารถสร้างสภาพแวดล้อมที่ผู้เล่นโต้ตอบและปรับเปลี่ยนโลกรอบตัวได้มากขึ้น"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Unity",
+        "th": "ความสามัคคี"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Epic Games",
+        "th": "Epic Games"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Amersia",
+        "th": "อเมริกา"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Native Foreign",
+        "th": "พื้นเมือง ต่างประเทศ"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "From concept art to animated characters",
+        "th": "จากแนวคิดศิลปะไปจนถึงตัวละครที่เคลื่อนไหวได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Game development is an iterative process. With our latest models, artists and developers can take a character from concept art to a 3D model, experiment with how it moves, and refine its animation and visual effects. Moving through these steps faster gives creators more room to experiment with bringing their creative vision to life.",
+        "th": "การพัฒนาเกมเป็นกระบวนการที่ทำซ้ำ ด้วยโมเดลล่าสุดของเรา ศิลปินและนักพัฒนาสามารถนำตัวละครจากแนวคิดศิลปะไปเป็นโมเดล 3 มิติ ทดลองกับลักษณะการเคลื่อนไหว และปรับปรุงแอนิเมชันและเอฟเฟ็กต์ภาพ การทำตามขั้นตอนเหล่านี้เร็วขึ้นจะทำให้ผู้สร้างมีพื้นที่มากขึ้นในการทดลองนำวิสัยทัศน์ที่สร้างสรรค์ของตนมาสู่ความเป็นจริง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort. We’ve included the prompts so you can try it yourself and include examples built in Unity⁠(opens in a new window) with the Unity CLI⁠(opens in a new window), Unreal Engine⁠(opens in a new window), and Blender⁠(opens in a new window).",
+        "th": "ด้านล่างนี้ เราจะแสดงให้เห็นว่าคุณภาพของเนื้อหาเกมดีขึ้นอย่างไรเมื่อคุณเพิ่มความพยายามในการให้เหตุผลของ GPT‑Ada เราได้รวมข้อความแจ้งไว้เพื่อให้คุณสามารถลองด้วยตัวเองและรวมตัวอย่างที่สร้างไว้ใน Unity (เปิดในหน้าต่างใหม่) ด้วย Unity CLI (เปิดในหน้าต่างใหม่), Unreal Engine (เปิดในหน้าต่างใหม่) และ Blender (เปิดในหน้าต่างใหม่)"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "3D characters",
+        "th": "ตัวละคร 3 มิติ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To create 3D characters, the latest models receive a reference and instructions to turn the 2D reference into a 3D model.",
+        "th": "ในการสร้างตัวละคร 3 มิติ รุ่นล่าสุดจะได้รับข้อมูลอ้างอิงและคำแนะนำในการเปลี่ยนการอ้างอิง 2 มิติให้เป็นโมเดล 3 มิติ"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Animations",
+        "th": "ภาพเคลื่อนไหว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For animations, we provide the GLB from the 12-hour Persistent run and a simple explanation of the requested animation.",
+        "th": "สำหรับภาพเคลื่อนไหว เราจะจัดเตรียม GLB จากการวิ่งต่อเนื่อง 12 ชั่วโมง และคำอธิบายง่ายๆ ของภาพเคลื่อนไหวที่ร้องขอ"
+      }
+    },
+    {
+      "type": "h3",
+      "text": {
+        "en": "Visual effects",
+        "th": "เอฟเฟ็กต์ภาพ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Visual Effect tasks are given the animated GLBs and a simple explanation of the effect to create.",
+        "th": "งานวิชวลเอฟเฟกต์จะได้รับ GLB แบบเคลื่อนไหวและคำอธิบายง่ายๆ เกี่ยวกับเอฟเฟกต์ที่จะสร้าง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Our latest models can help game developers and filmmakers take on more ambitious projects that would previously have been too expensive or time-consuming to pursue.",
+        "th": "รุ่นล่าสุดของเราสามารถช่วยให้นักพัฒนาเกมและผู้สร้างภาพยนตร์ทำโปรเจ็กต์ที่ทะเยอทะยานมากขึ้น ซึ่งก่อนหน้านี้อาจมีราคาแพงเกินไปหรือใช้เวลานานเกินไปในการดำเนินการ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "If your studio would like to try these models in Codex, register your interest in OpenAI Voyager⁠.",
+        "th": "หากสตูดิโอของคุณต้องการลองใช้โมเดลเหล่านี้ใน Codex โปรดลงทะเบียนสนใจ OpenAI Voyager⁠"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Exploration & Games",
+        "th": "การสำรวจและเกม"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Author",
+        "th": "Author"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1DseiFoVtbmhws33JLAEer/45e5e0720e1952f4076029fd4759ee8e/measuring-human-oversight-of-agent-mediated-ai-research-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Staying in the loop: Measuring human oversight of agent-mediated AI research — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchDec 18, 2026",
+        "th": "ResearchDec 18, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/7AimR0tB4qtVXuyoJvf9Lp/7d93af4bb27e405025f75f1927fb8554/reconstructing-molecular-structures-with-ai-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Reconstructing molecular structures with AI — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchDec 10, 2026",
+        "th": "ResearchDec 10, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/3R33tya2DbYjbinXosKZnX/791e05bf51a254cbf0b11f804f1d4d4f/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-cover.png?w=3840&q=90&fm=webp",
+      "alt": "The GPT-6 family of models demonstrates intrinsic protein-design capabilities — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ScienceNov 24, 2026",
+        "th": "วิทยาศาสตร์ 24 พ.ย. 2569"
+      }
+    }
+  ]
+}

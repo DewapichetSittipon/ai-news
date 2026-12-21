@@ -1,0 +1,249 @@
+{
+  "id": "openai__gpt-ada-physics",
+  "slug": "gpt-ada-physics",
+  "source": "openai",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "category": "Science",
+  "date": "2026-12-21T06:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "GPT-Ada helps physicists make progress on decades-old problems",
+    "th": "GPT-Ada ช่วยให้นักฟิสิกส์ก้าวหน้าในการแก้ปัญหาที่มีมานานหลายทศวรรษ"
+  },
+  "summary": {
+    "en": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "th": "<p>ในการพิมพ์ล่วงหน้า 2 ฉบับ นักฟิสิกส์อธิบายว่า GPT-Ada ช่วยพวกเขาสร้างแบบจำลองจักรวาลที่มีการเร่งความเร็วและเข้าใกล้การจำลองโมเดลมาตรฐานแบบเรียลไทม์ได้อย่างไร</p>"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 21, 2026",
+        "th": "21 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager⁠ program, to make progress on problems that physicists have pursued for decades.",
+        "th": "การเร่งการค้นพบทางวิทยาศาสตร์เป็นหนึ่งในวิธีที่มีแนวโน้มมากที่สุดที่ AI จะเป็นประโยชน์ต่อมนุษยชาติ ในการพิมพ์ล่วงหน้าใหม่สองฉบับ นักฟิสิกส์อธิบายถึงวิธีที่พวกเขาใช้ GPT‑Ada ซึ่งเป็นแบบจำลองแรกที่มีอยู่ในโปรแกรม OpenAI Voyager เพื่อสร้างความคืบหน้าในปัญหาที่นักฟิสิกส์ติดตามมานานหลายทศวรรษ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a leading approach to unifying gravity and quantum mechanics. Accelerated expansion depends on an intricate balance of forces, including those arising from quantum fluctuations, which the study authors were able to calculate with unusual precision.",
+        "th": "บทความชิ้นหนึ่งต่อยอดจากการวิจัยก่อนหน้านี้ของนักฟิสิกส์หลายคนเพื่อสังเคราะห์แบบจำลองที่ง่ายที่สุดของจักรวาลที่มีการเร่งความเร็วในทฤษฎี M ซึ่งเป็นแนวทางชั้นนำในการรวมแรงโน้มถ่วงและกลศาสตร์ควอนตัมเข้าด้วยกัน การขยายตัวแบบเร่งขึ้นอยู่กับความสมดุลของแรงที่ซับซ้อน รวมถึงแรงที่เกิดจากความผันผวนของควอนตัม ซึ่งผู้เขียนการศึกษาสามารถคำนวณได้อย่างแม่นยำผิดปกติ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The other describes a way to simulate the fundamental particles that comprise matter over time, while preventing unwanted particles from distorting those simulations. The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact.",
+        "th": "อีกวิธีหนึ่งอธิบายวิธีการจำลองอนุภาคพื้นฐานที่ประกอบขึ้นเป็นสสารเมื่อเวลาผ่านไป ขณะเดียวกันก็ป้องกันไม่ให้อนุภาคที่ไม่ต้องการบิดเบือนการจำลองเหล่านั้น ความก้าวหน้านี้ทำให้นักฟิสิกส์เข้าใกล้การจำลองแบบเรียลไทม์ว่าอนุภาคทั้งหมดในแบบจำลองมาตรฐานมีปฏิสัมพันธ์กันอย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Cosmology",
+        "th": "จักรวาลวิทยา"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "A simpler model of an accelerating universe",
+        "th": "แบบจำลองที่เรียบง่ายกว่าของจักรวาลที่มีการเร่งความเร็ว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In a new preprint⁠(opens in a new window), physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba describe how GPT‑Ada helped them develop a simpler model of accelerated cosmic expansion than researchers had seen before.",
+        "th": "ในฉบับพิมพ์ใหม่ (เปิดในหน้าต่างใหม่) นักฟิสิกส์ G. Bruno De Luca, Eva Silverstein และ Gonzalo Torroba อธิบายว่า GPT‑Ada ช่วยให้พวกเขาพัฒนาแบบจำลองการขยายตัวของจักรวาลที่มีความเร่งที่ง่ายกว่าที่นักวิจัยเคยเห็นมาก่อนได้อย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In 1998, astronomers studying distant exploding stars⁠(opens in a new window) discovered that the expansion of our universe is speeding up. For nearly three decades, physicists have investigated how that could happen within a theory that brings gravity and quantum mechanics together.",
+        "th": "ในปี 1998 นักดาราศาสตร์ที่ศึกษาดาวระเบิดที่อยู่ห่างไกล (opens in a new window) ค้นพบว่าการขยายตัวของจักรวาลของเรากำลังเร่งความเร็วขึ้น เป็นเวลาเกือบสามทศวรรษแล้วที่นักฟิสิกส์ได้ตรวจสอบว่าสิ่งนี้สามารถเกิดขึ้นได้อย่างไรในทฤษฎีที่นำแรงโน้มถ่วงและกลศาสตร์ควอนตัมมารวมกัน"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One leading candidate, M‑theory, includes extra dimensions of space that could be curled up too tightly for us to notice. One of the challenges is finding the right balance of forces to keep those dimensions small while the three familiar dimensions expand faster and faster. Many researchers have contributed important work toward this goal.",
+        "th": "ทฤษฎี M ที่เป็นผู้สมัครชั้นนำรายหนึ่งมีมิติพิเศษของพื้นที่ที่อาจขดแน่นจนเราไม่สามารถสังเกตได้ หนึ่งในความท้าทายคือการหาสมดุลที่เหมาะสมของกำลังเพื่อรักษามิติเหล่านั้นให้เล็กลง ในขณะที่มิติที่คุ้นเคยทั้งสามจะขยายตัวเร็วขึ้นและเร็วขึ้น นักวิจัยหลายคนได้มีส่วนร่วมในงานสำคัญเพื่อบรรลุเป้าหมายนี้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In earlier work⁠(opens in a new window), physicists De Luca, Silverstein, and Torroba showed how a force arising from quantum fluctuations in empty space, known as the Casimir force, could help maintain that balance.",
+        "th": "ในงานก่อนหน้านี้ (opens in a new window) นักฟิสิกส์ De Luca, Silverstein และ Torroba แสดงให้เห็นว่าแรงที่เกิดจากความผันผวนของควอนตัมในพื้นที่ว่างที่เรียกว่าแรง Casimir สามารถช่วยรักษาสมดุลนั้นได้อย่างไร"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For the new work, the model combined their approach with ideas developed over decades by several other groups of physicists highlighted in the preprint, including elements of early works by Giddings, Kachru, and Polchinski⁠(opens in a new window); Horava and Witten⁠(opens in a new window); and many others. The result was the simplest model yet of stable, accelerating expansion in M-theory.",
+        "th": "สำหรับงานใหม่ แบบจำลองได้รวมแนวทางเข้ากับแนวคิดที่พัฒนาขึ้นมานานหลายทศวรรษโดยนักฟิสิกส์กลุ่มอื่นๆ อีกหลายกลุ่มที่เน้นในฉบับพิมพ์ รวมถึงองค์ประกอบของงานในยุคแรกๆ โดย Giddings, Kachru และ Polchinski (เปิดในหน้าต่างใหม่) Horava และ Witten (เปิดในหน้าต่างใหม่); และอื่น ๆ อีกมากมาย ผลลัพธ์ที่ได้คือแบบจำลองที่ง่ายที่สุดแต่มีความเสถียรและเร่งการขยายตัวในทฤษฎี M"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This simplicity, along with the gentle spacetime curvature of the model, enables relatively precise calculations of its behavior.",
+        "th": "ความเรียบง่ายนี้ ควบคู่ไปกับความโค้งของกาลอวกาศที่ไม่รุนแรงของแบบจำลอง ทำให้สามารถคำนวณพฤติกรรมของมันได้อย่างแม่นยำ"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The three physicists worked with the model to devise a series of checks on the model’s stability and carry out the numerical calculations. If one of the extra dimensions stretched slightly, for example, would it return to its original size or keep growing?",
+        "th": "นักฟิสิกส์ทั้งสามคนทำงานร่วมกับแบบจำลองเพื่อวางแผนชุดตรวจสอบความเสถียรของแบบจำลองและดำเนินการคำนวณเชิงตัวเลข ตัวอย่างเช่น หากมิติพิเศษอันใดอันหนึ่งยืดออกเล็กน้อย มันจะกลับคืนสู่ขนาดเดิมหรือขยายต่อไปหรือไม่"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The result gives physicists a more precise way to study the phenomenon of accelerated expansion within a theory of quantum gravity. The goal is to move closer to a model that explains the accelerating expansion of our own universe.",
+        "th": "ผลลัพธ์ที่ได้ช่วยให้นักฟิสิกส์มีวิธีที่แม่นยำยิ่งขึ้นในการศึกษาปรากฏการณ์การขยายตัวด้วยความเร่งภายในทฤษฎีแรงโน้มถ่วงควอนตัม เป้าหมายคือการเข้าใกล้แบบจำลองที่อธิบายการขยายตัวอย่างรวดเร็วของจักรวาลของเราเอง"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/6eb8Ewv0N2BCFj21ZovBYD/6b9cd6a573e666642b7c1a97c1158903/gpt-ada-casimir-force.jpg?w=3840&q=90&fm=webp",
+      "alt": "A bright point at the bottom of a potential energy basin shows where the Casimir force helps stabilize the cosmological model."
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The surface shows how potential energy varies with two of the many variables in our cosmological model. The bright spot and waves are an artist’s impression of the Casimir force, which helps stabilize the system at the bottom of the basin, where the energy is positive and drives accelerated expansion.",
+        "th": "พื้นผิวแสดงให้เห็นว่าพลังงานศักย์แปรผันตามตัวแปรสองตัวจากหลายตัวในแบบจำลองทางจักรวาลวิทยาของเรา จุดสว่างและคลื่นเป็นสิ่งที่ศิลปินประทับใจถึงพลังของ Casimir ซึ่งช่วยให้ระบบที่ด้านล่างของแอ่งมีความเสถียร ซึ่งพลังงานเป็นบวกและขับเคลื่อนการขยายตัวอย่างรวดเร็ว"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Particle physics",
+        "th": "ฟิสิกส์ของอนุภาค"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "A step towards fully simulating fundamental forces",
+        "th": "ก้าวสู่การจำลองพลังพื้นฐานอย่างเต็มที่"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In a new preprint⁠(opens in a new window), physicist Nathaniel Craig describes how he worked with GPT‑Ada to construct a way to simulate the full Standard Model over time.",
+        "th": "ในฉบับพิมพ์ใหม่ (เปิดในหน้าต่างใหม่) นักฟิสิกส์ Nathaniel Craig บรรยายถึงวิธีที่เขาทำงานร่วมกับ GPT‑Ada เพื่อสร้างวิธีจำลองแบบจำลองมาตรฐานเต็มรูปแบบเมื่อเวลาผ่านไป"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The Standard Model describes the fundamental particles that make up matter and three of the four forces that act on them. For more than 50 years, physicists have worked to express the full theory on a grid of space and time, called a lattice. On it, they can calculate what theory predicts even when their usual approximations break down.",
+        "th": "แบบจำลองมาตรฐานอธิบายอนุภาคพื้นฐานที่ประกอบเป็นสสารและแรงสามในสี่แรงที่กระทำต่ออนุภาคเหล่านั้น เป็นเวลากว่า 50 ปีแล้วที่นักฟิสิกส์ได้ทำงานเพื่อแสดงทฤษฎีเต็มรูปแบบเกี่ยวกับตารางอวกาศและเวลาที่เรียกว่าโครงตาข่าย พวกเขาสามารถคำนวณสิ่งที่ทฤษฎีคาดการณ์ไว้ได้ แม้ว่าการประมาณตามปกติจะพังทลายลงก็ตาม"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Some particles have a property called handedness, left- or right-handed, much like a left-handed glove looks like a right-handed glove in a mirror. The simplest rules for putting a left-handed particle on a grid also introduce an unwanted right-handed partner. The weak force, which is responsible for some kinds of radioactive decay, treats the two differently, limiting physicists’ ability to fully simulate the Standard Model on a lattice.",
+        "th": "อนุภาคบางชนิดมีคุณสมบัติที่เรียกว่าถนัดมือซ้ายหรือมือขวา เหมือนกับถุงมือมือซ้ายที่ดูเหมือนถุงมือมือขวาในกระจก กฎที่ง่ายที่สุดในการวางอนุภาคที่ถนัดซ้ายบนตารางยังแนะนำคู่ที่ถนัดขวาที่ไม่ต้องการอีกด้วย แรงอ่อนซึ่งรับผิดชอบต่อการสลายตัวของกัมมันตภาพรังสีบางประเภท ปฏิบัติต่อทั้งสองอย่างแตกต่างกัน โดยจำกัดความสามารถของนักฟิสิกส์ในการจำลองแบบจำลองมาตรฐานอย่างสมบูรณ์บนโครงตาข่าย"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "There are two ways to put the theory on a lattice: by turning all of space and time into a four-dimensional grid, or by turning space into a grid while keeping time as a continuous parameter. The former yields something akin to a photograph of the physics while the latter produces a movie. In a November post on our science blog, Craig described how he and GPT‑6 Astra tackled the challenge of creating the photograph of the Standard Model. Physicists already had a way to remove unwanted particle partners but still needed a consistent rule for how to add up different quantum contributions. Craig found the rule by comparing the same forces on a series of finer and finer grids. Astra helped him turn that idea into a proposed definition of the full Standard Model on a lattice, but could not simulate real-time physics.",
+        "th": "มีสองวิธีในการวางทฤษฎีบนโครงตาข่าย: โดยการเปลี่ยนพื้นที่และเวลาทั้งหมดให้เป็นตารางสี่มิติ หรือโดยการเปลี่ยนพื้นที่ให้เป็นตารางโดยที่รักษาเวลาไว้เป็นพารามิเตอร์ต่อเนื่อง เรื่องแรกให้สิ่งที่คล้ายกับภาพถ่ายของฟิสิกส์ ในขณะที่เรื่องหลังสร้างภาพยนตร์ ในโพสต์เดือนพฤศจิกายนในบล็อกวิทยาศาสตร์ของเรา Craig บรรยายว่าเขาและ GPT-6 Astra รับมือกับความท้าทายในการสร้างสรรค์ภาพถ่ายของโมเดลมาตรฐานได้อย่างไร นักฟิสิกส์มีวิธีกำจัดอนุภาคที่ไม่ต้องการออกไปแล้ว แต่ยังจำเป็นต้องมีกฎที่สอดคล้องกันในการเพิ่มการมีส่วนร่วมของควอนตัมต่างๆ เครกพบกฎโดยการเปรียบเทียบแรงเดียวกันกับชุดกริดที่ละเอียดกว่าและละเอียดกว่า แอสตร้าช่วยเขาเปลี่ยนแนวคิดนั้นให้กลายเป็นคำจำกัดความที่เสนอของแบบจำลองมาตรฐานเต็มรูปแบบบนโครงตาข่าย แต่ไม่สามารถจำลองฟิสิกส์แบบเรียลไทม์ได้"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The new work constructs the theory on a spatial lattice with continuous time. It presents a proof of principle that carefully designed interactions can prevent unwanted partners from appearing while preserving the required force laws. GPT‑Ada produced a proof that this could be done in principle while keeping the unwanted partners out of the calculation at low energies. Craig then worked with OpenAI models to put the method into practice.",
+        "th": "งานใหม่นี้เป็นการสร้างทฤษฎีเกี่ยวกับโครงตาข่ายเชิงพื้นที่ด้วยเวลาต่อเนื่องกัน เป็นข้อพิสูจน์หลักการที่ว่าปฏิสัมพันธ์ที่ออกแบบมาอย่างรอบคอบสามารถป้องกันไม่ให้พันธมิตรที่ไม่ต้องการปรากฏตัวในขณะที่ยังคงรักษากฎบังคับที่จำเป็นไว้ GPT‑Ada สร้างข้อพิสูจน์ว่าสิ่งนี้สามารถทำได้ในหลักการ ในขณะเดียวกันก็ป้องกันไม่ให้พันธมิตรที่ไม่ต้องการถูกคำนวณด้วยพลังงานต่ำ จากนั้น Craig ได้ทำงานร่วมกับโมเดล OpenAI เพื่อนำวิธีการนี้ไปใช้จริง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "This advance could help physicists study the full real-time dynamics of the Standard Model on classical and quantum computers.",
+        "th": "ความก้าวหน้านี้สามารถช่วยให้นักฟิสิกส์ศึกษาไดนามิกแบบเรียลไทม์ของแบบจำลองมาตรฐานบนคอมพิวเตอร์คลาสสิกและควอนตัมได้"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Science",
+        "th": "Science"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Author",
+        "th": "Author"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/3R33tya2DbYjbinXosKZnX/791e05bf51a254cbf0b11f804f1d4d4f/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-cover.png?w=3840&q=90&fm=webp",
+      "alt": "The GPT-6 family of models demonstrates intrinsic protein-design capabilities — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ScienceNov 24, 2026",
+        "th": "วิทยาศาสตร์ 24 พ.ย. 2569"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/7Fhi4CJjSh5B8NNQDDr7pd/1c5136956dbb6d35042344ed4aaeedbb/searching-for-distant-planets-with-astra-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Searching for distant planets with Astra — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ScienceNov 24, 2026",
+        "th": "วิทยาศาสตร์ 24 พ.ย. 2569"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/4GWchdof3kw2l5OtMIvGt4/56144e08b813d6af76ae93adc2cefc1b/introducing-medchembench-cover.png?w=3840&q=90&fm=webp",
+      "alt": "MedChemBench: Benchmarking AI for medicinal chemistry — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchNov 20, 2026",
+        "th": "การวิจัย 20 พ.ย. 2569"
+      }
+    }
+  ]
+}

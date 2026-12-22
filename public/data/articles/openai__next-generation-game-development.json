@@ -318,27 +318,6 @@
       }
     },
     {
-      "type": "li",
-      "text": {
-        "en": "Mac coming soon",
-        "th": "แม็กจะมาเร็วๆ นี้"
-      }
-    },
-    {
-      "type": "li",
-      "text": {
-        "en": "Windows coming soon",
-        "th": "วินโดวส์จะมาเร็วๆ นี้"
-      }
-    },
-    {
-      "type": "p",
-      "text": {
-        "en": "Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.",
-        "th": "หมายเหตุ: Bite Size Town เป็นตัวอย่างการวิจัย ประสิทธิภาพอาจแตกต่างกันไป และเกมอาจไม่ทำงานบนอุปกรณ์ทั้งหมด คาดว่าจะทำงานบน Windows 11 และ macOS 14 หรือใหม่กว่า"
-      }
-    },
-    {
       "type": "p",
       "text": {
         "en": "For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.",
@@ -381,6 +360,27 @@
       }
     },
     {
+      "type": "li",
+      "text": {
+        "en": "Download for Mac(opens in a new window)",
+        "th": "Download for Mac(opens in a new window)"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Download for Windows(opens in a new window)",
+        "th": "Download for Windows(opens in a new window)"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.",
+        "th": "หมายเหตุ: Bite Size Town เป็นตัวอย่างการวิจัย ประสิทธิภาพอาจแตกต่างกันไป และเกมอาจไม่ทำงานบนอุปกรณ์ทั้งหมด คาดว่าจะทำงานบน Windows 11 และ macOS 14 หรือใหม่กว่า"
+      }
+    },
+    {
       "type": "h3",
       "text": {
         "en": "Asset creation, scaling, and physics",
@@ -397,8 +397,8 @@
     {
       "type": "p",
       "text": {
-        "en": "Take the wooden helmet and duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.",
-        "th": "สวมหมวกไม้และเป็ดตามตัวอย่างด้านล่าง โดยทั่วไปแล้ว การสร้างวัตถุที่มีรายละเอียดระดับนี้อาจต้องใช้เวลาหลายวัน ด้วยการทำงานร่วมกับ GPT‑Ada ใน Codex เราจึงสร้างและสร้างภาพเคลื่อนไหวได้ภายในสี่ชั่วโมง"
+        "en": "Take the helmet and wooden duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.",
+        "th": "Take the helmet and wooden duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours."
       }
     },
     {

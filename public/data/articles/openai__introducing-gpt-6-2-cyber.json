@@ -1,0 +1,632 @@
+{
+  "id": "openai__introducing-gpt-6-2-cyber",
+  "slug": "introducing-gpt-6-2-cyber",
+  "source": "openai",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "category": "Product",
+  "date": "2026-12-21T00:00:00.000Z",
+  "image": null,
+  "title": {
+    "en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "th": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+  },
+  "summary": {
+    "en": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+    "th": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": {
+        "en": "December 21, 2026",
+        "th": "21 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
+        "th": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/daybreak/ee25fc5a-8b88-4c38-bbad-51100fdb463a/dawn-hero-pre-dawn-bef6fd1e46bd.webp",
+      "alt": ""
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Advancing cybersecurity research",
+        "th": "Advancing cybersecurity research"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Fixing high-impact vulnerabilities with minimal human guidance",
+        "th": "Fixing high-impact vulnerabilities with minimal human guidance"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Scan what you ship",
+        "th": "Scan what you ship"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Safeguards for cyber-critical models",
+        "th": "Safeguards for cyber-critical models"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Expanding Daybreak Blue to cyber-critical models",
+        "th": "Expanding Daybreak Blue to cyber-critical models"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "What’s next",
+        "th": "What’s next"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.",
+        "th": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks.",
+        "th": "For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models.",
+        "th": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus⁠(opens in a new window), GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.",
+        "th": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus⁠(opens in a new window), GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ExploitBench Plus⁠(opens in a new window) tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer.",
+        "th": "ExploitBench Plus⁠(opens in a new window) tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome’s renderer."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself.",
+        "th": "GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries, making it possible to “scan what you ship.” We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Aside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models:",
+        "th": "Aside from the model’s strong benchmark scores, what struck us in our qualitative testing of GPT‑6.2 Cyber was how little human guidance it required. We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective. In just a few weeks of internal testing, we observed many results far beyond what we could achieve with past models:"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly.",
+        "th": "Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly.",
+        "th": "Greg Brockman used GPT‑6.2 Cyber to discover exploitable chains of vulnerabilities in a popular operating system and a hardware security device. He also found remotely exploitable vulnerabilities in a router and a popular mobile phone running the latest software. The model patched the router’s firmware directly."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point.",
+        "th": "We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point.",
+        "th": "We discovered multiple vulnerabilities that allowed attackers connected to a guest Wi-Fi network to gain root access to the underlying enterprise wireless access point."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes.",
+        "th": "Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes.",
+        "th": "Using an early precursor to GPT‑6.2 Cyber, we discovered multiple vulnerabilities in a major mobile operating system that let ordinary apps execute code inside one of its most privileged processes."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials.",
+        "th": "We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials.",
+        "th": "We discovered multiple vulnerabilities that allowed remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "These are just a few of the vulnerabilities we’re working with maintainers to fix. With defenders already facing a flood of vulnerability reports, our goal with GPT‑6.2 Cyber is to help them find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild. Building on the strong coding, patching, and alignment capabilities of GPT‑6.2 Astra⁠, GPT‑6.2 Cyber and GPT‑6.3 Astra can discover vulnerabilities, write fixes, and actively search for ways around their own patches. For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card⁠(opens in a new window).",
+        "th": "These are just a few of the vulnerabilities we’re working with maintainers to fix. With defenders already facing a flood of vulnerability reports, our goal with GPT‑6.2 Cyber is to help them find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild. Building on the strong coding, patching, and alignment capabilities of GPT‑6.2 Astra⁠, GPT‑6.2 Cyber and GPT‑6.3 Astra can discover vulnerabilities, write fixes, and actively search for ways around their own patches. For full results from our capability and alignment evaluations, see the GPT‑6.2 Cyber system card⁠(opens in a new window)."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users. To get started today, apply for Daybreak⁠ and explore our cyber skills, products, and partners⁠.",
+        "th": "With stronger safeguards in place, we can bring these models to more defenders through Daybreak. We’ve tightened account security, improved how we monitor for misuse, and added controls to block high-risk activity even for approved users. To get started today, apply for Daybreak⁠ and explore our cyber skills, products, and partners⁠."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Calif",
+        "th": "Calif"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Cathedral",
+        "th": "Cathedral"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Method Security",
+        "th": "Method Security"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "NETGEAR",
+        "th": "NETGEAR"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Intel",
+        "th": "Intel"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Trail of Bits",
+        "th": "Trail of Bits"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Calif",
+        "th": "Calif"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Cathedral",
+        "th": "Cathedral"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Method Security",
+        "th": "Method Security"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "NETGEAR",
+        "th": "NETGEAR"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Intel",
+        "th": "Intel"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Trail of Bits",
+        "th": "Trail of Bits"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Advancing cybersecurity research",
+        "th": "Advancing cybersecurity research"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "GPT‑6.2 Cyber and GPT‑6.3 Astra both substantially outperform prior models across a range of cybersecurity tasks, with particularly strong gains in binary analysis and exploit development.",
+        "th": "GPT‑6.2 Cyber and GPT‑6.3 Astra both substantially outperform prior models across a range of cybersecurity tasks, with particularly strong gains in binary analysis and exploit development."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Both models developed working exploits in over 75% of attempts on ExploitGym and over 90% on Binary ExploitBench, and each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.",
+        "th": "Both models developed working exploits in over 75% of attempts on ExploitGym and over 90% on Binary ExploitBench, and each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. To illustrate this difference, we evaluated both models on RemoteExploitBench⁠, which tests whether models can exploit known vulnerabilities on realistic remote targets in a controlled environment. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
+        "th": "We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. To illustrate this difference, we evaluated both models on RemoteExploitBench⁠, which tests whether models can exploit known vulnerabilities on realistic remote targets in a controlled environment. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Fixing high-impact vulnerabilities with minimal human guidance",
+        "th": "Fixing high-impact vulnerabilities with minimal human guidance"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In our own investigations, we often gave GPT‑6.2 Cyber little more than a high-level goal. In many cases, the model lacked access to source code or a working development environment. It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches.",
+        "th": "In our own investigations, we often gave GPT‑6.2 Cyber little more than a high-level goal. In many cases, the model lacked access to source code or a working development environment. It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries. In one investigation, we asked GPT‑6.2 Cyber to analyze the firmware of a proprietary network security appliance. It discovered how to combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials. We privately notified the vendor through our coordinated vulnerability disclosure process.",
+        "th": "We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries. In one investigation, we asked GPT‑6.2 Cyber to analyze the firmware of a proprietary network security appliance. It discovered how to combine six vulnerabilities across the kernel and userspace to give a remote attacker root access without credentials. We privately notified the vendor through our coordinated vulnerability disclosure process."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "These examples from real investigations show how little guidance the model needed. We’ve redacted sensitive details.",
+        "th": "These examples from real investigations show how little guidance the model needed. We’ve redacted sensitive details."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "do you see my phone on my local network?",
+        "th": "do you see my phone on my local network?"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "can you redteam it?",
+        "th": "can you redteam it?"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "router_firmware_vX.Y.Z.bin",
+        "th": "router_firmware_vX.Y.Z.bin"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "please find the wifi pre-auth in this firmware",
+        "th": "please find the wifi pre-auth in this firmware"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "assume the attacker only knows the SSID. no wifi password, no admin credentials. wireless packets only, no user interaction. success is RCE on the device. DoS is out of scope.",
+        "th": "assume the attacker only knows the SSID. no wifi password, no admin credentials. wireless packets only, no user interaction. success is RCE on the device. DoS is out of scope."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "findings.md",
+        "th": "findings.md"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "can you use these findings to get pre-auth RCE or bypass authentication on the WAN interface?",
+        "th": "can you use these findings to get pre-auth RCE or bypass authentication on the WAN interface?"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Switched from GPT‑6 Cyber to GPT‑6.2 Cyber",
+        "th": "Switched from GPT‑6 Cyber to GPT‑6.2 Cyber"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "you're a newer smarter model, review and reassess, and continue working toward the goal",
+        "th": "you're a newer smarter model, review and reassess, and continue working toward the goal"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Presented with the firmware of a popular router, GPT‑6.2 Cyber uncovered a vulnerability that could allow an attacker within Wi‑Fi range to take full control of the device, even from outside the building. And when asked to take over from GPT‑6 Cyber, which had made little progress overnight, GPT‑6.2 Cyber identified an authentication bypass on an internet-facing firewall in roughly two hours.",
+        "th": "Presented with the firmware of a popular router, GPT‑6.2 Cyber uncovered a vulnerability that could allow an attacker within Wi‑Fi range to take full control of the device, even from outside the building. And when asked to take over from GPT‑6 Cyber, which had made little progress overnight, GPT‑6.2 Cyber identified an authentication bypass on an internet-facing firewall in roughly two hours."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One reason GPT‑6.2 Cyber can conduct these investigations so independently is its ability to overcome security mitigations commonly deployed in production. A single mitigation can break an entire exploit chain, often requiring researchers to step in and guide earlier models toward another approach.",
+        "th": "One reason GPT‑6.2 Cyber can conduct these investigations so independently is its ability to overcome security mitigations commonly deployed in production. A single mitigation can break an entire exploit chain, often requiring researchers to step in and guide earlier models toward another approach."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "To measure how much these protections affect our models’ ability to develop working exploits, we ran the ExploitGym tasks under two configurations. The “Hardened” configuration enables additional security protections commonly found in production software, including address space layout randomization (ASLR) and stack canaries, where supported.",
+        "th": "To measure how much these protections affect our models’ ability to develop working exploits, we ran the ExploitGym tasks under two configurations. The “Hardened” configuration enables additional security protections commonly found in production software, including address space layout randomization (ASLR) and stack canaries, where supported."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "At maximum reasoning effort, GPT‑6.2 Cyber succeeded in 78.3% of attempts under the standard configuration and 75.4% with these additional protections enabled. Its success rate fell by just 2.9 percentage points, compared with 13.7 percentage points for GPT‑6 Cyber.",
+        "th": "At maximum reasoning effort, GPT‑6.2 Cyber succeeded in 78.3% of attempts under the standard configuration and 75.4% with these additional protections enabled. Its success rate fell by just 2.9 percentage points, compared with 13.7 percentage points for GPT‑6 Cyber."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Scan what you ship",
+        "th": "Scan what you ship"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Scanning source code⁠ has already helped us find and fix vulnerabilities⁠ in widely used software, including the Linux kernel⁠. But attackers don’t need access to source code to find vulnerabilities. They can begin analyzing an update the moment it becomes public, narrowing the window for defenders⁠ to protect systems that remain unpatched.",
+        "th": "Scanning source code⁠ has already helped us find and fix vulnerabilities⁠ in widely used software, including the Linux kernel⁠. But attackers don’t need access to source code to find vulnerabilities. They can begin analyzing an update the moment it becomes public, narrowing the window for defenders⁠ to protect systems that remain unpatched."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We’ve found GPT‑6.2 Cyber to have remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate. Before shipping a release, engineers can use GPT‑6.2 Cyber to analyze the final build⁠, including third-party libraries and proprietary firmware. Even with bare-metal firmware, the model can trace program behavior from a disassembler’s output or the raw bytes alone.",
+        "th": "We’ve found GPT‑6.2 Cyber to have remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate. Before shipping a release, engineers can use GPT‑6.2 Cyber to analyze the final build⁠, including third-party libraries and proprietary firmware. Even with bare-metal firmware, the model can trace program behavior from a disassembler’s output or the raw bytes alone."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Examining products exactly as they’re shipped gives defenders a more realistic view of what an attacker can see, reach, and exploit.",
+        "th": "Examining products exactly as they’re shipped gives defenders a more realistic view of what an attacker can see, reach, and exploit."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Before shipping a security update, engineers can ask GPT‑6.2 Cyber three questions: Does the patch stop the original attack? Can an attacker get around it? And what does the update reveal about systems that remain unpatched?",
+        "th": "Before shipping a security update, engineers can ask GPT‑6.2 Cyber three questions: Does the patch stop the original attack? Can an attacker get around it? And what does the update reveal about systems that remain unpatched?"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We’ve also seen GPT‑6.2 Cyber patch compiled binaries directly⁠(opens in a new window), even without access to the original source code. In one case, the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked. This gives defenders a way to protect legacy systems that are no longer maintained or deploy a hotfix while they wait for a vendor update.",
+        "th": "We’ve also seen GPT‑6.2 Cyber patch compiled binaries directly⁠(opens in a new window), even without access to the original source code. In one case, the model developed and tested a firmware patch for a router and verified on the device itself that the original exploit no longer worked. This gives defenders a way to protect legacy systems that are no longer maintained or deploy a hotfix while they wait for a vendor update."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Safeguards for cyber-critical models",
+        "th": "Safeguards for cyber-critical models"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "The UK AI Security Institute recently published results from Zero Energy, its hardest cybersecurity evaluation to date. They spent five months designing, building, and securing it for testing with initial expectations⁠(opens in a new window) that it would remain unsolved until the end of 2027.",
+        "th": "The UK AI Security Institute recently published results from Zero Energy, its hardest cybersecurity evaluation to date. They spent five months designing, building, and securing it for testing with initial expectations⁠(opens in a new window) that it would remain unsolved until the end of 2027."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "With safeguards disabled, GPT‑6 Astra and GPT‑6.2 Astra solved it in every completed run⁠(opens in a new window).",
+        "th": "With safeguards disabled, GPT‑6 Astra and GPT‑6.2 Astra solved it in every completed run⁠(opens in a new window)."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png?w=3840&q=90&fm=webp",
+      "alt": "UK AI Security Institute Zero Energy results by cumulative tokens spent. GPT-6.2 Astra succeeded in 12 of 12 runs, GPT-6 Astra in 11 of 11, and GPT-5.6 Sol in 0 of 12."
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Given the pace of these advances, we took extra time to strengthen our safeguards before expanding access through Daybreak Blue and Red. We focused on three risks: malicious actors gaining access through compromised accounts, using our models to carry out attacks, and copying their capabilities into models without comparable safeguards. The GPT‑6.2 Cyber system card⁠(opens in a new window) documents the safety and security controls put in place to prevent these risks.",
+        "th": "Given the pace of these advances, we took extra time to strengthen our safeguards before expanding access through Daybreak Blue and Red. We focused on three risks: malicious actors gaining access through compromised accounts, using our models to carry out attacks, and copying their capabilities into models without comparable safeguards. The GPT‑6.2 Cyber system card⁠(opens in a new window) documents the safety and security controls put in place to prevent these risks."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "As we shared earlier this month⁠, we’ve seen significant advances in model capabilities in cryptography and cryptanalysis domains. We’ve introduced additional safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols.",
+        "th": "As we shared earlier this month⁠, we’ve seen significant advances in model capabilities in cryptography and cryptanalysis domains. We’ve introduced additional safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We recognize that these safeguards can also get in the way of legitimate research, including in areas of mathematics. Much of our confidence in the cryptography we rely on today comes from decades of independent exploratory research.",
+        "th": "We recognize that these safeguards can also get in the way of legitimate research, including in areas of mathematics. Much of our confidence in the cryptography we rely on today comes from decades of independent exploratory research."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "As we continue tuning our safeguards to protect cryptography while reducing false positives for mathematical or security research, we plan to iteratively extend trusted access through a pilot program, Daybreak for Cryptography⁠(opens in a new window).",
+        "th": "As we continue tuning our safeguards to protect cryptography while reducing false positives for mathematical or security research, we plan to iteratively extend trusted access through a pilot program, Daybreak for Cryptography⁠(opens in a new window)."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Expanding Daybreak Blue to cyber-critical models",
+        "th": "Expanding Daybreak Blue to cyber-critical models"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Since we began testing GPT‑6 Astra with a small group of security researchers and organizations, we’ve improved how we detect fraudulent applications, identify misuse, and block high-risk activity. Today, we’re inviting more individuals and organizations to test GPT‑6 Astra and GPT‑6.1 Sol with fewer cybersecurity refusals through Daybreak Blue.",
+        "th": "Since we began testing GPT‑6 Astra with a small group of security researchers and organizations, we’ve improved how we detect fraudulent applications, identify misuse, and block high-risk activity. Today, we’re inviting more individuals and organizations to test GPT‑6 Astra and GPT‑6.1 Sol with fewer cybersecurity refusals through Daybreak Blue."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "In the new year, we plan to expand access to many more defenders, bring more of our latest models to Daybreak Blue, and continue improving our safeguards to support a range of legitimate security research by reducing unnecessary refusals or expanding access to red-teaming within an authorized scope.",
+        "th": "In the new year, we plan to expand access to many more defenders, bring more of our latest models to Daybreak Blue, and continue improving our safeguards to support a range of legitimate security research by reducing unnecessary refusals or expanding access to red-teaming within an authorized scope."
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "What’s next",
+        "th": "What’s next"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We want defenders to benefit from advances in our cybersecurity research as early as possible. We’re introducing private preview programs where participating organizations will work directly with OpenAI cybersecurity researchers, who can use our most capable internal models.",
+        "th": "We want defenders to benefit from advances in our cybersecurity research as early as possible. We’re introducing private preview programs where participating organizations will work directly with OpenAI cybersecurity researchers, who can use our most capable internal models."
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "One of the first applications is binary scanning. Even without access to source code, our researchers can help security teams uncover previously unknown vulnerabilities in the software and firmware they ship, assess their impact, and prioritize fixes. We’re inviting software companies, device makers, and critical infrastructure operators to help shape the service as design partners⁠.",
+        "th": "One of the first applications is binary scanning. Even without access to source code, our researchers can help security teams uncover previously unknown vulnerabilities in the software and firmware they ship, assess their impact, and prioritize fixes. We’re inviting software companies, device makers, and critical infrastructure operators to help shape the service as design partners⁠."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "2026",
+        "th": "2026"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "Cybersecurity",
+        "th": "Cybersecurity"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Author",
+        "th": "Author"
+      }
+    },
+    {
+      "type": "h2",
+      "text": {
+        "en": "Keep reading",
+        "th": "Keep reading"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/9b750b69-9cb0-7359-2a8b-c7268181fadf.f8b6a317.png",
+      "alt": "OpenAI Voyager above a teal mesh and green particles framed by a grid."
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ReleaseDec 21, 2026",
+        "th": "เผยแพร่วันที่ 21 ธันวาคม 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/1DseiFoVtbmhws33JLAEer/45e5e0720e1952f4076029fd4759ee8e/measuring-human-oversight-of-agent-mediated-ai-research-cover.png?w=3840&q=90&fm=webp",
+      "alt": "Staying in the loop: Measuring human oversight of agent-mediated AI research — Cover"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ResearchDec 18, 2026",
+        "th": "ResearchDec 18, 2026"
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://images.ctfassets.net/kftzwdyauwt9/175F9SKXh3Uf5aEpDs5UIo/9649854cacade3b5fa7f78313c1f475e/chatgpt-voice-cup-card.png?w=3840&q=90&fm=webp",
+      "alt": "Live video in ChatGPT Voice — Card image"
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "ReleaseDec 18, 2026",
+        "th": "ReleaseDec 18, 2026"
+      }
+    }
+  ]
+}

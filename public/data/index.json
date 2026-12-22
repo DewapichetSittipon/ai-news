@@ -1,455 +1,13 @@
 {
-  "generatedAt": "2026-12-22T10:57:09.431Z",
+  "generatedAt": "2026-12-22T18:35:28.294Z",
   "items": [
-    {
-      "id": "anthropic__updating-claudes-constitution",
-      "slug": "updating-claudes-constitution",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
-      "title": {
-        "en": "Updating Claude’s constitution",
-        "th": "การปรับปรุงรัฐธรรมนูญของคลอดด์"
-      },
-      "summary": {
-        "en": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-        "th": "เราได้อัปเดตรัฐธรรมนูญของ Claude ซึ่งอธิบายตัวละครและพฤติกรรมที่เราตั้งเป้าไว้ในการฝึก Claude"
-      }
-    },
-    {
-      "id": "anthropic__features",
-      "slug": "features",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/features",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Features",
-        "th": "Features"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__piloting-a-speed-limit",
-      "slug": "piloting-a-speed-limit",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
-      "title": {
-        "en": "Piloting a speed limit on AI self-improvement",
-        "th": "Piloting a speed limit on AI self-improvement"
-      },
-      "summary": {
-        "en": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-        "th": "What we learned from holding a new frontier model back from capabilities research for 14 days."
-      }
-    },
-    {
-      "id": "anthropic__expanding-safeguards-ai-research",
-      "slug": "expanding-safeguards-ai-research",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Expanding our safeguards on AI research",
-        "th": "ขยายการป้องกันของเราในการวิจัย AI"
-      },
-      "summary": {
-        "en": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-        "th": "Sam McCandlish เจ้าหน้าที่ปรับขนาดที่รับผิดชอบของเรา อธิบายว่าเหตุใด Anthropic จึงบล็อกการวิจัยล่วงหน้าเกี่ยวกับโมเดล Opus ถัดไปของเรา และทำให้ Claude ปรับปรุงการวิจัยและพัฒนา LLM ได้เร็วเพียงใด"
-      }
-    },
-    {
-      "id": "anthropic__safeguards",
-      "slug": "safeguards",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/safeguards",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Safeguards",
-        "th": "Safeguards"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__model-hardware-standard-arm",
-      "slug": "model-hardware-standard-arm",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
-      "title": {
-        "en": "Advancing the Model Hardware Standard with Arm",
-        "th": "Advancing the Model Hardware Standard with Arm"
-      },
-      "summary": {
-        "en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-        "th": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
-      }
-    },
-    {
-      "id": "anthropic__disrupting-deceptive-recruitment-russia",
-      "slug": "disrupting-deceptive-recruitment-russia",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-      "title": {
-        "en": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-        "th": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
-      },
-      "summary": {
-        "en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-        "th": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-      }
-    },
-    {
-      "id": "anthropic__security",
-      "slug": "security",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/security",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Security",
-        "th": "Security"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__policy-principles-embedded-evaluators",
-      "slug": "policy-principles-embedded-evaluators",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
-      "title": {
-        "en": "Policy principles for embedding independent evaluators in frontier AI companies",
-        "th": "Policy principles for embedding independent evaluators in frontier AI companies"
-      },
-      "summary": {
-        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-        "th": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
-      }
-    },
-    {
-      "id": "anthropic__risk-report-updates",
-      "slug": "risk-report-updates",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
-      "title": {
-        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "th": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
-      },
-      "summary": {
-        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-        "th": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
-      }
-    },
-    {
-      "id": "anthropic__joint-statement-post-quantum-cryptography",
-      "slug": "joint-statement-post-quantum-cryptography",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Joint statement on transition to post-quantum cryptography",
-        "th": "Joint statement on transition to post-quantum cryptography"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__ipo-close",
-      "slug": "ipo-close",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-        "th": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
-      },
-      "summary": {
-        "en": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-        "th": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
-      }
-    },
-    {
-      "id": "anthropic__anthropic-prices-initial-public-offering",
-      "slug": "anthropic-prices-initial-public-offering",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Anthropic prices initial public offering",
-        "th": "Anthropic prices initial public offering"
-      },
-      "summary": {
-        "en": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-        "th": "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
-      }
-    },
-    {
-      "id": "anthropic__roadshow-launch",
-      "slug": "roadshow-launch",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Anthropic launches roadshow for proposed initial public offering",
-        "th": "Anthropic launches roadshow for proposed initial public offering"
-      },
-      "summary": {
-        "en": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-        "th": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock."
-      }
-    },
-    {
-      "id": "anthropic__ai-for-science-expands-foundations-research-institutions",
-      "slug": "ai-for-science-expands-foundations-research-institutions",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
-      "title": {
-        "en": "AI for Science expands to foundations and research institutions",
-        "th": "AI for Science expands to foundations and research institutions"
-      },
-      "summary": {
-        "en": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
-        "th": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program."
-      }
-    },
-    {
-      "id": "anthropic__expanding-partnership-gsa",
-      "slug": "expanding-partnership-gsa",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg",
-      "title": {
-        "en": "Expanding our partnership with GSA to bring Claude to all levels of government",
-        "th": "Expanding our partnership with GSA to bring Claude to all levels of government"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__partnerships",
-      "slug": "partnerships",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/partnerships",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Partnerships",
-        "th": "Partnerships"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__s1-sec",
-      "slug": "s1-sec",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Anthropic files S-1 with the SEC for proposed initial public offering",
-        "th": "Anthropic files S-1 with the SEC for proposed initial public offering"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__donating-agent-skills-to-the-agentic-ai-foundation",
-      "slug": "donating-agent-skills-to-the-agentic-ai-foundation",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Donating Agent Skills to the Agentic AI Foundation",
-        "th": "Donating Agent Skills to the Agentic AI Foundation"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__product",
-      "slug": "product",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/product",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Product",
-        "th": "Product"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
-    {
-      "id": "anthropic__open-call-guest-investigators-life-sciences",
-      "slug": "open-call-guest-investigators-life-sciences",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
-      "title": {
-        "en": "Open call for guest investigators in the life sciences",
-        "th": "Open call for guest investigators in the life sciences"
-      },
-      "summary": {
-        "en": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-        "th": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects."
-      }
-    },
-    {
-      "id": "anthropic__christopher-stubbs-joins-long-term-benefit-trust",
-      "slug": "christopher-stubbs-joins-long-term-benefit-trust",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "title": {
-        "en": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-        "th": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust"
-      },
-      "summary": {
-        "en": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control.  “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI.  This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.  “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors.",
-        "th": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control. “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI. This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows. “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors."
-      }
-    },
-    {
-      "id": "anthropic__public-benefit-fund",
-      "slug": "public-benefit-fund",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
-      "title": {
-        "en": "Investing in the public benefit",
-        "th": "Investing in the public benefit"
-      },
-      "summary": {
-        "en": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-        "th": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows."
-      }
-    },
-    {
-      "id": "anthropic__an-update-on-independent-evaluators",
-      "slug": "an-update-on-independent-evaluators",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
-      "title": {
-        "en": "An update on independent evaluators",
-        "th": "An update on independent evaluators"
-      },
-      "summary": {
-        "en": "Anthropic announces updates to embedding independent evaluators",
-        "th": "Anthropic announces updates to embedding independent evaluators"
-      }
-    },
-    {
-      "id": "anthropic__2026-us-midterms",
-      "slug": "2026-us-midterms",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/2026-us-midterms",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.413Z",
-      "image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
-      "title": {
-        "en": "Preparing for the 2026 US midterms",
-        "th": "Preparing for the 2026 US midterms"
-      },
-      "summary": {
-        "en": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-        "th": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms."
-      }
-    },
-    {
-      "id": "anthropic__announcements",
-      "slug": "announcements",
-      "source": "anthropic",
-      "url": "https://www.anthropic.com/news/announcements",
-      "category": "News",
-      "date": "2026-12-22T10:56:03.412Z",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "title": {
-        "en": "Announcements",
-        "th": "Announcements"
-      },
-      "summary": {
-        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-      }
-    },
     {
       "id": "anthropic__joint-statement-cryptography",
       "slug": "joint-statement-cryptography",
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "category": "News",
-      "date": "2026-12-22T10:56:03.412Z",
+      "date": "2026-12-22T18:34:23.888Z",
       "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
       "title": {
         "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -466,7 +24,7 @@
       "source": "anthropic",
       "url": "https://www.anthropic.com/news/policy",
       "category": "News",
-      "date": "2026-12-22T10:56:03.412Z",
+      "date": "2026-12-22T18:34:23.888Z",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "title": {
         "en": "Policy",
@@ -475,6 +33,482 @@
       "summary": {
         "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
         "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__updating-claudes-constitution",
+      "slug": "updating-claudes-constitution",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+      "title": {
+        "en": "Updating Claude’s constitution",
+        "th": "การปรับปรุงรัฐธรรมนูญของคลอดด์"
+      },
+      "summary": {
+        "en": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "th": "เราได้อัปเดตรัฐธรรมนูญของ Claude ซึ่งอธิบายตัวละครและพฤติกรรมที่เราตั้งเป้าไว้ในการฝึก Claude"
+      }
+    },
+    {
+      "id": "anthropic__features",
+      "slug": "features",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/features",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Features",
+        "th": "Features"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__piloting-a-speed-limit",
+      "slug": "piloting-a-speed-limit",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+      "title": {
+        "en": "Piloting a speed limit on AI self-improvement",
+        "th": "Piloting a speed limit on AI self-improvement"
+      },
+      "summary": {
+        "en": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+        "th": "What we learned from holding a new frontier model back from capabilities research for 14 days."
+      }
+    },
+    {
+      "id": "anthropic__expanding-safeguards-ai-research",
+      "slug": "expanding-safeguards-ai-research",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Expanding our safeguards on AI research",
+        "th": "ขยายการป้องกันของเราในการวิจัย AI"
+      },
+      "summary": {
+        "en": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+        "th": "Sam McCandlish เจ้าหน้าที่ปรับขนาดที่รับผิดชอบของเรา อธิบายว่าเหตุใด Anthropic จึงบล็อกการวิจัยล่วงหน้าเกี่ยวกับโมเดล Opus ถัดไปของเรา และทำให้ Claude ปรับปรุงการวิจัยและพัฒนา LLM ได้เร็วเพียงใด"
+      }
+    },
+    {
+      "id": "anthropic__safeguards",
+      "slug": "safeguards",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/safeguards",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Safeguards",
+        "th": "Safeguards"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__model-hardware-standard-arm",
+      "slug": "model-hardware-standard-arm",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "title": {
+        "en": "Advancing the Model Hardware Standard with Arm",
+        "th": "Advancing the Model Hardware Standard with Arm"
+      },
+      "summary": {
+        "en": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+        "th": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+      }
+    },
+    {
+      "id": "anthropic__disrupting-deceptive-recruitment-russia",
+      "slug": "disrupting-deceptive-recruitment-russia",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+      "title": {
+        "en": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+        "th": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+      },
+      "summary": {
+        "en": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+        "th": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+      }
+    },
+    {
+      "id": "anthropic__security",
+      "slug": "security",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/security",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Security",
+        "th": "Security"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__policy-principles-embedded-evaluators",
+      "slug": "policy-principles-embedded-evaluators",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+      "title": {
+        "en": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "th": "Policy principles for embedding independent evaluators in frontier AI companies"
+      },
+      "summary": {
+        "en": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+        "th": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+      }
+    },
+    {
+      "id": "anthropic__risk-report-updates",
+      "slug": "risk-report-updates",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+      "title": {
+        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "th": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+      },
+      "summary": {
+        "en": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+        "th": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+      }
+    },
+    {
+      "id": "anthropic__joint-statement-post-quantum-cryptography",
+      "slug": "joint-statement-post-quantum-cryptography",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Joint statement on transition to post-quantum cryptography",
+        "th": "Joint statement on transition to post-quantum cryptography"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__ipo-close",
+      "slug": "ipo-close",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+        "th": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
+      },
+      "summary": {
+        "en": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+        "th": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price."
+      }
+    },
+    {
+      "id": "anthropic__anthropic-prices-initial-public-offering",
+      "slug": "anthropic-prices-initial-public-offering",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Anthropic prices initial public offering",
+        "th": "Anthropic prices initial public offering"
+      },
+      "summary": {
+        "en": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+        "th": "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
+      }
+    },
+    {
+      "id": "anthropic__roadshow-launch",
+      "slug": "roadshow-launch",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Anthropic launches roadshow for proposed initial public offering",
+        "th": "Anthropic launches roadshow for proposed initial public offering"
+      },
+      "summary": {
+        "en": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+        "th": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock."
+      }
+    },
+    {
+      "id": "anthropic__ai-for-science-expands-foundations-research-institutions",
+      "slug": "ai-for-science-expands-foundations-research-institutions",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
+      "title": {
+        "en": "AI for Science expands to foundations and research institutions",
+        "th": "AI for Science expands to foundations and research institutions"
+      },
+      "summary": {
+        "en": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
+        "th": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program."
+      }
+    },
+    {
+      "id": "anthropic__expanding-partnership-gsa",
+      "slug": "expanding-partnership-gsa",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/197a2df5664af9cd602fae73bb2ada3935444cbe.jpg",
+      "title": {
+        "en": "Expanding our partnership with GSA to bring Claude to all levels of government",
+        "th": "Expanding our partnership with GSA to bring Claude to all levels of government"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__partnerships",
+      "slug": "partnerships",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/partnerships",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Partnerships",
+        "th": "Partnerships"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__s1-sec",
+      "slug": "s1-sec",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Anthropic files S-1 with the SEC for proposed initial public offering",
+        "th": "Anthropic files S-1 with the SEC for proposed initial public offering"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__donating-agent-skills-to-the-agentic-ai-foundation",
+      "slug": "donating-agent-skills-to-the-agentic-ai-foundation",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Donating Agent Skills to the Agentic AI Foundation",
+        "th": "Donating Agent Skills to the Agentic AI Foundation"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__product",
+      "slug": "product",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/product",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Product",
+        "th": "Product"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "anthropic__open-call-guest-investigators-life-sciences",
+      "slug": "open-call-guest-investigators-life-sciences",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
+      "title": {
+        "en": "Open call for guest investigators in the life sciences",
+        "th": "Open call for guest investigators in the life sciences"
+      },
+      "summary": {
+        "en": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+        "th": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects."
+      }
+    },
+    {
+      "id": "anthropic__christopher-stubbs-joins-long-term-benefit-trust",
+      "slug": "christopher-stubbs-joins-long-term-benefit-trust",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "title": {
+        "en": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+        "th": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust"
+      },
+      "summary": {
+        "en": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control.  “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI.  This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.  “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors.",
+        "th": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control. “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI. This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows. “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors."
+      }
+    },
+    {
+      "id": "anthropic__public-benefit-fund",
+      "slug": "public-benefit-fund",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
+      "title": {
+        "en": "Investing in the public benefit",
+        "th": "Investing in the public benefit"
+      },
+      "summary": {
+        "en": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+        "th": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows."
+      }
+    },
+    {
+      "id": "anthropic__an-update-on-independent-evaluators",
+      "slug": "an-update-on-independent-evaluators",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/838f435f6184a6d5e3820c31a311c2567c0c8e35.jpg",
+      "title": {
+        "en": "An update on independent evaluators",
+        "th": "An update on independent evaluators"
+      },
+      "summary": {
+        "en": "Anthropic announces updates to embedding independent evaluators",
+        "th": "Anthropic announces updates to embedding independent evaluators"
+      }
+    },
+    {
+      "id": "anthropic__2026-us-midterms",
+      "slug": "2026-us-midterms",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/2026-us-midterms",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.888Z",
+      "image": "https://assets.claude.com/c8dca2b2bfb758ec0357831a3b3fed67f63fa612.jpg",
+      "title": {
+        "en": "Preparing for the 2026 US midterms",
+        "th": "Preparing for the 2026 US midterms"
+      },
+      "summary": {
+        "en": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
+        "th": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms."
+      }
+    },
+    {
+      "id": "anthropic__announcements",
+      "slug": "announcements",
+      "source": "anthropic",
+      "url": "https://www.anthropic.com/news/announcements",
+      "category": "News",
+      "date": "2026-12-22T18:34:23.887Z",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "title": {
+        "en": "Announcements",
+        "th": "Announcements"
+      },
+      "summary": {
+        "en": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+        "th": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+      }
+    },
+    {
+      "id": "deepmind__bringing-real-time-security-oversight-to-ai-agents",
+      "slug": "bringing-real-time-security-oversight-to-ai-agents",
+      "source": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "News",
+      "date": "2026-12-22T14:02:46.000Z",
+      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "title": {
+        "en": "Bringing real-time security oversight to AI agents",
+        "th": "นำการกำกับดูแลความปลอดภัยแบบเรียลไทม์มาสู่ตัวแทน AI"
+      },
+      "summary": {
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "th": "การประเมินเบื้องต้นของตัวแทนกำกับดูแลความปลอดภัยในตัวของ Google DeepMind"
+      }
+    },
+    {
+      "id": "openai__opening-an-openai-office-in-canada",
+      "slug": "opening-an-openai-office-in-canada",
+      "source": "openai",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "Company",
+      "date": "2026-12-22T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Opening an OpenAI Office in Canada",
+        "th": "เปิดสำนักงาน OpenAI ในแคนาดา"
+      },
+      "summary": {
+        "en": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+        "th": "<p>OpenAI กำลังเปิดสำนักงานในโตรอนโตและจ้างงานในพื้นที่ ดูว่าบริษัทในแคนาดาใช้ AI เพื่อจัดการสินค้าคงคลังและตรวจสอบเอกสารทางการเงินอย่างไร</p>"
       }
     },
     {
@@ -682,40 +716,6 @@
       }
     },
     {
-      "id": "openai__faster-inference-with-etched",
-      "slug": "faster-inference-with-etched",
-      "source": "openai",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "category": "News",
-      "date": "2026-12-18T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "From better models to faster inference with Etched",
-        "th": "From better models to faster inference with Etched"
-      },
-      "summary": {
-        "en": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
-        "th": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
-      }
-    },
-    {
-      "id": "openai__qodo",
-      "slug": "qodo",
-      "source": "openai",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "category": "Startup",
-      "date": "2026-12-18T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "th": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
-      },
-      "summary": {
-        "en": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-        "th": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
-      }
-    },
-    {
       "id": "openai__abundance-wealth-counselors",
       "slug": "abundance-wealth-counselors",
       "source": "openai",
@@ -747,6 +747,40 @@
       "summary": {
         "en": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
         "th": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
+      }
+    },
+    {
+      "id": "openai__faster-inference-with-etched",
+      "slug": "faster-inference-with-etched",
+      "source": "openai",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "News",
+      "date": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "From better models to faster inference with Etched",
+        "th": "From better models to faster inference with Etched"
+      },
+      "summary": {
+        "en": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+        "th": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
+      }
+    },
+    {
+      "id": "openai__qodo",
+      "slug": "qodo",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "category": "Startup",
+      "date": "2026-12-18T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "th": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+      },
+      "summary": {
+        "en": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+        "th": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
       }
     },
     {
@@ -1362,23 +1396,6 @@
       }
     },
     {
-      "id": "openai__mixi-codex",
-      "slug": "mixi-codex",
-      "source": "openai",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "category": "News",
-      "date": "2026-12-14T00:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "How teams across MIXI build software with Codex",
-        "th": "วิธีที่ทีมทั่วทั้ง MIXI สร้างซอฟต์แวร์ด้วย Codex"
-      },
-      "summary": {
-        "en": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
-        "th": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>"
-      }
-    },
-    {
       "id": "openai__coderabbit-design-production-codex",
       "slug": "coderabbit-design-production-codex",
       "source": "openai",
@@ -1410,6 +1427,23 @@
       "summary": {
         "en": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
         "th": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>"
+      }
+    },
+    {
+      "id": "openai__mixi-codex",
+      "slug": "mixi-codex",
+      "source": "openai",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "category": "News",
+      "date": "2026-12-14T00:00:00.000Z",
+      "image": null,
+      "title": {
+        "en": "How teams across MIXI build software with Codex",
+        "th": "วิธีที่ทีมทั่วทั้ง MIXI สร้างซอฟต์แวร์ด้วย Codex"
+      },
+      "summary": {
+        "en": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
+        "th": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>"
       }
     },
     {
@@ -1971,23 +2005,6 @@
       "summary": {
         "en": "<p>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</p>",
         "th": "<p>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</p>"
-      }
-    },
-    {
-      "id": "openai__millennium-expands-openai-access",
-      "slug": "millennium-expands-openai-access",
-      "source": "openai",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "category": "Company",
-      "date": "2026-12-08T05:00:00.000Z",
-      "image": null,
-      "title": {
-        "en": "Millennium expands access to OpenAI models and expertise",
-        "th": "Millennium expands access to OpenAI models and expertise"
-      },
-      "summary": {
-        "en": "<p>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</p>",
-        "th": "<p>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</p>"
       }
     },
     {
@@ -2838,23 +2855,6 @@
       "summary": {
         "en": "Introducing private, server-side memory to Private AI Compute for personal AI.",
         "th": "Introducing private, server-side memory to Private AI Compute for personal AI."
-      }
-    },
-    {
-      "id": "deepmind__say-hello-to-gemini-38-text-to-speech",
-      "slug": "say-hello-to-gemini-38-text-to-speech",
-      "source": "deepmind",
-      "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-      "category": "News",
-      "date": "2026-09-23T15:25:14.000Z",
-      "image": null,
-      "title": {
-        "en": "Gemini 3.8 text-to-speech says hello",
-        "th": "Gemini 3.8 text-to-speech says hello"
-      },
-      "summary": {
-        "en": "Gemini 3.8 text-to-speech says hello",
-        "th": "Gemini 3.8 text-to-speech says hello"
       }
     }
   ]

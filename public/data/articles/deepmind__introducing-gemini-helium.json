@@ -256,8 +256,22 @@
     {
       "type": "li",
       "text": {
+        "en": "Helium for cybersecurity",
+        "th": "Helium for cybersecurity"
+      }
+    },
+    {
+      "type": "li",
+      "text": {
         "en": "Gemini Helium, available to everyone today",
         "th": "Gemini Helium, available to everyone today"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "Editor’s note: On December 23, 2026, we updated this post to announce Gemini Helium for cyber, now available to approved Fairwind Program accounts. See the updated Helium for cybersecurity section and updated availability details below.",
+        "th": "Editor’s note: On December 23, 2026, we updated this post to announce Gemini Helium for cyber, now available to approved Fairwind Program accounts. See the updated Helium for cybersecurity section and updated availability details below."
       }
     },
     {
@@ -575,6 +589,25 @@
     {
       "type": "h2",
       "text": {
+        "en": "Helium for cybersecurity",
+        "th": "Helium for cybersecurity"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
+        "en": "We’re also bringing Gemini Helium for cyber to all approved Fairwind Program accounts. Configured for authorized defensive work, it brings the speed and efficiency of Helium to high-volume security tasks and parallel subagents — complementing frontier-level models like Gemini Neon for cyber and Gemini Titanium (via Fairwind Beacon) that are designed for deeper, more challenging cybersecurity tasks. Vetted teams can use Helium for cyber at scale to, for example, generate vulnerability patches (70.5% Pass@1 on Collinear’s CWE-bench v2, ahead of Hydrogen at 68.1%, Carbon at 67.3%, and nearly matching Neon’s 70.7% at half the cost), and perform web penetration testing (47.2% average vulnerability recall on WebExploitBench v1.2, ahead of Hydrogen at 35.6%).",
+        "th": "We’re also bringing Gemini Helium for cyber to all approved Fairwind Program accounts. Configured for authorized defensive work, it brings the speed and efficiency of Helium to high-volume security tasks and parallel subagents — complementing frontier-level models like Gemini Neon for cyber and Gemini Titanium (via Fairwind Beacon) that are designed for deeper, more challenging cybersecurity tasks. Vetted teams can use Helium for cyber at scale to, for example, generate vulnerability patches (70.5% Pass@1 on Collinear’s CWE-bench v2, ahead of Hydrogen at 68.1%, Carbon at 67.3%, and nearly matching Neon’s 70.7% at half the cost), and perform web penetration testing (47.2% average vulnerability recall on WebExploitBench v1.2, ahead of Hydrogen at 35.6%)."
+      }
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-helium__evals__cyber__table.gif",
+      "alt": "the evaluation chart showing benchmarks for Gemini Helium for cyber"
+    },
+    {
+      "type": "h2",
+      "text": {
         "en": "Designed for safe, dependable execution at scale",
         "th": "Designed for safe, dependable execution at scale"
       }
@@ -654,6 +687,13 @@
       "text": {
         "en": "For everyone: Try Helium in the Gemini app for all users 1 , in AI Mode in Search if you’re a Google AI Pro or Ultra subscriber, and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers.",
         "th": "For everyone: Try Helium in the Gemini app for all users 1 , in AI Mode in Search if you’re a Google AI Pro or Ultra subscriber, and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers."
+      }
+    },
+    {
+      "type": "li",
+      "text": {
+        "en": "For Fairwind partners: Starting December 23, approved Fairwind Program accounts can access Helium for cyber in Gemini for business via the API with CodeMender and Wiz Red Agent access coming soon. To apply for the Fairwind Program, contact your Google Cloud account team.",
+        "th": "For Fairwind partners: Starting December 23, approved Fairwind Program accounts can access Helium for cyber in Gemini for business via the API with CodeMender and Wiz Red Agent access coming soon. To apply for the Fairwind Program, contact your Google Cloud account team."
       }
     },
     {

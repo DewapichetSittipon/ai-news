@@ -144,6 +144,13 @@
     {
       "type": "p",
       "text": {
+        "en": "Your browser does not support the audio element.",
+        "th": "เบราว์เซอร์ของคุณไม่รองรับองค์ประกอบเสียง"
+      }
+    },
+    {
+      "type": "p",
+      "text": {
         "en": "We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search.",
         "th": "We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search."
       }
@@ -389,6 +396,11 @@
       "type": "img",
       "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__testimonial__cont.height-605.format-webp.webp",
       "alt": "In blind eval across 1,400+ real-world software verification and code review cases, Helium at low thinking beat Hydrogen in both accuracy and speed (0.975 ROC-AUC on disputed review adjudication, 1.5 s per call.) We're quite happy to put Helium in prod for our go-to fast semantic verifier.  David Petrou, CEO & Founder, Continua AI"
+    },
+    {
+      "type": "img",
+      "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__testimonial__jetb.height-605.format-webp.webp",
+      "alt": "a quote card reading: Gemini Helium spends far less time thinking and still gets the job done. On our internal benchmarks, it solved as many tasks as the previous Gemini model or more at medium effort, with 32–39% fewer tokens, and saved up to 55% at high effort with almost the same results. For Junie and JetBrains AI users, it’s the same quality at a lower cost. - Nick Frolov, CPO JetBrains Air Platform"
     },
     {
       "type": "h2",
